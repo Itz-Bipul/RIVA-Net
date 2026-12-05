@@ -19,8 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-Scope: this license covers the contributors' original software and original
-documentation. It does not relicense RIVA images/annotations, image-derived
-figures or data, fitted checkpoint files, pretrained components or other
-third-party material. See LICENSES/ and docs/THIRD_PARTY_NOTICES.md.

@@ -1,15 +1,15 @@
 # RIVA-Net v1.0.0
 
-This release supports the retrospective RIVA-Net classification study.
+This release shares the code and results for the retrospective RIVA-Net study.
 
-- CPU analysis of saved predictions for all 13 pipelines.
-- 180 fitted checkpoints supplied as separate files with SHA-256 hashes.
-- Original reference manifests, fold assignments, predictions for each seed, calibration parameters, attribution arrays and paired input crops.
-- Five main figures, eight supplementary figures, four main tables, eleven supplementary tables and four supporting data files.
-- Editable draw.io diagrams, literature comparisons and instructions for reproducing the results.
+- Two executed analysis notebooks and 13 original notebooks with saved outputs.
+- Reference manifests, stored folds, probabilities, calibration parameters and training histories.
+- Saved attribution arrays and paired input crops for 16 selected cells.
+- Research figures, editable tables and model protocol records.
+- All 180 fitted checkpoints from 12 model families, five folds and three seeds.
 
-The original images and annotations remain available at DOI 10.5281/zenodo.17288879. The study limitations and differences between model protocols are documented in the repository.
+Each checkpoint is a separate asset. `SHA256SUMS.txt` lists the expected hashes. Download only the models you need; the full checkpoint set occupies 58.99 GB. The default analysis uses saved predictions and requires no checkpoint download or new training.
 
-No training, calibration fitting, new model inference or new attribution calculation was used to prepare this release. The earlier executed notebook records the original checkpoint and explanation analysis.
+Original RIVA images and annotations remain available from https://doi.org/10.5281/zenodo.17288879. The code uses MIT; source data, derived material and model checkpoints have separate terms described in the repository.
 
-Original code uses the MIT license. Data, derived images and model checkpoints have separate terms. Complete the author details and attach the checkpoint files to release v1.0.0 before using the public availability statement.
+The study limitations remain documented. The release does not establish patient independence or external clinical validity.

@@ -3,7 +3,7 @@
     "Inference variant": "Plain",
     "Macro-F1": "0.373",
     "ΔF1 vs plain [95% CI]": "Reference",
-    "Holm p": ", ",
+    "Holm p": "Not defined",
     "Macro-AUROC": "0.813",
     "NLL": "1.297",
     "ECE": "0.132"

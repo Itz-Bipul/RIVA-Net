@@ -1,17 +1,18 @@
 {
   "cff-version": "1.2.0",
-  "message": "Please cite this research release and the original RIVA dataset. Add the author details before publication.",
+  "message": "Please cite this software release and the original RIVA dataset when using this work.",
   "type": "software",
-  "title": "RIVA-Net reproducibility package: context-based cervical-cell classification under annotation ambiguity",
+  "title": "RIVA-Net research code and data",
   "version": "1.0.0",
   "date-released": "2026-12-05",
   "authors": [
     {
-      "name": "[need to complete]"
+      "given-names": "Bipul Chandra",
+      "family-names": "Das"
     }
   ],
   "license": "MIT",
-  "abstract": "Code, saved predictions, analysis notebooks, manuscript figures and tables, and a catalog of fitted models for the retrospective RIVA-Net study. Data and model licenses are documented separately from the software license.",
+  "abstract": "Code, saved predictions, analysis notebooks, figures, tables and fitted model checkpoints for the retrospective RIVA-Net study. The source data and pretrained models retain their respective licenses.",
   "keywords": [
     "cervical cytology",
     "RIVA",
@@ -20,5 +21,6 @@
     "calibration",
     "explainability"
   ],
-  "repository-code": "https://github.com/Itz-Bipul/RIVA-Net"
+  "repository-code": "https://github.com/Itz-Bipul/RIVA-Net",
+  "url": "https://github.com/Itz-Bipul/RIVA-Net/releases/tag/v1.0.0"
 }

@@ -31,7 +31,7 @@ if __name__ == "__main__":
     url = a.repository_url or cfg["repository_url"]
     if not re.fullmatch(r"https://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/?", url):
         raise SystemExit(
-            "Set the real GitHub URL with scripts/configure_repository.py or --repository-url"
+            "Set repository_url in config/release.json or pass --repository-url"
         )
     a.destination.mkdir(parents=True, exist_ok=True)
     manifest = json.loads((REPO / "config/checkpoint_manifest.json").read_text())

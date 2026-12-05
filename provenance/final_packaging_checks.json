@@ -46,11 +46,6 @@
     "Figure_S7",
     "Figure_S8"
   ],
-  "metadata_pending": [
-    "Real authors in AUTHORS.md and CITATION.cff",
-    "Actual repository URL after creation",
-    "Public release upload before using the availability statement"
-  ],
   "unchanged_study_input_files": 339,
   "unchanged_original_result_files": 90,
   "notebook_schemas_validated": 15,
@@ -112,5 +107,12 @@
     "source_hashes_verified": true,
     "cell_outputs_match_originals": true,
     "notebooks_rerun": false
-  }
+  },
+  "repository_url": "https://github.com/Itz-Bipul/RIVA-Net",
+  "software_maintainer": {
+    "name": "Bipul Chandra Das",
+    "github": "Itz-Bipul",
+    "source": "https://api.github.com/users/Itz-Bipul"
+  },
+  "sharing_scope": "Research code, data, results, notebooks and models. Literature review and owner upload files excluded."
 }

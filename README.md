@@ -1,41 +1,44 @@
-# RIVA-Net research code and data
+# RIVA-Net
 
-This repository supports **Context-based cervical-cell classification under annotation ambiguity: a retrospective evaluation of RIVA-Net**.
+Code, saved results and fitted models for cervical cell classification with RIVA-Net.
 
-The main analysis uses saved predictions to reproduce the manuscript results. It does not train models, fit calibration parameters or calculate new explanations. Separate scripts are provided for optional inference with the fitted checkpoints.
+[![Analysis checks](https://github.com/Itz-Bipul/RIVA-Net/actions/workflows/reproduce.yml/badge.svg)](https://github.com/Itz-Bipul/RIVA-Net/actions/workflows/reproduce.yml)
 
 ![RIVA-Net architecture](results/figures/main/Figure_2_preview.png)
 
-## Study summary
+## Start here
+
+- [Results notebook](notebooks/01_Reproduce_Manuscript_Results.ipynb): benchmark tables, statistical comparisons and nine numerical figures.
+- [Explanation notebook](notebooks/02_Review_Saved_XAI.ipynb): summaries for 16 selected cells and two explanation panels.
+- [Original notebooks](archive/notebooks/): data preparation and model development, with their original saved outputs.
+- [Model downloads](https://github.com/Itz-Bipul/RIVA-Net/releases/tag/v1.0.0): 180 fitted checkpoints and checksums.
+
+The notebooks include saved tables and figures. The main analysis uses stored probabilities and requires no training, model inference, calibration fitting or new attribution calculation.
+
+## Study data
 
 | Item | Details |
 |---|---|
 | Dataset | RIVA conventional Pap smear images |
-| Local reconstruction | 26,158 annotation marks and 16,211 candidate cells |
+| Local reference construction | 26,158 annotation marks and 16,211 candidate cells |
 | Evaluation reference | 14,866 cells with a unique modal label; 1,345 ties excluded |
 | Groups | 111 groups based on filenames; patient identity is unverified |
 | Classes | NILM, ENDO, INFL, ASC-US, LSIL, ASC-H, HSIL, SCC |
-| Evaluation | Five stored outer folds and seeds 42, 123 and 2026 |
+| Evaluation | Five stored outer folds; seeds 42, 123 and 2026 |
 | Benchmark | 13 pipelines, 12 model families and 180 fitted models |
 | Final RIVA-Net | Macro-F1 0.386; accuracy 0.527 |
 | Comparison with PVTv2-B2 | Macro-F1 difference 0.0179; 95% interval -0.0024 to 0.0418; Holm p = 0.274 |
 
-RIVA-Net and RIVA-Net-plain use the same fitted weights. Their comparison measures changes in inference, rather than the effect of removing the context gate. The difference from PVTv2-B2 is inconclusive. See the [study limitations](docs/RESEARCH_LIMITATIONS.md).
+RIVA-Net and RIVA-Net-plain share fitted weights. Their comparison concerns inference settings. The difference from PVTv2-B2 is inconclusive. The local candidates have not been mapped to the dataset's 15,949 canonical cells. See [study limitations](docs/RESEARCH_LIMITATIONS.md).
 
-## Notebooks
+## Reproduce the results
 
-- [Manuscript results](notebooks/01_Reproduce_Manuscript_Results.ipynb): saved tables, statistical checks and nine numerical figures.
-- [Saved explanations](notebooks/02_Review_Saved_XAI.ipynb): results for 16 selected cells and two explanation panels.
-
-Both notebooks include executed outputs. The saved results can be inspected without running the cells. The [13 archived notebooks](archive/notebooks/) also include their original outputs and execution counts.
-
-## Run the analysis
-
-Use Python 3.11 or later. The original analysis used Python 3.12; this package was also tested with Python 3.11. Run these commands from the repository root:
+Use Python 3.11 or later. Create and activate an environment, then run these commands from the repository root:
 
 ```bash
 python -m venv .venv
-# Activate the environment before installing packages.
+# Windows: .venv\Scripts\Activate.ps1
+# Linux or macOS: source .venv/bin/activate
 python -m pip install -r requirements-analysis.txt
 python -m pip install -e . --no-deps
 python scripts/verify_package.py
@@ -47,43 +50,20 @@ python scripts/reproduce_figures.py --analysis-dir outputs/reproduced
 python scripts/render_tables.py
 ```
 
-On Windows, activate the environment with `.venv\Scripts\Activate.ps1`. On Linux or macOS, use `source .venv/bin/activate`.
+For Jupyter, also install `requirements-notebooks.txt`. New outputs are written to `outputs/`. The analysis runs offline after installation and does not need a GPU, the full image dataset or model checkpoints. The original analysis used Python 3.12; the package has also been checked with Python 3.11. GitHub Actions runs the analysis with Python 3.12.
 
-To use Jupyter notebooks, also install `requirements-notebooks.txt`. The two notebooks in `notebooks/` cover the same analysis and the review of saved explanation maps. New files are written to `outputs/`. This analysis does not need a GPU, the full image dataset or model checkpoints. It runs offline after the dependencies are installed.
+## Images and model inference
 
-## Repository contents
-
-| Folder | Contents |
-|---|---|
-| `src/rivanet_repro/` | Metrics, statistical analysis, plotting, the RIVA-Net model and optional inference |
-| `scripts/` | Analysis, validation, download and upload scripts |
-| `notebooks/` | Result reproduction and review of the 16 saved explanation cases |
-| `data/metadata/` | Local cell and annotation manifests, image inventory and stored splits |
-| `data/predictions/` | Out-of-fold and calibrated probabilities for 13 pipelines and four inference settings |
-| `data/inputs/` | Compressed original inputs, including predictions for each seed and training histories |
-| `data/xai/`, `data/crops/` | Saved attribution arrays and 32 paired input crops for 16 cells |
-| `results/` | Original analysis tables, manuscript figures and editable tables |
-| `archive/` | Earlier analysis code and 13 notebooks with their original saved outputs |
-| `literature/` | References and literature comparison tables |
-| `config/` | Study settings, input mappings and the checkpoint catalog |
-| `provenance/` | File hashes, software records and validation reports |
-
-The 16,211 local candidates have not been mapped to the 15,949 canonical cells reported in the dataset paper. A unique modal label is not an independently adjudicated diagnosis, and 77.3% of retained cells have one annotation. Original metadata contain paths from the earlier research computer. The analysis tools use image IDs and paths within this repository.
-
-Line ending conversion is disabled in `.gitattributes` to preserve the original file hashes across operating systems. After editing a source file or metadata, run `python scripts/refresh_manifest.py`.
-
-## Images and model checkpoints
-
-The original images are available from the [RIVA data record](https://doi.org/10.5281/zenodo.17288879) under CC BY-NC 4.0:
+The original images and annotations are available from the [RIVA data record](https://doi.org/10.5281/zenodo.17288879) under CC BY-NC 4.0:
 
 ```bash
 python scripts/download_data.py --extract
 python scripts/verify_images.py --images-root data/raw
 ```
 
-The 180 fitted checkpoints are separate GitHub Release assets, listed in `config/checkpoint_manifest.json`. Together they occupy about 58.99 GB. Each file represents one fold and one seed. RIVA-Net uses 15 checkpoints; RIVA-Net-plain uses those same files.
+Checkpoints are distributed through [release v1.0.0](https://github.com/Itz-Bipul/RIVA-Net/releases/tag/v1.0.0). The 180 files total 58.99 GB and are listed in `config/checkpoint_manifest.json`. Each file represents one fold and one seed. RIVA-Net needs 15 files; the plain setting uses the same weights. You can download only the files you need.
 
-After the release is uploaded and the repository URL is configured, optional RIVA-Net inference can be run as follows. Install `requirements-inference.txt` first, with a PyTorch build suited to your machine.
+For optional RIVA-Net inference, install `requirements-inference.txt` with a PyTorch build suited to your machine, then run:
 
 ```bash
 python scripts/fetch_checkpoints.py --model RIVA-Net
@@ -91,16 +71,26 @@ python scripts/verify_package.py --assets-dir checkpoints --model RIVA-Net
 python scripts/infer_cell.py --cell-id cell_0000927 --images-root data/raw --assets-dir checkpoints
 ```
 
-CPU predictions use FP32 and may differ slightly from the original CUDA AMP outputs. See [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for inference settings and the earlier GPU analysis.
+CPU inference uses FP32 and may differ slightly from the recorded CUDA AMP outputs. The inference script does not train a model. See [reproduction details](docs/REPRODUCIBILITY.md) for all settings.
 
-## License and citation
+## Files
 
-Original code is available under the [MIT license](LICENSE). Dataset material, derived images and the contributors' fine-tuning contributions have separate terms. Pretrained components retain their upstream licenses. See [THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md).
+| Folder | Contents |
+|---|---|
+| `src/rivanet_repro/` | Analysis, metrics, plotting, model definition and optional inference |
+| `scripts/` | Reproduction, validation and download tools |
+| `notebooks/` | Executed analysis and explanation notebooks |
+| `archive/` | Original model development notebooks and earlier analysis code |
+| `data/` | Reference manifests, splits, saved probabilities, calibration parameters, attribution arrays and input crops |
+| `results/` | Numerical results, figures and editable tables |
+| `config/` | Study settings, input mappings and checkpoint catalog |
+| `provenance/` | File hashes and validation records |
+| `environment/` | Tested and recorded software versions |
 
-Cite the [RIVA dataset paper](https://doi.org/10.1038/s41597-025-06280-2), the [data record](https://doi.org/10.5281/zenodo.17288879) and the version of this research release used. Author details in `CITATION.cff` remain **[need to complete]**.
+The stored folds and source data hashes are preserved. Line ending conversion is disabled to keep file hashes stable across operating systems. After an intentional file edit, run `python scripts/refresh_manifest.py` before verification.
 
-## Upload instructions
+## Citation and licenses
 
-Publish the contents of `repository/` as the Git repository. Attach the files in `release_assets/` to release `v1.0.0`. Keep the outer package, checkpoint files and repository ZIP outside Git history. See [UPLOADING.md](docs/UPLOADING.md).
+Software maintainer: [Bipul Chandra Das](https://github.com/Itz-Bipul). Use [CITATION.cff](CITATION.cff) to cite this software version. Cite the [RIVA dataset paper](https://doi.org/10.1038/s41597-025-06280-2) and [data record](https://doi.org/10.5281/zenodo.17288879) when using the source data.
 
-The proposed [Data and Code Availability statement](docs/DATA_AND_CODE_AVAILABILITY.txt) retains a placeholder for the repository URL. Use it after the repository and release assets are public. The [validation report](provenance/VALIDATION.md) lists the checks completed locally.
+Original code uses the [MIT license](LICENSE). Dataset material and the contributors' original fine-tuning contributions have separate terms. Pretrained components retain their upstream licenses. See [third party notices](docs/THIRD_PARTY_NOTICES.md) and [model terms](LICENSES/WEIGHTS_NOTICE.txt).
