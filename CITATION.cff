@@ -12,7 +12,7 @@
     }
   ],
   "license": "MIT",
-  "abstract": "Code, saved predictions, analysis notebooks, figures, tables and fitted model checkpoints for the retrospective RIVA-Net study. The source data and pretrained models retain their respective licenses.",
+  "abstract": "Research code, saved predictions, analysis notebooks and numerical results for the retrospective RIVA-Net study. The checkpoint catalog records the fitted models. Source data and pretrained components retain their respective licenses.",
   "keywords": [
     "cervical cytology",
     "RIVA",

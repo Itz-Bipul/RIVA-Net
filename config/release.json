@@ -1,5 +1,8 @@
 {
   "version": "1.0.0",
   "release_tag": "v1.0.0",
-  "repository_url": "https://github.com/Itz-Bipul/RIVA-Net"
+  "repository_url": "https://github.com/Itz-Bipul/RIVA-Net",
+  "checkpoint_provider": "google_drive",
+  "checkpoint_url": null,
+  "checkpoint_status": "link_pending"
 }

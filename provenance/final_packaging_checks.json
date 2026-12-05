@@ -114,5 +114,26 @@
     "github": "Itz-Bipul",
     "source": "https://api.github.com/users/Itz-Bipul"
   },
-  "sharing_scope": "Research code, data, results, notebooks and models. Literature review and owner upload files excluded."
+  "sharing_scope": "Research code, input data, numerical results and notebook outputs. Standalone manuscript exports and literature review files are excluded.",
+  "checkpoint_storage": {
+    "provider": "Google Drive",
+    "url": null,
+    "status": "link_pending",
+    "binaries_in_github_release": false
+  },
+  "current_sharing_checks": {
+    "citation_schema": "passed",
+    "relative_links": "passed",
+    "notebooks_with_outputs": 15,
+    "analysis_checks_passed": 88,
+    "numerical_table_comparisons_passed": 15,
+    "analysis_rechecked_without_manuscript_exports": true,
+    "checkpoint_provider": "Google Drive",
+    "checkpoint_url": null,
+    "pending_link_message_checked": true,
+    "training": false,
+    "model_inference": false,
+    "standalone_manuscript_exports": false,
+    "literature_review": false
+  }
 }

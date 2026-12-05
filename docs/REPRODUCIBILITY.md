@@ -16,7 +16,7 @@ The stored fold assignments are reused. Regenerating them with another software 
 
 ## Optional checkpoint inference
 
-Install `requirements-inference.txt` with a PyTorch build suited to the machine. Download the original RIVA images and the required checkpoints. `infer_cell.py` finds the test fold from the cell's filename group. Its modes are:
+Install `requirements-inference.txt` with a PyTorch build suited to the machine. Download the original RIVA images and obtain the required checkpoints from the shared Google Drive folder once its link is available. Import them with `scripts/fetch_checkpoints.py --source-dir PATH`. `infer_cell.py` finds the test fold from the cell's filename group. Its modes are:
 
 - `full`: three seeds, eight test time transformations and prior adjustment within each seed.
 - `plain`: the mean of three seed probabilities without augmentation or prior adjustment.
@@ -37,7 +37,7 @@ python scripts/run_archived_analysis.py --workspace outputs/legacy_workspace --w
 
 The setup script restores the original input files and checks their hashes. It copies the RIVA-Net source notebook, extracts the model class and does not execute its training cells. Results are written inside the selected workspace.
 
-The executed notebook is available as `RIVA_Executed_Analysis.ipynb.gz` for reference. The 13 notebooks in `archive/notebooks/` record earlier data preparation and model development. Their original saved outputs and execution counts are included. These outputs were restored from the recorded source copies without running the notebooks. A check prevents accidental execution; the original local paths require adaptation before use.
+The 13 notebooks in `archive/notebooks/` record earlier data preparation and model development. Their original saved outputs and execution counts are included. These outputs were restored from the recorded source copies without running the notebooks. A check prevents accidental execution; the original local paths require adaptation before use.
 
 ## Software records
 

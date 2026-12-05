@@ -1,26 +1,23 @@
 # RIVA-Net
 
-Code, saved results and fitted models for cervical cell classification with RIVA-Net.
+Code, saved predictions and reproducible analyses for cervical cell classification with RIVA-Net.
 
 [![Analysis checks](https://github.com/Itz-Bipul/RIVA-Net/actions/workflows/reproduce.yml/badge.svg)](https://github.com/Itz-Bipul/RIVA-Net/actions/workflows/reproduce.yml)
 
-![RIVA-Net architecture](results/figures/main/Figure_2_preview.png)
+## Notebooks
 
-## Start here
+- [Results notebook](notebooks/01_Reproduce_Manuscript_Results.ipynb): benchmark results, statistical comparisons and saved plots.
+- [Explanation notebook](notebooks/02_Review_Saved_XAI.ipynb): summaries and attribution maps for 16 selected cells.
+- [Original notebooks](archive/notebooks/): data preparation and model development with the original saved outputs.
 
-- [Results notebook](notebooks/01_Reproduce_Manuscript_Results.ipynb): benchmark tables, statistical comparisons and nine numerical figures.
-- [Explanation notebook](notebooks/02_Review_Saved_XAI.ipynb): summaries for 16 selected cells and two explanation panels.
-- [Original notebooks](archive/notebooks/): data preparation and model development, with their original saved outputs.
-- [Model downloads](https://github.com/Itz-Bipul/RIVA-Net/releases/tag/v1.0.0): 180 fitted checkpoints and checksums.
-
-The notebooks include saved tables and figures. The main analysis uses stored probabilities and requires no training, model inference, calibration fitting or new attribution calculation.
+All 15 notebooks contain saved outputs. The main analysis uses stored probabilities and requires no training, model inference, calibration fitting or new attribution calculation.
 
 ## Study data
 
 | Item | Details |
 |---|---|
 | Dataset | RIVA conventional Pap smear images |
-| Local reference construction | 26,158 annotation marks and 16,211 candidate cells |
+| Local reconstruction | 26,158 annotation marks and 16,211 candidate cells |
 | Evaluation reference | 14,866 cells with a unique modal label; 1,345 ties excluded |
 | Groups | 111 groups based on filenames; patient identity is unverified |
 | Classes | NILM, ENDO, INFL, ASC-US, LSIL, ASC-H, HSIL, SCC |
@@ -29,7 +26,7 @@ The notebooks include saved tables and figures. The main analysis uses stored pr
 | Final RIVA-Net | Macro-F1 0.386; accuracy 0.527 |
 | Comparison with PVTv2-B2 | Macro-F1 difference 0.0179; 95% interval -0.0024 to 0.0418; Holm p = 0.274 |
 
-RIVA-Net and RIVA-Net-plain share fitted weights. Their comparison concerns inference settings. The difference from PVTv2-B2 is inconclusive. The local candidates have not been mapped to the dataset's 15,949 canonical cells. See [study limitations](docs/RESEARCH_LIMITATIONS.md).
+RIVA-Net and RIVA-Net-plain share fitted weights. Their comparison concerns inference settings. The difference from PVTv2-B2 is inconclusive. The local candidates have not been mapped to the dataset's 15,949 canonical cells. See [study limitations](docs/RESEARCH_LIMITATIONS.md) and [model protocols](config/model_protocols.json).
 
 ## Reproduce the results
 
@@ -47,12 +44,11 @@ python scripts/verify_inference_order.py
 python scripts/reproduce_results.py --draws 10000
 python scripts/validate_reproduction.py
 python scripts/reproduce_figures.py --analysis-dir outputs/reproduced
-python scripts/render_tables.py
 ```
 
-For Jupyter, also install `requirements-notebooks.txt`. New outputs are written to `outputs/`. The analysis runs offline after installation and does not need a GPU, the full image dataset or model checkpoints. The original analysis used Python 3.12; the package has also been checked with Python 3.11. GitHub Actions runs the analysis with Python 3.12.
+For Jupyter, also install `requirements-notebooks.txt`. New files are written to `outputs/`. The analysis runs offline after installation and does not need a GPU, the full image dataset or model checkpoints. GitHub Actions runs the analysis with Python 3.12; the package has also been tested with Python 3.11.
 
-## Images and model inference
+## Original images
 
 The original images and annotations are available from the [RIVA data record](https://doi.org/10.5281/zenodo.17288879) under CC BY-NC 4.0:
 
@@ -61,13 +57,20 @@ python scripts/download_data.py --extract
 python scripts/verify_images.py --images-root data/raw
 ```
 
-Checkpoints are distributed through [release v1.0.0](https://github.com/Itz-Bipul/RIVA-Net/releases/tag/v1.0.0). The 180 files total 58.99 GB and are listed in `config/checkpoint_manifest.json`. Each file represents one fold and one seed. RIVA-Net needs 15 files; the plain setting uses the same weights. You can download only the files you need.
+## Model checkpoints
+
+The checkpoint files will be shared through Google Drive. The link has not been added yet. The [checkpoint catalog](config/checkpoint_manifest.json) records all 180 files and their SHA-256 hashes. RIVA-Net uses 15 files; its plain setting uses the same weights. The full set occupies 58.99 GB.
+
+After downloading the required files, import them from a local folder:
+
+```bash
+python scripts/fetch_checkpoints.py --source-dir /path/to/downloaded/checkpoints --model RIVA-Net
+python scripts/verify_package.py --assets-dir checkpoints --model RIVA-Net
+```
 
 For optional RIVA-Net inference, install `requirements-inference.txt` with a PyTorch build suited to your machine, then run:
 
 ```bash
-python scripts/fetch_checkpoints.py --model RIVA-Net
-python scripts/verify_package.py --assets-dir checkpoints --model RIVA-Net
 python scripts/infer_cell.py --cell-id cell_0000927 --images-root data/raw --assets-dir checkpoints
 ```
 
@@ -78,12 +81,12 @@ CPU inference uses FP32 and may differ slightly from the recorded CUDA AMP outpu
 | Folder | Contents |
 |---|---|
 | `src/rivanet_repro/` | Analysis, metrics, plotting, model definition and optional inference |
-| `scripts/` | Reproduction, validation and download tools |
+| `scripts/` | Reproduction, validation and data import tools |
 | `notebooks/` | Executed analysis and explanation notebooks |
 | `archive/` | Original model development notebooks and earlier analysis code |
-| `data/` | Reference manifests, splits, saved probabilities, calibration parameters, attribution arrays and input crops |
-| `results/` | Numerical results, figures and editable tables |
-| `config/` | Study settings, input mappings and checkpoint catalog |
+| `data/` | Reference manifests, splits, probabilities, calibration parameters, attribution arrays and input crops |
+| `results/analysis_tables/` | Numerical results used to check the reproduced analysis |
+| `config/` | Study settings, model protocols and checkpoint catalog |
 | `provenance/` | File hashes and validation records |
 | `environment/` | Tested and recorded software versions |
 

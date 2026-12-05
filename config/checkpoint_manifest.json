@@ -1806,5 +1806,8 @@
       "workspace_path": "Dataset/outputs/separated_runs/separated_v1/checkpoints/ViT-B16/fold_4/seed_2026/best_model.pt",
       "pretraining_terms": "See MODEL_CARD.md and third-party notices; the MIT code license does not relicense pretrained parameters or dataset-derived material."
     }
-  ]
+  ],
+  "checkpoint_provider": "google_drive",
+  "checkpoint_url": null,
+  "checkpoint_status": "link_pending"
 }

@@ -2,24 +2,9 @@
   "release_tag": "v1.0.0",
   "files": [
     {
-      "asset": "RIVA_Data_License_CC-BY-NC-4.0.txt",
-      "bytes": 19951,
-      "sha256": "5b26a143547ef6ef7da210d3f1ed5259811255d0e9a1237baf234d2ad8b9f3de"
-    },
-    {
-      "asset": "RIVA_Executed_Analysis.ipynb.gz",
-      "bytes": 32642810,
-      "sha256": "3d1de452711e002291212020c89e7bfaef74f4cd18a2fe8511f878bacdeca911"
-    },
-    {
-      "asset": "RIVA_Research_Results.zip",
-      "bytes": 83691962,
-      "sha256": "2bb356bd8d938acf78d0dc47f32a2e54cfe5c97fb616ed7a07b24b13b41ab49d"
-    },
-    {
-      "asset": "RIVA_Weights_License_Notice.txt",
-      "bytes": 900,
-      "sha256": "243e930e7bf4665b2540c607bb5e51daa1db4fc256f9333a3108bff995e76e66"
+      "asset": "CHECKPOINT_SHA256SUMS.txt",
+      "bytes": 19350,
+      "sha256": "a43ea7a26375ee6479a09200588fe1881e40ece9d543cb1ab538b1676b76937f"
     }
   ]
 }

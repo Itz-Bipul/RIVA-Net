@@ -1,0 +1,164 @@
+{
+  "representations_and_initialization": [
+    {
+      "pipeline": "ResNet50",
+      "input_representation": "Standard crop: 224 x 224",
+      "requested_pretrained_initialization": "torchvision ResNet50_Weights.DEFAULT",
+      "nominal_batch_size": 16,
+      "training_regimen": "B1",
+      "source_key": "NB01",
+      "observed_epochs_min_max": "10-23"
+    },
+    {
+      "pipeline": "EfficientNetV2-S",
+      "input_representation": "Standard crop: 224 x 224",
+      "requested_pretrained_initialization": "torchvision EfficientNet_V2_S_Weights.DEFAULT",
+      "nominal_batch_size": 8,
+      "training_regimen": "B1",
+      "source_key": "NB02",
+      "observed_epochs_min_max": "11-21"
+    },
+    {
+      "pipeline": "MobileNetV3-Large",
+      "input_representation": "Standard crop: 224 x 224",
+      "requested_pretrained_initialization": "torchvision MobileNet_V3_Large_Weights.DEFAULT",
+      "nominal_batch_size": 32,
+      "training_regimen": "B1",
+      "source_key": "NB03",
+      "observed_epochs_min_max": "10-21"
+    },
+    {
+      "pipeline": "ConvNeXt-Tiny",
+      "input_representation": "Standard crop: 224 x 224",
+      "requested_pretrained_initialization": "torchvision ConvNeXt_Tiny_Weights.DEFAULT",
+      "nominal_batch_size": 16,
+      "training_regimen": "B1",
+      "source_key": "NB04",
+      "observed_epochs_min_max": "9-22"
+    },
+    {
+      "pipeline": "Swin-Tiny",
+      "input_representation": "Standard crop: 224 x 224",
+      "requested_pretrained_initialization": "torchvision Swin_T_Weights.DEFAULT",
+      "nominal_batch_size": 8,
+      "training_regimen": "B1",
+      "source_key": "NB05",
+      "observed_epochs_min_max": "9-21"
+    },
+    {
+      "pipeline": "DINOv2",
+      "input_representation": "Standard crop: 224 x 224",
+      "requested_pretrained_initialization": "timm vit_small_patch14_dinov2.lvd142m",
+      "nominal_batch_size": 8,
+      "training_regimen": "B1",
+      "source_key": "NB06",
+      "observed_epochs_min_max": "13-32"
+    },
+    {
+      "pipeline": "CAHC-Net",
+      "input_representation": "Local 128 x 128 and context 320 x 320; shared encoder",
+      "requested_pretrained_initialization": "torchvision ConvNeXt_Tiny_Weights.DEFAULT",
+      "nominal_batch_size": 8,
+      "training_regimen": "B2",
+      "source_key": "NB07",
+      "observed_epochs_min_max": "9-23"
+    },
+    {
+      "pipeline": "ViT-B16",
+      "input_representation": "Standard crop: 224 x 224",
+      "requested_pretrained_initialization": "timm vit_base_patch16_224.augreg2_in21k_ft_in1k",
+      "nominal_batch_size": 16,
+      "training_regimen": "B1",
+      "source_key": "NB08",
+      "observed_epochs_min_max": "9-24"
+    },
+    {
+      "pipeline": "DeiT-S",
+      "input_representation": "Standard crop: 224 x 224",
+      "requested_pretrained_initialization": "timm deit_small_patch16_224.fb_in1k",
+      "nominal_batch_size": 32,
+      "training_regimen": "B1",
+      "source_key": "NB09",
+      "observed_epochs_min_max": "9-22"
+    },
+    {
+      "pipeline": "PVTv2-B2",
+      "input_representation": "Standard crop: 224 x 224",
+      "requested_pretrained_initialization": "timm pvt_v2_b2.in1k",
+      "nominal_batch_size": 16,
+      "training_regimen": "B1",
+      "source_key": "NB10",
+      "observed_epochs_min_max": "9-31"
+    },
+    {
+      "pipeline": "MaxViT-T",
+      "input_representation": "Standard crop: 224 x 224",
+      "requested_pretrained_initialization": "timm maxvit_tiny_tf_224.in1k",
+      "nominal_batch_size": 8,
+      "training_regimen": "B1",
+      "source_key": "NB11",
+      "observed_epochs_min_max": "9-20"
+    },
+    {
+      "pipeline": "RIVA-Net",
+      "input_representation": "Standard 224 x 224 and context 320 x 320 resized to 256 x 256; shared encoder",
+      "requested_pretrained_initialization": "timm convnext_tiny.fb_in22k_ft_in1k",
+      "nominal_batch_size": 16,
+      "training_regimen": "B3",
+      "source_key": "NB12",
+      "observed_epochs_min_max": "10-27"
+    },
+    {
+      "pipeline": "RIVA-Net-plain",
+      "input_representation": "Standard 224 x 224 and context 320 x 320 resized to 256 x 256; shared encoder",
+      "requested_pretrained_initialization": "timm convnext_tiny.fb_in22k_ft_in1k",
+      "nominal_batch_size": 16,
+      "training_regimen": "B3",
+      "source_key": "NB12",
+      "observed_epochs_min_max": "10-27"
+    }
+  ],
+  "training_and_preprocessing": [
+    {
+      "regimen": "B1: ten single-view baselines",
+      "supervision_loss": "Hard local unique modal labels; multiclass cross-entropy. No class weights or annotator reliability targets in the active single-view branch.",
+      "optimization_selection_source_configured": "AdamW; learning rate 1e-4; weight decay 1e-4; cosine schedule; cap 50 epochs; patience 8; gradient clipping 1; AMP float16; select best development macro-F1 checkpoint; no EMA in source.",
+      "augmentation_normalization": "Saved notebook output selects the torchvision fallback: random horizontal/vertical flips, rotation up to 180 degrees and ColorJitter(0.08,0.08,0.04,0.01); ImageNet RGB mean/std. No augmentation at evaluation."
+    },
+    {
+      "regimen": "B2: historical CAHC-Net",
+      "supervision_loss": "Training-fold Dawid-Skene reliability targets; effective-number class weights (beta 0.999); focal multiclass term (gamma 2), plus 0.5 binary BCE and 0.25 hierarchy-consistency MSE in source.",
+      "optimization_selection_source_configured": "AdamW; learning rate 1e-4; weight decay 1e-4; cosine schedule; cap 50 epochs; patience 8; gradient clipping 1; AMP float16; best development macro-F1 checkpoint. This is not the final RIVA-Net gate-control experiment.",
+      "augmentation_normalization": "Saved output selects the torchvision fallback; the local/context transforms are invoked independently in that path. Same transform family and ImageNet normalization as B1. The synchronized Albumentations branch is present in source but not selected in the saved output."
+    },
+    {
+      "regimen": "B3: RIVA-Net / RIVA-Net-plain (shared fits)",
+      "supervision_loss": "Hard local unique modal labels; cross-entropy with label smoothing 0.1. No learned annotator head, segmentation objective or ordinal loss.",
+      "optimization_selection_source_configured": "AdamW; encoder/head learning rates 1e-4/1e-3; weight decay 0.05; one-epoch warmup then cosine schedule; cap 50 epochs; patience 8; gradient clipping 1; AMP float16; EMA decay 0.999; best plain EMA development macro-F1. Drop path 0.1; head dropout 0.3; final gate bias initialized to -2.",
+      "augmentation_normalization": "Shared random 90-degree rotation and horizontal flip for the crop pair; independent ColorJitter(0.1,0.1,0.05,0.01) per branch. ImageNet RGB mean/std. Context crop resized with bicubic interpolation."
+    }
+  ],
+  "recorded_coverage_and_inference": [
+    {
+      "pipeline_group": "Ten single-view baselines and historical CAHC-Net",
+      "recorded_histories_completion_markers": "15 per family (165 histories across 11 families); nominal settings and observed epoch ranges in panels A/B.",
+      "held_out_prediction_coverage": "Each pipeline: 5 folds x 3 seeds; 14,866 unique cells.",
+      "inference_seed_aggregation": "Single-view/paired-view softmax as applicable; mean probabilities over three seeds. No TTA or prior adjustment in the source prediction path."
+    },
+    {
+      "pipeline_group": "RIVA-Net and RIVA-Net-plain",
+      "recorded_histories_completion_markers": "15 shared fitted EMA models and histories, with separate prediction files for the two inference labels.",
+      "held_out_prediction_coverage": "Each inference label: 5 folds x 3 seeds; 14,866 unique cells.",
+      "inference_seed_aggregation": "RIVA-Net: eight-view probability mean within seed, development-selected prior adjustment within seed, then three-seed mean. Plain: the same fitted weights, one paired-view pass per seed, no TTA/prior adjustment, then three-seed mean."
+    }
+  ],
+  "notes": [
+    "Configured settings are transcribed from notebook source; recorded histories, fold-seed coverage and completion markers are checked separately. They are not a reconstruction of every runtime override.",
+    "The requested pretrained identifiers are preserved exactly. DEFAULT aliases and unpinned library weights do not supply an immutable pretrained checkpoint hash.",
+    "ImageNet RGB normalization mean=(0.485,0.456,0.406), std=(0.229,0.224,0.225). All pipelines use the same stored outer-fold split and seeds 42,123,2026, with held-out predictions pooled over 14,866 retained references in 111 filename groups.",
+    "RIVA-Net-plain and RIVA-Net share 15 fitted models, rather than representing 30 independently trained models. The benchmark has 13 evaluated pipelines and 12 model families with recorded histories.",
+    "Development-selected prior strengths and fold-specific temperatures are distinct operations. Primary benchmark/inference-comparison scores precede temperature scaling; the existing temperature parameters are reused only in the specified probability-quality stage.",
+    "No matched architectural training control is supplied by these historical comparisons. No training, inference, optimizer step or calibrator fit was performed to construct this table.",
+    "Original notebook source and packaged hashes are recorded in provenance/notebook_transformations.json. Observed epoch ranges come from existing training_history_diagnostics.csv."
+  ]
+}
