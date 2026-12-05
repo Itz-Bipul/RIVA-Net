@@ -13,7 +13,7 @@ The package was validated without training, calibration fitting, model inference
 | Fitted checkpoints | All 180 files independently read back and SHA-256 matched after staging (58.99 GB) |
 | Numerical tests | Seven unit tests passed |
 | Citation metadata | CITATION.cff validates against the official CFF schema; author placeholder retained |
-| Notebooks | Both analysis notebooks executed in fresh kernels with zero errors; schemas validated |
+| Notebooks | Both notebooks executed without errors; tables and all 11 numerical figures are saved in the notebook files |
 | Packaging | Python wheel built successfully |
 | Figure generation | Three numerical main figures and all eight supplementary figures regenerated from saved records; manual draw.io diagrams preserved |
 

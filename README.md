@@ -22,6 +22,13 @@ The main analysis uses saved predictions to reproduce the manuscript results. It
 
 RIVA-Net and RIVA-Net-plain use the same fitted weights. Their comparison measures changes in inference, rather than the effect of removing the context gate. The difference from PVTv2-B2 is inconclusive. See the [study limitations](docs/RESEARCH_LIMITATIONS.md).
 
+## Notebooks
+
+- [Manuscript results](notebooks/01_Reproduce_Manuscript_Results.ipynb): saved tables, statistical checks and nine numerical figures.
+- [Saved explanations](notebooks/02_Review_Saved_XAI.ipynb): results for 16 selected cells and two explanation panels.
+
+Both notebooks include executed outputs. The saved results can be inspected without running the cells.
+
 ## Run the analysis
 
 Use Python 3.11 or later. The original analysis used Python 3.12; this package was also tested with Python 3.11. Run these commands from the repository root:

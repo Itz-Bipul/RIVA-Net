@@ -2029,13 +2029,13 @@
     },
     {
       "path": "notebooks/01_Reproduce_Manuscript_Results.ipynb",
-      "bytes": 3944,
-      "sha256": "8c1380c14cc63046e45758d5683d875cfc707bc9cc473c952705bc1e49e43c1b"
+      "bytes": 2495456,
+      "sha256": "27194398053fc81ae03681f31b28add1807ddebed76d27fbb0a62cdcff5fe183"
     },
     {
       "path": "notebooks/02_Review_Saved_XAI.ipynb",
-      "bytes": 3008,
-      "sha256": "f0e831fa3087bc0802fef54030238d276e714d031ee930891e01c0df3eb13895"
+      "bytes": 9529766,
+      "sha256": "90f595c8a23e2de1816ce370d97d8fe1cd9082b5cd2bbbbd9e9729697fb0db35"
     },
     {
       "path": "provenance/checkpoint_readback.json",
@@ -2059,8 +2059,8 @@
     },
     {
       "path": "provenance/final_packaging_checks.json",
-      "bytes": 2248,
-      "sha256": "054b91ba9a79a9509e44d62ee06d199127fdc88120a0e61408692660c0626dac"
+      "bytes": 3051,
+      "sha256": "e8985ba5b2bed1fecabf2aa5f03b97e96744e6ba3a713884d86d680a0a64fb5d"
     },
     {
       "path": "provenance/image_verification.json",
@@ -2074,8 +2074,8 @@
     },
     {
       "path": "provenance/notebook_execution.json",
-      "bytes": 615,
-      "sha256": "fed4caf662c48a9c9c2dc7f6ced0a3f09de4428a2764d547fb969049d2d6e284"
+      "bytes": 1268,
+      "sha256": "b1a936dd236c625976f33e98f7029bd8a3e1289c2a17b1110d1eda34af9f07ba"
     },
     {
       "path": "provenance/notebook_transformations.json",
@@ -2114,8 +2114,8 @@
     },
     {
       "path": "provenance/VALIDATION.md",
-      "bytes": 1769,
-      "sha256": "10df964a33cccc4f734c87e0d3c67c758b7459389cb52395e30aaf2be02b36d0"
+      "bytes": 1811,
+      "sha256": "719959e4ae11198ee6c3bbd0910a69b61263e21148440bff26752eef923c7749"
     },
     {
       "path": "pyproject.toml",
@@ -2124,8 +2124,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6585,
-      "sha256": "e16be35a37c0b27445f90f2d36b416e38091fc71669140d9255dfd3a9f592b9e"
+      "bytes": 6964,
+      "sha256": "3a9531afac005e836a36768d573e21599b7f9e0672446c51f45b084f9508c326"
     },
     {
       "path": "RELEASE_NOTES.md",
