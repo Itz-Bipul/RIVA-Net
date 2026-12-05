@@ -134,8 +134,13 @@
     },
     {
       "path": "config/release.json",
-      "bytes": 227,
-      "sha256": "0612b255ce6e0cdde6c3742e2b6e495621a4b3d0771e6016e582108cf8831084"
+      "bytes": 433,
+      "sha256": "a662bb40fd6b164656e73242a47d02d9b9dbe8d3966a430770be5978ccf6d47a"
+    },
+    {
+      "path": "config/shared_checkpoint_manifest.json",
+      "bytes": 8637,
+      "sha256": "93afbec81d58af4542117ca73334fe5d2e049c5b8c8030ddda93f457a6e7460f"
     },
     {
       "path": "config/study.json",
@@ -1899,8 +1904,8 @@
     },
     {
       "path": "docs/MODEL_CARD.md",
-      "bytes": 1733,
-      "sha256": "c72882d5dfbc8dc485d5b3c2f58519f4681ca34aa9b5c2e4551d5facf0a5bf14"
+      "bytes": 1870,
+      "sha256": "c74c996bec7dd7b6cecd38c5e93c1307b2d09345a51cb4b769c1c6a53a34d811"
     },
     {
       "path": "docs/REPRODUCIBILITY.md",
@@ -1994,8 +1999,8 @@
     },
     {
       "path": "provenance/final_packaging_checks.json",
-      "bytes": 4132,
-      "sha256": "ea01621c78a366050705da9a3c434850838fe5e3f6a2be58547062c30addc187"
+      "bytes": 4020,
+      "sha256": "b7bbb89fe92fc7c15a35341fadb75e295f93630e63e46022f049897f6e0a70ea"
     },
     {
       "path": "provenance/image_verification.json",
@@ -2059,8 +2064,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5775,
-      "sha256": "6be8f0f6762d5c008c597c1edebe998841d096ac0d17d86434d44f4544c5199a"
+      "bytes": 6151,
+      "sha256": "329bc2a474765424cc11a87c99613303d61bd2624c5641c9b25a43c7d4e5de11"
     },
     {
       "path": "RELEASE_NOTES.md",

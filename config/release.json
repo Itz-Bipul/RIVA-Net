@@ -4,5 +4,11 @@
   "repository_url": "https://github.com/Itz-Bipul/RIVA-Net",
   "checkpoint_provider": "google_drive",
   "checkpoint_url": null,
-  "checkpoint_status": "link_pending"
+  "checkpoint_status": "link_pending",
+  "shared_checkpoint_models": [
+    "RIVA-Net"
+  ],
+  "shared_checkpoint_files": 15,
+  "shared_checkpoint_bytes": 1724088525,
+  "shared_checkpoint_manifest": "config/shared_checkpoint_manifest.json"
 }

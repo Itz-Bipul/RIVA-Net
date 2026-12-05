@@ -27,11 +27,8 @@
     "exit_code": 0
   },
   "release_assets": {
-    "checkpoint_files": 180,
-    "checkpoint_bytes": 58985881053,
-    "checkpoint_hash_readback": "All 180 independently verified previously; full record in checkpoint_readback.json. Final size/catalog check passed.",
-    "additional_files": 4,
-    "additional_hashes_verified": true
+    "checkpoint_binaries": 0,
+    "full_catalog_checksum_lists": 1
   },
   "figures_visually_reviewed": [
     "Figure_3",
@@ -119,6 +116,11 @@
     "provider": "Google Drive",
     "url": null,
     "status": "link_pending",
+    "shared_models": [
+      "RIVA-Net"
+    ],
+    "shared_files": 15,
+    "shared_bytes": 1724088525,
     "binaries_in_github_release": false
   },
   "current_sharing_checks": {
