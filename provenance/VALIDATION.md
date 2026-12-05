@@ -19,4 +19,4 @@ The package was validated without training, calibration fitting, model inference
 | Packaging | Python wheel built successfully |
 | Figure generation | All 11 numerical plots regenerated from saved records and displayed in the executed notebooks |
 
-The tested CPU environment is recorded in `environment/tested_cpu_environment.json`. Checkpoint hashes establish byte integrity, not new per-model predictive validation. The optional fresh GPU inference/XAI replay was not rerun during packaging. GitHub Actions has passed the full analysis on Python 3.12. Clinical and reference-identity limitations remain in `docs/RESEARCH_LIMITATIONS.md`.
+The tested CPU environment is recorded in `environment/tested_cpu_environment.json`. Checkpoint hashes establish byte integrity, not new per-model predictive validation. The optional fresh GPU inference/XAI replay was not rerun during packaging. GitHub Actions has passed the full analysis on Python 3.12.

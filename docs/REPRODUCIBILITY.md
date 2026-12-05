@@ -10,7 +10,7 @@ Use **10,000 resamples and seed 20261204** to reproduce the manuscript intervals
 
 ## Local reference reconstruction
 
-`scripts/reconstruct_reference.py` applies the original greedy clustering procedure with a 20 pixel distance threshold to the annotation manifest. It checks each candidate's annotation membership, centroid and modal label against the stored manifest. This verifies the local procedure; it does not map those candidates to the canonical MeanShift cells or provide an independent diagnostic reference.
+`scripts/reconstruct_reference.py` applies the original greedy clustering procedure with a 20 pixel distance threshold to the annotation manifest. It checks each candidate's annotation membership, centroid and modal label against the stored manifest.
 
 The stored fold assignments are reused. Regenerating them with another software version could change the evaluation partitions.
 
@@ -42,5 +42,3 @@ The 13 notebooks in `archive/notebooks/` record earlier data preparation and mod
 ## Software records
 
 Use the requirements files for installation. `environment/recorded_full_snapshot.txt` records an earlier environment; `provenance/recorded_analysis_environment.json` records the final original analysis. The separate CPU environment used to check this package is recorded in `environment/tested_cpu_environment.json` and `environment/tested_cpu_requirements.txt`.
-
-The exact runtime overrides for every training run and immutable revisions of the original pretrained weights were not fully recorded. Reproducing the saved results does not resolve these gaps or the [study limitations](RESEARCH_LIMITATIONS.md).

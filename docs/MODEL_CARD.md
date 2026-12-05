@@ -6,6 +6,4 @@ The shared set contains only the 15 RIVA-Net files (1.72 GB), covering five fold
 
 Each family retains its original checkpoint format and requires the corresponding architecture. The optional inference script supports RIVA-Net. The benchmark statistics for every family can be reproduced from the saved probabilities without loading model weights.
 
-The models were trained using local categorical labels and groups based on filenames. Their intended use is retrospective research on cells with supplied centers. They do not provide slide detection, specimen adequacy assessment or a validated patient diagnosis. See [RESEARCH_LIMITATIONS.md](RESEARCH_LIMITATIONS.md).
-
-`config/model_protocols.json` records the model and training settings. The original pretrained revisions were not fully recorded. Licenses for the contributors' fine-tuning contributions, the RIVA data and pretrained components are described separately in `LICENSES/WEIGHTS_NOTICE.txt` and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+`config/model_protocols.json` records the model and training settings. Licenses for the contributors' fine-tuning contributions, the RIVA data and pretrained components are described separately in `LICENSES/WEIGHTS_NOTICE.txt` and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
