@@ -59,7 +59,7 @@ python scripts/verify_images.py --images-root data/raw
 
 ## Model checkpoints
 
-Only the **15 RIVA-Net checkpoints (1.72 GB)** are planned for sharing through Google Drive: five stored outer folds and three seeds. The link is pending. The full and plain settings use the same weights, and the seed 42 files support the selected explanation cases. The [shared checkpoint manifest](config/shared_checkpoint_manifest.json) lists these 15 files and their hashes.
+[Download the 15 RIVA-Net checkpoints (1.72 GB) from Google Drive](https://drive.google.com/drive/folders/1ihmK4oOqCX0NmfHrkA1JMUL9gfOKG6BI). The set covers five stored outer folds and three seeds. The full and plain settings use the same weights, and the seed 42 files support the selected explanation cases. The [shared checkpoint manifest](config/shared_checkpoint_manifest.json) lists the 15 files, individual download links and SHA-256 hashes. All files were downloaded anonymously and matched the original hashes.
 
 The [complete checkpoint catalog](config/checkpoint_manifest.json) records all 180 benchmark fits for provenance. Baseline checkpoint files are not included in the shared set. Their recorded comparison metrics can be reproduced from the saved probabilities without loading their weights.
 

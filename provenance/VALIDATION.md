@@ -11,6 +11,7 @@ The package was validated without training, calibration fitting, model inference
 | Local reference reconstruction | All 16,211 candidates, memberships, centroids and modal targets matched; 1,345 ties |
 | Source images | All 959 patch SHA-256 values matched the original image inventory |
 | Fitted checkpoints | All 180 files independently read back and SHA-256 matched after staging (58.99 GB) |
+| Shared RIVA-Net checkpoints | All 15 files and five supporting files downloaded without sign-in; every SHA-256 matched the original upload folder |
 | Numerical tests | Seven unit tests passed |
 | Citation metadata | CITATION.cff validates against the official CFF schema; author placeholder retained |
 | Notebooks | Both notebooks executed without errors; tables and all 11 numerical figures are saved in the notebook files |

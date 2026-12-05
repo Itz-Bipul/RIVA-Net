@@ -1,5 +1,6 @@
 Fitted checkpoint files are shared separately from the code repository.
-Google Drive will host the files once its link is available.
+Google Drive hosts the shared RIVA-Net files. The current folder link is
+recorded in config/release.json.
 The contributors' original fine-tuning contributions are provided under
 Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
 The full CC BY-NC 4.0 text is in RIVA_DATA_CC_BY_NC_4.0.txt.

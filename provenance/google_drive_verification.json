@@ -1,0 +1,172 @@
+{
+  "verified_date": "2026-12-06",
+  "folder_url": "https://drive.google.com/drive/folders/1ihmK4oOqCX0NmfHrkA1JMUL9gfOKG6BI",
+  "public_files_verified": 20,
+  "checkpoints_verified": 15,
+  "checkpoint_bytes": 1724088525,
+  "verification": "Anonymous downloads were streamed through SHA-256 and matched against the original selected upload folder. Checkpoints were not deserialized or evaluated.",
+  "files": [
+    {
+      "name": "DATA_LICENSE.txt",
+      "drive_file_id": "1z6E1B9-hQGfE-aoa86kENm7W56OMYXNv",
+      "bytes": 19951,
+      "sha256": "5b26a143547ef6ef7da210d3f1ed5259811255d0e9a1237baf234d2ad8b9f3de",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "README.txt",
+      "drive_file_id": "19wXmhUJH3dU7j5xJQZSPxyA_dBaUJNCE",
+      "bytes": 832,
+      "sha256": "48d4aa39f278d6d5fba43b46d8e4f583d84ce57bb8d730897b33adcd54da7132",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "drive_file_id": "1p8cutj-SnJVFAjr5N5RKm5M5HaSJQcJE",
+      "bytes": 1590,
+      "sha256": "0d0b2cd8115d9b7f084d95727f364059ef2119868bb93df98a0cb3a7fab9eb5d",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "WEIGHTS_NOTICE.txt",
+      "drive_file_id": "1nseO1z3xJx5onHVKGauwoGNvAiDAdyCp",
+      "bytes": 933,
+      "sha256": "be185c164e1e58ac9cacf9acafd07068817c1dfadebc5dbf5bd2e241ac40c0d0",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "checkpoint_manifest.json",
+      "drive_file_id": "15ub5DmE3xYqrV1MIrPNrv2OvsHGio2Fk",
+      "bytes": 8637,
+      "sha256": "93afbec81d58af4542117ca73334fe5d2e049c5b8c8030ddda93f457a6e7460f",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-0--seed-123.pt",
+      "drive_file_id": "1YDPS7zsm_sCqKus_AlqLQL8J3L05aswO",
+      "bytes": 114939235,
+      "sha256": "428017bcfc87af3196a1a6acfe07e46d6192b6fba74dba7f69931fa55ebb467b",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-0--seed-2026.pt",
+      "drive_file_id": "1ViJqVBZc8hVFA6NAFEud95oC6bKgWU1V",
+      "bytes": 114939235,
+      "sha256": "ca76bac26d735640100437cc36d23de3183c207ba4eaac90873c7d41f3e7f4e2",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-0--seed-42.pt",
+      "drive_file_id": "1v9WlgNZsapfmNukaxvXYHcoySHCZM4v7",
+      "bytes": 114939235,
+      "sha256": "a63505d27bfd83206668f8cc63931ee65b28a5ef836fb2f7e692ccca3b4d32b5",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-1--seed-123.pt",
+      "drive_file_id": "1auSZwajYiCSMWXmt5H-wAa1BQP4kZL9g",
+      "bytes": 114939235,
+      "sha256": "9618ea9a5f489d1c4802ef6e697556a3670f3ae35a5316aa4ea74759a7ba8aa3",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-1--seed-2026.pt",
+      "drive_file_id": "1NuVCU6nSA_mxh_dSOrbmnjIDjno9Dk83",
+      "bytes": 114939235,
+      "sha256": "b0f7eb73d9e2885da3d2f5e26823563fd81d8b926e672189bd91e800c29adf29",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-1--seed-42.pt",
+      "drive_file_id": "1BOQ4iXK-9Mz-TmS0tPL13VwnNwi77zc5",
+      "bytes": 114939235,
+      "sha256": "6dcbac6b4b050ee75410046a3f55c7611a15fe43f142492605536877d16ec8b1",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-2--seed-123.pt",
+      "drive_file_id": "1c2jTW5gOeUtvSsZdWwWrszrxH6leJoSz",
+      "bytes": 114939235,
+      "sha256": "eb3e53194830e73f97d611d55568ece952741831529a5aa0a0ae410b62706491",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-2--seed-2026.pt",
+      "drive_file_id": "1-cVS5BVz1WekAwjbYpVA2OizY1MU9hRd",
+      "bytes": 114939235,
+      "sha256": "3f5f9fc5237e0a39f977c8d157a15800de15a58b14a0b9a4c2c1f4d7fa43ce69",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-2--seed-42.pt",
+      "drive_file_id": "1Fc-V69bNBK0FmPgfUIF3R1rGqNLEkNQg",
+      "bytes": 114939235,
+      "sha256": "b2a86f676a9d9bb1364e425274daf5c58b05a64d8754c43c699fe7ad5af9a8e6",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-3--seed-123.pt",
+      "drive_file_id": "1amf37NGINiEZtP_6BxUwloSQbh5kuoWi",
+      "bytes": 114939235,
+      "sha256": "90d488334cc6bd1097be5ed1ff2bed1cf1c2f81f940a678bd09d0e5325760ea4",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-3--seed-2026.pt",
+      "drive_file_id": "1fvz0eyKWDeaoqeJ1ki82d13U_vxhHuTW",
+      "bytes": 114939235,
+      "sha256": "6ae79fa656629f3f02415681acef9ed7a3c207189dee8bf25114a486099b6392",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-3--seed-42.pt",
+      "drive_file_id": "1fp2SRStr0Ml_7ZIuUrXkP12AI5KoQgFo",
+      "bytes": 114939235,
+      "sha256": "ede5f04c5e73a46a7abe1f846c7a1804b723614d010e8c36cd097182f4144da0",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-4--seed-123.pt",
+      "drive_file_id": "1ZQkjzJRMaP5S3vDnLSAKS7neKsD84yjK",
+      "bytes": 114939235,
+      "sha256": "28d251b07014b0d219c0cd113f4b202351144844c176c9a2356c2d1bf6c49d9b",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-4--seed-2026.pt",
+      "drive_file_id": "1UY7m0JsoL31RcLDaAFK_t_i5X0ASn4MX",
+      "bytes": 114939235,
+      "sha256": "0ebee9795144c63b01d30354bf2a1c62194d1e27556ebcb93699567980678855",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    },
+    {
+      "name": "weights--RIVA-Net--fold-4--seed-42.pt",
+      "drive_file_id": "1rZxz-zgWnoMaM7Yljwzrf12wk2bnO51W",
+      "bytes": 114939235,
+      "sha256": "cbbc6f51f423491fcc41677f6d6cc1eabd7293b987585a1d922afc35c919aabd",
+      "anonymous_download_verified": true,
+      "matches_original": true
+    }
+  ],
+  "model_training": false,
+  "model_inference": false
+}

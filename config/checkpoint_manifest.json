@@ -4,7 +4,7 @@
   "repository_url": "https://github.com/Itz-Bipul/RIVA-Net",
   "unique_fitted_models": 180,
   "pipeline_labels": 13,
-  "notes": "RIVA-Net-plain shares RIVA-Net weights; no duplicate plain checkpoint asset is distributed.",
+  "notes": "The Google Drive folder contains only the 15 RIVA-Net checkpoints. Full and plain settings share these weights. The catalog also records baseline fits for provenance; baseline checkpoint binaries are not included in the shared set.",
   "files": [
     {
       "model": "RIVA-Net",
@@ -1808,6 +1808,10 @@
     }
   ],
   "checkpoint_provider": "google_drive",
-  "checkpoint_url": null,
-  "checkpoint_status": "link_pending"
+  "checkpoint_url": "https://drive.google.com/drive/folders/1ihmK4oOqCX0NmfHrkA1JMUL9gfOKG6BI",
+  "checkpoint_status": "available",
+  "shared_checkpoint_models": [
+    "RIVA-Net"
+  ],
+  "shared_checkpoint_files": 15
 }

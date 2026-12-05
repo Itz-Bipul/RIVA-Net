@@ -114,14 +114,16 @@
   "sharing_scope": "Research code, input data, numerical results and notebook outputs. Standalone manuscript exports and literature review files are excluded.",
   "checkpoint_storage": {
     "provider": "Google Drive",
-    "url": null,
-    "status": "link_pending",
+    "url": "https://drive.google.com/drive/folders/1ihmK4oOqCX0NmfHrkA1JMUL9gfOKG6BI",
+    "status": "available",
     "shared_models": [
       "RIVA-Net"
     ],
     "shared_files": 15,
     "shared_bytes": 1724088525,
-    "binaries_in_github_release": false
+    "binaries_in_github_release": false,
+    "anonymous_downloads_verified": true,
+    "sha256_verified": true
   },
   "current_sharing_checks": {
     "citation_schema": "passed",
@@ -131,11 +133,12 @@
     "numerical_table_comparisons_passed": 15,
     "analysis_rechecked_without_manuscript_exports": true,
     "checkpoint_provider": "Google Drive",
-    "checkpoint_url": null,
-    "pending_link_message_checked": true,
+    "checkpoint_url": "https://drive.google.com/drive/folders/1ihmK4oOqCX0NmfHrkA1JMUL9gfOKG6BI",
     "training": false,
     "model_inference": false,
     "standalone_manuscript_exports": false,
-    "literature_review": false
+    "literature_review": false,
+    "checkpoint_status": "available",
+    "checkpoint_download_guidance_checked": true
   }
 }

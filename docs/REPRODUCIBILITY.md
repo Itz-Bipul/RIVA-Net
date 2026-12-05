@@ -16,7 +16,7 @@ The stored fold assignments are reused. Regenerating them with another software 
 
 ## Optional checkpoint inference
 
-Install `requirements-inference.txt` with a PyTorch build suited to the machine. Download the original RIVA images and obtain the required checkpoints from the shared Google Drive folder once its link is available. Import them with `scripts/fetch_checkpoints.py --source-dir PATH`. `infer_cell.py` finds the test fold from the cell's filename group. Its modes are:
+Install `requirements-inference.txt` with a PyTorch build suited to the machine. Download the original RIVA images and obtain the required checkpoints from the [shared Google Drive folder](https://drive.google.com/drive/folders/1ihmK4oOqCX0NmfHrkA1JMUL9gfOKG6BI). Import them with `scripts/fetch_checkpoints.py --source-dir PATH`. `infer_cell.py` finds the test fold from the cell's filename group. Its modes are:
 
 - `full`: three seeds, eight test time transformations and prior adjustment within each seed.
 - `plain`: the mean of three seed probabilities without augmentation or prior adjustment.
