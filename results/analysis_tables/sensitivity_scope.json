@@ -1,0 +1,8 @@
+{
+  "robustness_rows": 832,
+  "robustness_cells": 64,
+  "robustness_groups": 44,
+  "shortcut_rows": 320,
+  "shortcut_cells": 64,
+  "interpretation": "Exploratory perturbation sensitivity, not acquisition-site validation or causal shortcut evidence."
+}

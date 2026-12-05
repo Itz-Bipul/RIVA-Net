@@ -1,0 +1,353 @@
+[
+  {
+    "Pipeline": "CAHC-Net",
+    "Uncertainty measure": "1 − max probability",
+    "Error AUROC": "0.6695",
+    "Error AP": "0.6405",
+    "AURC": "0.3577",
+    "Excess AURC": "0.2122",
+    "Error prevalence": "0.4884"
+  },
+  {
+    "Pipeline": "CAHC-Net",
+    "Uncertainty measure": "Predictive entropy",
+    "Error AUROC": "0.6622",
+    "Error AP": "0.6343",
+    "AURC": "0.3584",
+    "Excess AURC": "0.2129",
+    "Error prevalence": "0.4884"
+  },
+  {
+    "Pipeline": "CAHC-Net",
+    "Uncertainty measure": "Ensemble MI",
+    "Error AUROC": "0.6239",
+    "Error AP": "0.5960",
+    "AURC": "0.3975",
+    "Excess AURC": "0.2520",
+    "Error prevalence": "0.4884"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Uncertainty measure": "1 − max probability",
+    "Error AUROC": "0.6580",
+    "Error AP": "0.6359",
+    "AURC": "0.3640",
+    "Excess AURC": "0.2163",
+    "Error prevalence": "0.4917"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Uncertainty measure": "Predictive entropy",
+    "Error AUROC": "0.6548",
+    "Error AP": "0.6290",
+    "AURC": "0.3643",
+    "Excess AURC": "0.2166",
+    "Error prevalence": "0.4917"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Uncertainty measure": "Ensemble MI",
+    "Error AUROC": "0.6337",
+    "Error AP": "0.5972",
+    "AURC": "0.3764",
+    "Excess AURC": "0.2287",
+    "Error prevalence": "0.4917"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Uncertainty measure": "1 − max probability",
+    "Error AUROC": "0.6413",
+    "Error AP": "0.6938",
+    "AURC": "0.4667",
+    "Excess AURC": "0.2462",
+    "Error prevalence": "0.5856"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Uncertainty measure": "Predictive entropy",
+    "Error AUROC": "0.6488",
+    "Error AP": "0.6912",
+    "AURC": "0.4603",
+    "Excess AURC": "0.2398",
+    "Error prevalence": "0.5856"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Uncertainty measure": "Ensemble MI",
+    "Error AUROC": "0.6114",
+    "Error AP": "0.6692",
+    "AURC": "0.4912",
+    "Excess AURC": "0.2707",
+    "Error prevalence": "0.5856"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Uncertainty measure": "1 − max probability",
+    "Error AUROC": "0.6641",
+    "Error AP": "0.6425",
+    "AURC": "0.3605",
+    "Excess AURC": "0.2110",
+    "Error prevalence": "0.4943"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Uncertainty measure": "Predictive entropy",
+    "Error AUROC": "0.6668",
+    "Error AP": "0.6432",
+    "AURC": "0.3585",
+    "Excess AURC": "0.2090",
+    "Error prevalence": "0.4943"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Uncertainty measure": "Ensemble MI",
+    "Error AUROC": "0.6200",
+    "Error AP": "0.5880",
+    "AURC": "0.3900",
+    "Excess AURC": "0.2405",
+    "Error prevalence": "0.4943"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Uncertainty measure": "1 − max probability",
+    "Error AUROC": "0.6666",
+    "Error AP": "0.6595",
+    "AURC": "0.3739",
+    "Excess AURC": "0.2138",
+    "Error prevalence": "0.5096"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Uncertainty measure": "Predictive entropy",
+    "Error AUROC": "0.6707",
+    "Error AP": "0.6632",
+    "AURC": "0.3715",
+    "Excess AURC": "0.2113",
+    "Error prevalence": "0.5096"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Uncertainty measure": "Ensemble MI",
+    "Error AUROC": "0.6615",
+    "Error AP": "0.6496",
+    "AURC": "0.3769",
+    "Excess AURC": "0.2167",
+    "Error prevalence": "0.5096"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Uncertainty measure": "1 − max probability",
+    "Error AUROC": "0.6786",
+    "Error AP": "0.6513",
+    "AURC": "0.3506",
+    "Excess AURC": "0.2018",
+    "Error prevalence": "0.4933"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Uncertainty measure": "Predictive entropy",
+    "Error AUROC": "0.6805",
+    "Error AP": "0.6516",
+    "AURC": "0.3490",
+    "Excess AURC": "0.2001",
+    "Error prevalence": "0.4933"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Uncertainty measure": "Ensemble MI",
+    "Error AUROC": "0.6411",
+    "Error AP": "0.6039",
+    "AURC": "0.3776",
+    "Excess AURC": "0.2288",
+    "Error prevalence": "0.4933"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Uncertainty measure": "1 − max probability",
+    "Error AUROC": "0.6674",
+    "Error AP": "0.6488",
+    "AURC": "0.3695",
+    "Excess AURC": "0.2081",
+    "Error prevalence": "0.5113"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Uncertainty measure": "Predictive entropy",
+    "Error AUROC": "0.6686",
+    "Error AP": "0.6470",
+    "AURC": "0.3685",
+    "Excess AURC": "0.2071",
+    "Error prevalence": "0.5113"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Uncertainty measure": "Ensemble MI",
+    "Error AUROC": "0.6376",
+    "Error AP": "0.6225",
+    "AURC": "0.3883",
+    "Excess AURC": "0.2269",
+    "Error prevalence": "0.5113"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Uncertainty measure": "1 − max probability",
+    "Error AUROC": "0.6638",
+    "Error AP": "0.6316",
+    "AURC": "0.3534",
+    "Excess AURC": "0.2089",
+    "Error prevalence": "0.4867"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Uncertainty measure": "Predictive entropy",
+    "Error AUROC": "0.6660",
+    "Error AP": "0.6347",
+    "AURC": "0.3511",
+    "Excess AURC": "0.2067",
+    "Error prevalence": "0.4867"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Uncertainty measure": "Ensemble MI",
+    "Error AUROC": "0.6435",
+    "Error AP": "0.6030",
+    "AURC": "0.3663",
+    "Excess AURC": "0.2218",
+    "Error prevalence": "0.4867"
+  },
+  {
+    "Pipeline": "RIVA-Net",
+    "Uncertainty measure": "1 − max probability",
+    "Error AUROC": "0.6623",
+    "Error AP": "0.6246",
+    "AURC": "0.3578",
+    "Excess AURC": "0.2222",
+    "Error prevalence": "0.4734"
+  },
+  {
+    "Pipeline": "RIVA-Net",
+    "Uncertainty measure": "Predictive entropy",
+    "Error AUROC": "0.6537",
+    "Error AP": "0.6172",
+    "AURC": "0.3656",
+    "Excess AURC": "0.2299",
+    "Error prevalence": "0.4734"
+  },
+  {
+    "Pipeline": "RIVA-Net",
+    "Uncertainty measure": "Ensemble MI",
+    "Error AUROC": "0.6075",
+    "Error AP": "0.5716",
+    "AURC": "0.3828",
+    "Excess AURC": "0.2471",
+    "Error prevalence": "0.4734"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Uncertainty measure": "1 − max probability",
+    "Error AUROC": "0.6624",
+    "Error AP": "0.6170",
+    "AURC": "0.3433",
+    "Excess AURC": "0.2103",
+    "Error prevalence": "0.4691"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Uncertainty measure": "Predictive entropy",
+    "Error AUROC": "0.6656",
+    "Error AP": "0.6212",
+    "AURC": "0.3424",
+    "Excess AURC": "0.2094",
+    "Error prevalence": "0.4691"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Uncertainty measure": "Ensemble MI",
+    "Error AUROC": "0.6340",
+    "Error AP": "0.5832",
+    "AURC": "0.3625",
+    "Excess AURC": "0.2295",
+    "Error prevalence": "0.4691"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Uncertainty measure": "1 − max probability",
+    "Error AUROC": "0.6658",
+    "Error AP": "0.6465",
+    "AURC": "0.3601",
+    "Excess AURC": "0.2108",
+    "Error prevalence": "0.4940"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Uncertainty measure": "Predictive entropy",
+    "Error AUROC": "0.6708",
+    "Error AP": "0.6470",
+    "AURC": "0.3568",
+    "Excess AURC": "0.2075",
+    "Error prevalence": "0.4940"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Uncertainty measure": "Ensemble MI",
+    "Error AUROC": "0.6354",
+    "Error AP": "0.6027",
+    "AURC": "0.3770",
+    "Excess AURC": "0.2276",
+    "Error prevalence": "0.4940"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Uncertainty measure": "1 − max probability",
+    "Error AUROC": "0.6715",
+    "Error AP": "0.6412",
+    "AURC": "0.3431",
+    "Excess AURC": "0.2025",
+    "Error prevalence": "0.4810"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Uncertainty measure": "Predictive entropy",
+    "Error AUROC": "0.6752",
+    "Error AP": "0.6469",
+    "AURC": "0.3414",
+    "Excess AURC": "0.2008",
+    "Error prevalence": "0.4810"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Uncertainty measure": "Ensemble MI",
+    "Error AUROC": "0.6417",
+    "Error AP": "0.6116",
+    "AURC": "0.3688",
+    "Excess AURC": "0.2282",
+    "Error prevalence": "0.4810"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Uncertainty measure": "1 − max probability",
+    "Error AUROC": "0.6658",
+    "Error AP": "0.6692",
+    "AURC": "0.3936",
+    "Excess AURC": "0.2141",
+    "Error prevalence": "0.5357"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Uncertainty measure": "Predictive entropy",
+    "Error AUROC": "0.6674",
+    "Error AP": "0.6656",
+    "AURC": "0.3914",
+    "Excess AURC": "0.2118",
+    "Error prevalence": "0.5357"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Uncertainty measure": "Ensemble MI",
+    "Error AUROC": "0.6406",
+    "Error AP": "0.6485",
+    "AURC": "0.4173",
+    "Excess AURC": "0.2378",
+    "Error prevalence": "0.5357"
+  }
+]

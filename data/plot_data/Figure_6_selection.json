@@ -1,0 +1,9 @@
+{
+  "ids": [
+    "cell_0000927",
+    "cell_0010351",
+    "cell_0003422",
+    "cell_0003767"
+  ],
+  "rule": "Fixed first selected NILM-correct, ASC-US-error, HSIL-error and SCC-correct cases from the existing selection; no attribution quality screening."
+}

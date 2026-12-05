@@ -1,0 +1,1088 @@
+{
+  "passed": true,
+  "files": 180,
+  "bytes": 58985881053,
+  "elapsed_seconds": 107.95329928398132,
+  "checks": [
+    {
+      "asset": "weights--RIVA-Net--fold-0--seed-42.pt",
+      "bytes": 114939235,
+      "sha256": "a63505d27bfd83206668f8cc63931ee65b28a5ef836fb2f7e692ccca3b4d32b5",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-0--seed-123.pt",
+      "bytes": 114939235,
+      "sha256": "428017bcfc87af3196a1a6acfe07e46d6192b6fba74dba7f69931fa55ebb467b",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-0--seed-2026.pt",
+      "bytes": 114939235,
+      "sha256": "ca76bac26d735640100437cc36d23de3183c207ba4eaac90873c7d41f3e7f4e2",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-1--seed-42.pt",
+      "bytes": 114939235,
+      "sha256": "6dcbac6b4b050ee75410046a3f55c7611a15fe43f142492605536877d16ec8b1",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-1--seed-123.pt",
+      "bytes": 114939235,
+      "sha256": "9618ea9a5f489d1c4802ef6e697556a3670f3ae35a5316aa4ea74759a7ba8aa3",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-1--seed-2026.pt",
+      "bytes": 114939235,
+      "sha256": "b0f7eb73d9e2885da3d2f5e26823563fd81d8b926e672189bd91e800c29adf29",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-2--seed-42.pt",
+      "bytes": 114939235,
+      "sha256": "b2a86f676a9d9bb1364e425274daf5c58b05a64d8754c43c699fe7ad5af9a8e6",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-2--seed-123.pt",
+      "bytes": 114939235,
+      "sha256": "eb3e53194830e73f97d611d55568ece952741831529a5aa0a0ae410b62706491",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-2--seed-2026.pt",
+      "bytes": 114939235,
+      "sha256": "3f5f9fc5237e0a39f977c8d157a15800de15a58b14a0b9a4c2c1f4d7fa43ce69",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-3--seed-42.pt",
+      "bytes": 114939235,
+      "sha256": "ede5f04c5e73a46a7abe1f846c7a1804b723614d010e8c36cd097182f4144da0",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-3--seed-123.pt",
+      "bytes": 114939235,
+      "sha256": "90d488334cc6bd1097be5ed1ff2bed1cf1c2f81f940a678bd09d0e5325760ea4",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-3--seed-2026.pt",
+      "bytes": 114939235,
+      "sha256": "6ae79fa656629f3f02415681acef9ed7a3c207189dee8bf25114a486099b6392",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-4--seed-42.pt",
+      "bytes": 114939235,
+      "sha256": "cbbc6f51f423491fcc41677f6d6cc1eabd7293b987585a1d922afc35c919aabd",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-4--seed-123.pt",
+      "bytes": 114939235,
+      "sha256": "28d251b07014b0d219c0cd113f4b202351144844c176c9a2356c2d1bf6c49d9b",
+      "passed": true
+    },
+    {
+      "asset": "weights--RIVA-Net--fold-4--seed-2026.pt",
+      "bytes": 114939235,
+      "sha256": "0ebee9795144c63b01d30354bf2a1c62194d1e27556ebcb93699567980678855",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-0--seed-42.pt",
+      "bytes": 365717697,
+      "sha256": "4ac8f323f07aa3eb6c916112112a412b60e23edfba83aa0795972391fbc94287",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-0--seed-123.pt",
+      "bytes": 365717697,
+      "sha256": "6cb33052b0fe1b72a8fc9a22015eb0e31a51a9d2dfa17c00dabf616253a5b820",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-0--seed-2026.pt",
+      "bytes": 365717697,
+      "sha256": "d9223885b0af353710d90264287cf742998f5b5569e280907bf96453b6a90b19",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-1--seed-42.pt",
+      "bytes": 365717697,
+      "sha256": "9f3ff3b27a96f25fee405a1bd983471733435b6ea3feef381b7358f5626260bd",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-1--seed-123.pt",
+      "bytes": 365717697,
+      "sha256": "9cefeab9ee7bfc6b4cd6198815609d8452fb9177286c29ceacc9adcccf334bf3",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-1--seed-2026.pt",
+      "bytes": 365717697,
+      "sha256": "9224892ad7269145f36bdea6628233695e1e3f1b0df74dbaa6b7c2824b236ba7",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-2--seed-42.pt",
+      "bytes": 365717697,
+      "sha256": "9c090bc8bace9957d5d10948ab98e265bb3cbb1104478e91d4d9b978d19d73af",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-2--seed-123.pt",
+      "bytes": 365717697,
+      "sha256": "5b50cc372d237bc9bcee081a9a4157a8ad79e9abdda9536d2ec3beddda5936b2",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-2--seed-2026.pt",
+      "bytes": 365717697,
+      "sha256": "b073e9b0672c2949467e0b391d6fe4a2503bb05978c11b7079832f2204b469b2",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-3--seed-42.pt",
+      "bytes": 365717697,
+      "sha256": "b7da2c82395e0b6d82e5505dedea168bed42ed68d3d0098f96ee5aa46e656eba",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-3--seed-123.pt",
+      "bytes": 365717697,
+      "sha256": "8e59794a6c2da97cd4ace199debe5aaf3a100a829df84c4af9f31e21b04fee10",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-3--seed-2026.pt",
+      "bytes": 365717697,
+      "sha256": "16292d9ccb9781f271174a43169428333ce0b51ac0d47b8862cf65afe772b634",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-4--seed-42.pt",
+      "bytes": 365717697,
+      "sha256": "db341f1a8f36a90f8b8aa8ff62c26be28a85ef2aa78403db2de759e592cc7f39",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-4--seed-123.pt",
+      "bytes": 365717697,
+      "sha256": "6f07d5c5fa7ecf40925312c92a0108ca85d9060644d4ea546f083dc66a45ceba",
+      "passed": true
+    },
+    {
+      "asset": "weights--MaxViT-T--fold-4--seed-2026.pt",
+      "bytes": 365717697,
+      "sha256": "41869dcbece10465abc8537b033304e3f19330b6a000a865cf82f357cfec1719",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-0--seed-42.pt",
+      "bytes": 361081347,
+      "sha256": "5b33c13958e70364a1ad81cffb0ce7e70eaa308a1bfa6079ecba1ea426aa4f11",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-0--seed-123.pt",
+      "bytes": 361081347,
+      "sha256": "77ed67fe8ace75929649c54993c62a8b5a478ea6c718e67ecd30fbba3ac53e1c",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-0--seed-2026.pt",
+      "bytes": 361081347,
+      "sha256": "0d869f08ce48171e8a7e74ae573c3a69483d171b7afa5ecf7e6a1f3e716a7cc6",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-1--seed-42.pt",
+      "bytes": 361081347,
+      "sha256": "61b9bc525aec4848305f47114bd28e63ac188b2b2543e58d85db4324f104b7a3",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-1--seed-123.pt",
+      "bytes": 361081347,
+      "sha256": "2ebd54048e62b8b9d68709363f26012b0f8125ca66c847f4f71a4f6bf5ecdded",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-1--seed-2026.pt",
+      "bytes": 361081347,
+      "sha256": "c86788aa3bb771bde88a482b6ec42fd164e95efc9ed2740a7be293a4daa4288e",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-2--seed-42.pt",
+      "bytes": 361081347,
+      "sha256": "10bf44b76db34890f2e93ada41b09e0c863e898e10520dcd016c95a8207b774d",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-2--seed-123.pt",
+      "bytes": 361081347,
+      "sha256": "12fd3427e3acb0a463b8ebaf4313e2ecd0b22adb3ec73c20cf5977c4a36d4d17",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-2--seed-2026.pt",
+      "bytes": 361081347,
+      "sha256": "8d2abcc0b4001d16c58a2be5f9ec523048a363cf5641e87facc1a2de41a533ce",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-3--seed-42.pt",
+      "bytes": 361081347,
+      "sha256": "1b8964c1b4fc7530dc5681257afb061e40711cf7fb67f73e324ccac70dbd6a04",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-3--seed-123.pt",
+      "bytes": 361081347,
+      "sha256": "acaea1ea5996beae1324ac18ca2de22a6508c65bbf4b0b79425ae18952568773",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-3--seed-2026.pt",
+      "bytes": 361081347,
+      "sha256": "d4ae0f01b042512291489f9b1a3332c507c21421ad4a300442782f52b44c260e",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-4--seed-42.pt",
+      "bytes": 361081347,
+      "sha256": "f0ad0faba048e8c45c3b0109e29d77ffe312926074a314840491cd8d14fa9b22",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-4--seed-123.pt",
+      "bytes": 361081347,
+      "sha256": "9e346e634b9136dba5f5762d5a9c918f36993969aa4f47505547abe218287837",
+      "passed": true
+    },
+    {
+      "asset": "weights--CAHC-Net--fold-4--seed-2026.pt",
+      "bytes": 361081347,
+      "sha256": "c1e98082ff58b06a8f26be1a40ac1755f366447f7e129cd578d7f0c325d5ff69",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-0--seed-42.pt",
+      "bytes": 334141097,
+      "sha256": "efed41b78185fd288f7596a1ae1408a431d39e37a7b0b72f7bba75951eeb0d8f",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-0--seed-123.pt",
+      "bytes": 334141097,
+      "sha256": "0acb7841c9d3b9af577cbd4130543476f06aefe88379ca8b6d3f13b4b90500a3",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-0--seed-2026.pt",
+      "bytes": 334141097,
+      "sha256": "73ee621f20ba5a23ee68e2d832e0a03e9d073236e14f9948300efc3479577c29",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-1--seed-42.pt",
+      "bytes": 334141097,
+      "sha256": "2891e802c7ce075e31a8d796f41b6b05a20385b6823906059095c5a6d2a277b4",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-1--seed-123.pt",
+      "bytes": 334141097,
+      "sha256": "388bf34ee588bc89b26d9511c5544ee11a0c9cb9ad281dd8cb347d1b9465905d",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-1--seed-2026.pt",
+      "bytes": 334141097,
+      "sha256": "30da464933f31eab079813c155dcd15670301775a1a5d0553bff1ea6dd856da7",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-2--seed-42.pt",
+      "bytes": 334143081,
+      "sha256": "8cb73605548d09c3d9296a29a08b33f9fc86c727ac210dec12ecd4c7ee4fb3a8",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-2--seed-123.pt",
+      "bytes": 334141097,
+      "sha256": "cbd204a4dffdad1ae512774484585af43b90b8071e346548ee761f13e8b6698f",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-2--seed-2026.pt",
+      "bytes": 334141097,
+      "sha256": "f4dd8e5fdbfb00e98bafea648c85e42279cdeb4169c2795d8e14dd1a0fb2a8cf",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-3--seed-42.pt",
+      "bytes": 334141097,
+      "sha256": "8851857dd1f1e0578f9015416ad335344a0f0f45976076b406a4fa045cb314ac",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-3--seed-123.pt",
+      "bytes": 334141097,
+      "sha256": "3403f6c2cf4229d186f4776842671dd9053b723511c6e09fdbb1b79fba893bd3",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-3--seed-2026.pt",
+      "bytes": 334141097,
+      "sha256": "4bc5373f655d6611505352aa2a27a0bbcc274d3e3522b65581e91a0031028bbb",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-4--seed-42.pt",
+      "bytes": 334141097,
+      "sha256": "3e743cfbedad175d49c6950e78e52966fd11b0c1e4d4f020dc58299970c37faa",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-4--seed-123.pt",
+      "bytes": 334141097,
+      "sha256": "fb4559d19bbcb9794d750e51e3759c2438c4b5243033872f0cf860259f6e968c",
+      "passed": true
+    },
+    {
+      "asset": "weights--ConvNeXt-Tiny--fold-4--seed-2026.pt",
+      "bytes": 334141097,
+      "sha256": "5334df237e9555cc45327d556d9b62e0638afe80eb2f1b188eab91f9197401e4",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-0--seed-42.pt",
+      "bytes": 259805155,
+      "sha256": "c7c2f865b4224ad14337eb7450c33c76e64e98d319040f6a268e840e73175f3c",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-0--seed-123.pt",
+      "bytes": 259805155,
+      "sha256": "1f85a2c1527f8486a9d241dc5a5b6a8c951493728c38103a2d9c75ca6bb308cb",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-0--seed-2026.pt",
+      "bytes": 259805155,
+      "sha256": "67c3a12b6e35e8e0f370f0ec1d8b55188fa2bbde8902bfaf950e429dc7d3e926",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-1--seed-42.pt",
+      "bytes": 259805155,
+      "sha256": "3f00f19f965649db69ef77ed819cf066e025f62f1350ad2f71ed37cc5c767fe3",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-1--seed-123.pt",
+      "bytes": 259805155,
+      "sha256": "777439f695c87c812ef2feb2f220451fab5ffb9cf2b0ee0da6d5588601bee737",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-1--seed-2026.pt",
+      "bytes": 259805155,
+      "sha256": "1e4e466105f0e7f3f8595d83bfc1fa21f9168db5a2f2b0ba33a29e63926c8e52",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-2--seed-42.pt",
+      "bytes": 259805155,
+      "sha256": "63607facccd6650f48915cfb5369c96537204b5f5b63c06e74c87085391a6887",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-2--seed-123.pt",
+      "bytes": 259805155,
+      "sha256": "5d5f1e53888e705bc7a633a09fe34128e3e0373357fd9d0392d85cdd948abe1c",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-2--seed-2026.pt",
+      "bytes": 259805155,
+      "sha256": "ba0b8fe8664b7a4e82e6f157dc71d8c5adf5d874f0099ce82e0332d167c81094",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-3--seed-42.pt",
+      "bytes": 259805155,
+      "sha256": "02b2d37fc686f5e678fb687c3adc9c4c13a3a073190181dad1cf45371a3b10ce",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-3--seed-123.pt",
+      "bytes": 259805155,
+      "sha256": "753f95e01ad36804f74dbaa9be421f4136008fd676a628695fb2b32a60d950d4",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-3--seed-2026.pt",
+      "bytes": 259805155,
+      "sha256": "4bb3abf4b339210bdf23e291b1e38a36b8994f59873b4657d85b2c28d8c6cf16",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-4--seed-42.pt",
+      "bytes": 259805155,
+      "sha256": "8f8f28527200221409ae76e4b2253f8cb1c761227bd04157ec13755e796c5610",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-4--seed-123.pt",
+      "bytes": 259805155,
+      "sha256": "8dad8fc5178a9bbaf285aec958b02f72fdacf68a0ea6e72be6ccab4e0278f4c7",
+      "passed": true
+    },
+    {
+      "asset": "weights--DINOv2--fold-4--seed-2026.pt",
+      "bytes": 259805155,
+      "sha256": "9ac146b7025be04283ce385301dedb2383c2fcda4af95f962fe40945ed5c42c9",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-0--seed-42.pt",
+      "bytes": 260219427,
+      "sha256": "9abecbc1e8b5f962efb569d35867bf5962e750693c55d64f5bd965db57c99ea2",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-0--seed-123.pt",
+      "bytes": 260219427,
+      "sha256": "0f3c5577c9c080ef65c9a830513065cd1cbb95b8e7f35374149f02e2ae1abe15",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-0--seed-2026.pt",
+      "bytes": 260219427,
+      "sha256": "425cb30d656ee39858670361383e173744b92c60233689ef71f440ef6ee03a98",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-1--seed-42.pt",
+      "bytes": 260219427,
+      "sha256": "6ee5db44740046b82c48e0f2a5ce84bea44b3645bcddb590e8abd2d1b2b3bb3c",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-1--seed-123.pt",
+      "bytes": 260219427,
+      "sha256": "687c0df340a4fa96c31c9bf7c73094264775925431021ef191ad386299ee78ad",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-1--seed-2026.pt",
+      "bytes": 260219427,
+      "sha256": "138ed8609f83aba474a251f631bb20506ff9ebc847697f921c6c7cc0a63ba433",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-2--seed-42.pt",
+      "bytes": 260219427,
+      "sha256": "3d1644be64274a96406afa1f73020169f274c9b3b827f86088fa2ac5457663bb",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-2--seed-123.pt",
+      "bytes": 260219427,
+      "sha256": "a86b8b82f409ac52e0f1962159be12ec6a187de483f53f6d0ab1b8f30a1e16ca",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-2--seed-2026.pt",
+      "bytes": 260219427,
+      "sha256": "c63a13857b50a9ba3e23248c0b7f607aeeef8994ab06ec70f41cf09ee3d614f8",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-3--seed-42.pt",
+      "bytes": 260219427,
+      "sha256": "ec71f68bd2ce45267494f812daf894310edd8f6dec056722f642f8f684bbad0f",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-3--seed-123.pt",
+      "bytes": 260219427,
+      "sha256": "2ba7477bec07c0e3823b9982729bb29744a48a94f899850139235f2b248915f2",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-3--seed-2026.pt",
+      "bytes": 260219427,
+      "sha256": "b7ab4f5f6b105044852dd5bad6764a6544f781b33b1cf8be35b3a96b32f6f72d",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-4--seed-42.pt",
+      "bytes": 260219427,
+      "sha256": "190a815cf07bd37df6dd44381ce5d66af2ee9b8739de93e6ede88665f7b9d70e",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-4--seed-123.pt",
+      "bytes": 260219427,
+      "sha256": "2b8ba9af7fddf5734286220f284061a587334ae2be79a2fce022aa53ffd483d3",
+      "passed": true
+    },
+    {
+      "asset": "weights--DeiT-S--fold-4--seed-2026.pt",
+      "bytes": 260219427,
+      "sha256": "93cf03c58b241f37428aa0cbf39d89fb0f315209ef5cb84dda41d8a8b5d72bc6",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-0--seed-42.pt",
+      "bytes": 243554845,
+      "sha256": "1b03041ea405e75f6283fe66a6fd9bbdf5adf402880a9a300f727763303edba1",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-0--seed-123.pt",
+      "bytes": 243554845,
+      "sha256": "ade71456f93015811d6913928f0f5b7e3500ab1a00558c18dd468a95cec61c10",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-0--seed-2026.pt",
+      "bytes": 243554845,
+      "sha256": "24e13dd978faa72b725aa2e4766f5d177fd9b487d908255e1e461630a40b0014",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-1--seed-42.pt",
+      "bytes": 243554845,
+      "sha256": "480132875e2d62e3d91ec62ba1afca8ce686b4ec025c11da42b9b58878161026",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-1--seed-123.pt",
+      "bytes": 243559773,
+      "sha256": "21a5bc6222bef2a1f683dbc753914e7654c832ce3a81177f1ab26040e9a0be73",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-1--seed-2026.pt",
+      "bytes": 243554845,
+      "sha256": "0c860b21f1d8074d7c40c1a461079582cbdb893651d6488c7223b1cef0124fde",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-2--seed-42.pt",
+      "bytes": 243554845,
+      "sha256": "4ec13e59273792f0ee3e1ee6129639800a7e78c89313744feae2a6ceab9895fd",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-2--seed-123.pt",
+      "bytes": 243554845,
+      "sha256": "730b514a8cc12c986d94e44ed7b9d71fc20a9cd5b0d76556a219239561d285e8",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-2--seed-2026.pt",
+      "bytes": 243554845,
+      "sha256": "f91e9ccba38b82cc2a94b6a79c6ebb6c3ef985022c272c9c3f73345f973dbf4e",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-3--seed-42.pt",
+      "bytes": 243554845,
+      "sha256": "cd67c608979a45d39c3dd12ce5aef8b46c600aa8e1feca578d64e3279e898f9e",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-3--seed-123.pt",
+      "bytes": 243554845,
+      "sha256": "4532a8db01dc0fa7329266cec89f86f6db0e9b45339f421a123d28af27b21807",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-3--seed-2026.pt",
+      "bytes": 243554845,
+      "sha256": "e6f368a07b1d5c372bd8519bfcc4d0e8759162b03f1ea0f71119f4cb67e6c7e6",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-4--seed-42.pt",
+      "bytes": 243554845,
+      "sha256": "0c056affa3493cebfb03d3c39ec2a0487e84f580430b086f52d7ec0c4ac53f70",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-4--seed-123.pt",
+      "bytes": 243566269,
+      "sha256": "066710c6e8cc911804ffb1f7ca9f9d753322bd7813b160651c33f57ddc6a6e36",
+      "passed": true
+    },
+    {
+      "asset": "weights--EfficientNetV2-S--fold-4--seed-2026.pt",
+      "bytes": 243561277,
+      "sha256": "e2479626ccefbe3e9bf0d0521fdadb22f99eb09b2f0646ff4b1a8c83caf7ecf1",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-0--seed-42.pt",
+      "bytes": 50903827,
+      "sha256": "e575b1c6fed8204d8d59a33a8931bbc3096aeb959dbfd6962588c571546c1a83",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-0--seed-123.pt",
+      "bytes": 50903827,
+      "sha256": "899b5c52bce604698c87ec9a4c9d97871e52572238683488556014919a808c29",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-0--seed-2026.pt",
+      "bytes": 50903827,
+      "sha256": "53989e24030ec1a69bec96adb2ee719a531b0d214a15833fc749ce11e997432b",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-1--seed-42.pt",
+      "bytes": 50903827,
+      "sha256": "0dca938ba9880736ae93f21994d224117eeb3e400e38815bf6b7053a593c04c2",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-1--seed-123.pt",
+      "bytes": 50903827,
+      "sha256": "ba1424602d3b927ac7fa49f5aa5858c0c7efef15136a6f9426954bd800a010a8",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-1--seed-2026.pt",
+      "bytes": 50903827,
+      "sha256": "8631da8dca9e91c49932fca66dc73d8db692e83d78b7c9195d02b282b19996bc",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-2--seed-42.pt",
+      "bytes": 50903827,
+      "sha256": "0222a682b8a8dc861fccc11753755d70dd7fbce5079a082765868f64d80977ce",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-2--seed-123.pt",
+      "bytes": 50903827,
+      "sha256": "30eb343e20f19a611f3cb428e0fbbb94e3aac8686217a87ce1d7087a563ec692",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-2--seed-2026.pt",
+      "bytes": 50903827,
+      "sha256": "549185ceab2d3d058f05768ae9f38c598b8b2a4683380ce1f73df536bf887599",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-3--seed-42.pt",
+      "bytes": 50903827,
+      "sha256": "aa00d0f98e8dbe0d708f48cf0a5928b9a0b7e3f3706228116763bc9facba2715",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-3--seed-123.pt",
+      "bytes": 50903827,
+      "sha256": "c429742bf2009f686f52e89e5c8a86abc1bb5e7842c59458dcbe6e293ad9864b",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-3--seed-2026.pt",
+      "bytes": 50903827,
+      "sha256": "d9f564bda0963f8b8dbe6aff93abfe2c9da3f9002ed0fc4af489d03997776044",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-4--seed-42.pt",
+      "bytes": 50905747,
+      "sha256": "5565d8d491f2708d0a02721e17b3eebc123313df1c64ede65092f6446dc9d1e1",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-4--seed-123.pt",
+      "bytes": 50903827,
+      "sha256": "3d4e6e0221d551f275bff41b75b8cc389dcb16cd8a3f920d384279c2a14bb1d6",
+      "passed": true
+    },
+    {
+      "asset": "weights--MobileNetV3-Large--fold-4--seed-2026.pt",
+      "bytes": 50903827,
+      "sha256": "5c9c1012a2843251d0e10ae389529d949ec0a2b1284a8dd43dfe8ec35f0d3c2c",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-0--seed-42.pt",
+      "bytes": 298667091,
+      "sha256": "5bd96add5aee51ec05fb86218f7b585b7b65e8825569dc46b9d67a9eab60eaf9",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-0--seed-123.pt",
+      "bytes": 298667091,
+      "sha256": "c20d681fa36a099f1c128cba026e621e52fd084ba6789e1286ad194f032c9139",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-0--seed-2026.pt",
+      "bytes": 298667091,
+      "sha256": "78b17277ce932a24d13a16d963948806d903fd6798ea77dd181b89594c0fd764",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-1--seed-42.pt",
+      "bytes": 298667091,
+      "sha256": "29770fd984a20d9c5d765a73f257cf85bec876763e454107c826795ccb69eea7",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-1--seed-123.pt",
+      "bytes": 298667091,
+      "sha256": "40db91a2b0f005472134e590b1aec2e7362354f32a278712962793412aa673c2",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-1--seed-2026.pt",
+      "bytes": 298667091,
+      "sha256": "d26e6aaf71c25a9154b9fa90be3e0e6b1a730f4bc290444aa0d50599169b8744",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-2--seed-42.pt",
+      "bytes": 298667091,
+      "sha256": "3912708fbc33d4461fe192347403d490409d3a43d626adfc236c4b6d9619aba3",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-2--seed-123.pt",
+      "bytes": 298667091,
+      "sha256": "03635c549a67c45c61a08c34c32012154f4f774bd8f2029b9393034ed6c42501",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-2--seed-2026.pt",
+      "bytes": 298667091,
+      "sha256": "9df9f5ff5d2d75577f35ec0f7dca41b7562a65e2e6af3d76b2ccd0382023468e",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-3--seed-42.pt",
+      "bytes": 298667091,
+      "sha256": "594658999f859bc71115b85bc60e56cb90d04145e1da333b8d01074a21de5e05",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-3--seed-123.pt",
+      "bytes": 298667091,
+      "sha256": "a5918abb800a5e9796e7dac3e4409385dd4bd4512b4affd1a23e2b5d3cfd9e42",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-3--seed-2026.pt",
+      "bytes": 298667091,
+      "sha256": "abdcb4a4c50ee440f69b1e7aea4e6c0b2b567cba60a481308a7382b811bbef78",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-4--seed-42.pt",
+      "bytes": 298667091,
+      "sha256": "9cc0240f5d625ebb466f5449c8bd8fd93553978f5f89b89c1681413d9a74af10",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-4--seed-123.pt",
+      "bytes": 298667091,
+      "sha256": "9f1c260079a6ff21fbc704771a1d60383202a1988729e4c69e0d9e94badb21a0",
+      "passed": true
+    },
+    {
+      "asset": "weights--PVTv2-B2--fold-4--seed-2026.pt",
+      "bytes": 298667091,
+      "sha256": "4df8f699e7069a9bcc0992d4a449e934a0086d32bdddf4d138f42a867ce0b532",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-0--seed-42.pt",
+      "bytes": 282753908,
+      "sha256": "d08f26464730ec7945ff26fab36ba9fb9b255b0c6c4d9e99363dd2425764da8f",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-0--seed-123.pt",
+      "bytes": 282753908,
+      "sha256": "afde567ca5376c0cd8571040ad364db190e0573a28a024bae66154cce51cd35f",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-0--seed-2026.pt",
+      "bytes": 282753908,
+      "sha256": "878a499a686171fc1fd1e1ada16aa4b562b772847c8dec40c73716b99fd17d6a",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-1--seed-42.pt",
+      "bytes": 282753908,
+      "sha256": "140561deda96d8f16fad6601358ead8e4dd38a653ac924b778c7aa57e407b051",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-1--seed-123.pt",
+      "bytes": 282753908,
+      "sha256": "54e678ae002f3fcecd06a710fbfb41108ece5373f53218ca3e811b8efc83bf42",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-1--seed-2026.pt",
+      "bytes": 282753908,
+      "sha256": "6ddab5a4488d3b7d014d24d89f3f326dbdaf29f537726b8be9b2981c572ecc1b",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-2--seed-42.pt",
+      "bytes": 282753908,
+      "sha256": "e2619b0d24a705d1a91fcb6f59049aa0e9aac0fba14d95797f542dd3ccd97c2d",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-2--seed-123.pt",
+      "bytes": 282753908,
+      "sha256": "8b54d8bc25173583dd35e5356c4ebeb9acc815f556775ab9ac470f91b498fb5e",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-2--seed-2026.pt",
+      "bytes": 282753908,
+      "sha256": "b9017c3c26f33f5b78ff33e9f1ba0d6c43b0f385c8244383596bd3c1407c8385",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-3--seed-42.pt",
+      "bytes": 282753908,
+      "sha256": "bacb8d0cd6babcc4139bd49cda4d2ed12bbd651325d8950f2a33411e90c3123d",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-3--seed-123.pt",
+      "bytes": 282753908,
+      "sha256": "f3ec581944c894d3b93bec50a5377e1867b2566dca399fe020204ba8a285d8ce",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-3--seed-2026.pt",
+      "bytes": 282753908,
+      "sha256": "bb3bb69548a3fef4499695010945d7c500434251dc6a42eaec24364a3c3e96e5",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-4--seed-42.pt",
+      "bytes": 282753908,
+      "sha256": "efe7e6f218caceb33b9bd91c59f9446a090cebd01d483903429ebd50bd9ec190",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-4--seed-123.pt",
+      "bytes": 282753908,
+      "sha256": "23724fd1d9ce11bf251c678353e2fca0501058c2bf7aaf9c034ee1d326b52173",
+      "passed": true
+    },
+    {
+      "asset": "weights--ResNet50--fold-4--seed-2026.pt",
+      "bytes": 282753908,
+      "sha256": "eb5d589181610274ce7427b913f9718bbadecd9db63cf78b0750dc4757617492",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-0--seed-42.pt",
+      "bytes": 330754467,
+      "sha256": "10f352f5f84a46221db01ebdc14f27afb133c54e2b6b94917d159b580af1c285",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-0--seed-123.pt",
+      "bytes": 330754467,
+      "sha256": "bc6304fffd0c4dc0a4639e5974a91faf029271943e13a5af0723d23078260ebd",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-0--seed-2026.pt",
+      "bytes": 330754467,
+      "sha256": "ae37f6ddbf332f21223367d5526993b760a73f5f996ceaa9647257fd509a7783",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-1--seed-42.pt",
+      "bytes": 330754467,
+      "sha256": "12eb3a7def7305734fdc8341b5d5b12479c36baca96a8b86b69834b831e6f395",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-1--seed-123.pt",
+      "bytes": 330754467,
+      "sha256": "2b7f38b225515bc414dc127a9e691996e95210c76776ce14f57bd98e8084d487",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-1--seed-2026.pt",
+      "bytes": 330754467,
+      "sha256": "8cf8a2bdd6b0890ef23923c67ffa13d08a93ae0d3ae6c8a14174fbf357e3a368",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-2--seed-42.pt",
+      "bytes": 330754467,
+      "sha256": "0181dcfe7df278d4078175d3d06526f494ea480c51e585ef0f0bf08d18cb6996",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-2--seed-123.pt",
+      "bytes": 330754467,
+      "sha256": "ef392d48e0aa97e06b59b13869796f06b87174ccab794edf7722ff197e45a567",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-2--seed-2026.pt",
+      "bytes": 330754467,
+      "sha256": "9e8bb9056a486228be2f1d8f86aba01ad76330e448f981c51be21cbcbdb54499",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-3--seed-42.pt",
+      "bytes": 330754467,
+      "sha256": "1207fc517c778142fca1018e821ef71c48216d74bd2f41877f131d0bcc112b67",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-3--seed-123.pt",
+      "bytes": 330754467,
+      "sha256": "d274d7d20b93375f05ac7e96e2c0b187dfe19ce7c323ee626154e51ff174a3a0",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-3--seed-2026.pt",
+      "bytes": 330754467,
+      "sha256": "10040ba97de9f0b815866147f0c5a8a722692d5338536c96b533545be51e81b3",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-4--seed-42.pt",
+      "bytes": 330754467,
+      "sha256": "75e6f51cfa2d8bec5e4466f1c1719c2d855ee73845dc0d52d73e636074d1adbb",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-4--seed-123.pt",
+      "bytes": 330754467,
+      "sha256": "90ab3366b086f7c5f3473f040a6fe304aba7245e8258efa5aee02b8fbec6cd8d",
+      "passed": true
+    },
+    {
+      "asset": "weights--Swin-Tiny--fold-4--seed-2026.pt",
+      "bytes": 330754467,
+      "sha256": "1f94781fe5fc08692d9a897ae7af4dbe509a0c8be9322ad84168e7bcc3164b6b",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-0--seed-42.pt",
+      "bytes": 1029852195,
+      "sha256": "120fe8bfa076d5022fde6c5046f6531134a9fdea0f563bad206bb2f16b7d83e4",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-0--seed-123.pt",
+      "bytes": 1029852195,
+      "sha256": "c6dcbdc3d9fdae0a84598e6357e9b6243fe60c8cdc03a1de1660c54a0ed6ef2a",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-0--seed-2026.pt",
+      "bytes": 1029852195,
+      "sha256": "60f74bfbf1d5a4378bad750eda090a37e4108a186592d788c413b503b2d9ef3e",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-1--seed-42.pt",
+      "bytes": 1029852195,
+      "sha256": "db5d0b3e10bdfb96c101d7a68def27f84c886e59448b150063ce2fd749a3b94e",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-1--seed-123.pt",
+      "bytes": 1029852195,
+      "sha256": "fa22be6f0afface20bff71c5524bd8ff07447bf83da2092b3fab504e84db1f55",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-1--seed-2026.pt",
+      "bytes": 1029852195,
+      "sha256": "17a4a57e16e44b64931ece67e10054940919a603ebabdccad2a6cfc7c935390d",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-2--seed-42.pt",
+      "bytes": 1029852195,
+      "sha256": "928e1b986b62c4f0b798cfc8420623d465edd615cb0dfd1706818c4a6ef5070c",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-2--seed-123.pt",
+      "bytes": 1029852195,
+      "sha256": "96fb8794de3e4d5e2e1ab65f3893e8a6a812ce7938c6deaedc45d98d5f030b93",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-2--seed-2026.pt",
+      "bytes": 1029852195,
+      "sha256": "6357fbdfb38393cc1eb9c7f67d7833bab2fbdf2f6187fcd2e8bda7067b2d2e68",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-3--seed-42.pt",
+      "bytes": 1029852195,
+      "sha256": "088bbc2d2ab4a32f02671698baf44212d197fe5197cfdbfa55dc37ca9823005b",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-3--seed-123.pt",
+      "bytes": 1029852195,
+      "sha256": "1e25a9c66cfe4c55138ed621773218436c8d85e0cfe1562d8888c40ed275f7e3",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-3--seed-2026.pt",
+      "bytes": 1029852195,
+      "sha256": "5038d0d2f99c19223b27c4716881a693dca54bcf59d3928f6c592272206e7b67",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-4--seed-42.pt",
+      "bytes": 1029852195,
+      "sha256": "5375d49eaee3ed163adb67340aedb7610a5777e28f1701ad8499bb1da8034705",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-4--seed-123.pt",
+      "bytes": 1029852195,
+      "sha256": "031974b4719b12bb14cbe7c8c2d063543ed05d24feac9600ee4380e1ca57a4d4",
+      "passed": true
+    },
+    {
+      "asset": "weights--ViT-B16--fold-4--seed-2026.pt",
+      "bytes": 1029852195,
+      "sha256": "5d8dcd7d8af93f22f4e2ed7313a9bf47797534488f691c4add0f231d5953ff00",
+      "passed": true
+    }
+  ]
+}

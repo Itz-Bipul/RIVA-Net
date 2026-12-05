@@ -1,0 +1,48 @@
+% Requires booktabs, longtable, array; pdflscape for tables with more than 8 columns.
+{\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}@{}}
+\caption{Selected-case XAI controls}\label{tab:supplementary_data_s3}\\
+\toprule
+Cell ID & Input branch & Deletion advantage & Insertion advantage & Noise correlation & Random-head correlation \\
+\midrule
+\endfirsthead
+\toprule
+Cell ID & Input branch & Deletion advantage & Insertion advantage & Noise correlation & Random-head correlation \\
+\midrule
+\endhead
+\strut{} cell\_\allowbreak{}0000927 & Standard & 0.0301 & 0.0099 & -- & -- \\
+\strut{} cell\_\allowbreak{}0000927 & Context & 0.0148 & 0.0447 & 0.9988 & 0.7189 \\
+\strut{} cell\_\allowbreak{}0004835 & Standard & -0.0008 & -0.0723 & 0.9507 & -0.0346 \\
+\strut{} cell\_\allowbreak{}0004835 & Context & -0.0370 & 0.1540 & 0.9989 & -0.1776 \\
+\strut{} cell\_\allowbreak{}0015244 & Standard & 0.0287 & 0.0842 & 0.9996 & 0.2088 \\
+\strut{} cell\_\allowbreak{}0015244 & Context & 0.0207 & 0.0442 & 0.9986 & -0.0482 \\
+\strut{} cell\_\allowbreak{}0008851 & Standard & 0.1047 & 0.2105 & 0.9990 & 0.1972 \\
+\strut{} cell\_\allowbreak{}0008851 & Context & 0.0556 & 0.0339 & 0.9989 & 0.5565 \\
+\strut{} cell\_\allowbreak{}0004267 & Standard & 0.0045 & -0.0264 & -- & -- \\
+\strut{} cell\_\allowbreak{}0004267 & Context & -0.0016 & 0.0061 & 0.9990 & 0.3518 \\
+\strut{} cell\_\allowbreak{}0014373 & Standard & 0.0343 & 0.2053 & 0.9998 & -0.1562 \\
+\strut{} cell\_\allowbreak{}0014373 & Context & 0.0139 & 0.0246 & 0.9998 & 0.4945 \\
+\strut{} cell\_\allowbreak{}0004505 & Standard & -0.0252 & 0.0077 & -- & -0.0241 \\
+\strut{} cell\_\allowbreak{}0004505 & Context & 0.0284 & 0.1608 & 0.9989 & 0.6943 \\
+\strut{} cell\_\allowbreak{}0010351 & Standard & -0.0006 & -0.1844 & 0.9970 & 0.0001 \\
+\strut{} cell\_\allowbreak{}0010351 & Context & 0.0071 & 0.0142 & 0.9996 & 0.4697 \\
+\strut{} cell\_\allowbreak{}0004906 & Standard & 0.0810 & 0.1344 & 0.9995 & 0.6850 \\
+\strut{} cell\_\allowbreak{}0004906 & Context & 0.0316 & 0.0049 & 0.9991 & 0.8353 \\
+\strut{} cell\_\allowbreak{}0007344 & Standard & -0.0082 & -0.1224 & 0.9954 & 0.2562 \\
+\strut{} cell\_\allowbreak{}0007344 & Context & 0.0158 & 0.0125 & 0.9990 & 0.8576 \\
+\strut{} cell\_\allowbreak{}0005021 & Standard & 0.1449 & 0.1244 & 0.9998 & -0.1401 \\
+\strut{} cell\_\allowbreak{}0005021 & Context & 0.1561 & 0.2911 & 0.9997 & -0.1686 \\
+\strut{} cell\_\allowbreak{}0002211 & Standard & 0.0168 & 0.0631 & 0.9993 & -0.1045 \\
+\strut{} cell\_\allowbreak{}0002211 & Context & 0.0154 & 0.0593 & 0.9990 & -0.0699 \\
+\strut{} cell\_\allowbreak{}0015831 & Standard & -0.0684 & -0.0138 & 0.9999 & -0.1192 \\
+\strut{} cell\_\allowbreak{}0015831 & Context & -0.0202 & 0.1818 & 0.9999 & -0.1273 \\
+\strut{} cell\_\allowbreak{}0003422 & Standard & -0.1216 & -0.2731 & 0.9937 & 0.1345 \\
+\strut{} cell\_\allowbreak{}0003422 & Context & -0.0289 & -0.0282 & 0.9981 & -0.2556 \\
+\strut{} cell\_\allowbreak{}0003767 & Standard & -0.0707 & -0.1839 & -- & 0.3887 \\
+\strut{} cell\_\allowbreak{}0003767 & Context & -0.0720 & 0.0800 & 0.9993 & 0.6470 \\
+\strut{} cell\_\allowbreak{}0006588 & Standard & -0.0952 & 0.0176 & 0.9968 & 0.0498 \\
+\strut{} cell\_\allowbreak{}0006588 & Context & -0.0742 & 0.0635 & 0.9952 & 0.8684 \\
+\bottomrule
+\end{longtable}
+}
+\noindent\begin{minipage}{\linewidth}\footnotesize Positive deletion/insertion advantages favor IG under the specified perturbations. Random controls average three orders. Undefined constant-map correlations are shown as --. Methods have distinct limitations and no expert reference; paired branches are not independent cases.\end{minipage}

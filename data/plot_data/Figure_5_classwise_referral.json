@@ -1,0 +1,66 @@
+[
+  {
+    "class": "NILM",
+    "n": 4707,
+    "accepted": 4091,
+    "accepted_correct_exact": 3064,
+    "pooled_coverage": 0.8691310814,
+    "pooled_exact_accuracy_among_accepted": 0.7489611342
+  },
+  {
+    "class": "ENDO",
+    "n": 755,
+    "accepted": 589,
+    "accepted_correct_exact": 364,
+    "pooled_coverage": 0.7801324503,
+    "pooled_exact_accuracy_among_accepted": 0.6179966044
+  },
+  {
+    "class": "INFL",
+    "n": 4557,
+    "accepted": 3578,
+    "accepted_correct_exact": 1888,
+    "pooled_coverage": 0.7851656792,
+    "pooled_exact_accuracy_among_accepted": 0.5276690889
+  },
+  {
+    "class": "ASC-US",
+    "n": 178,
+    "accepted": 126,
+    "accepted_correct_exact": 2,
+    "pooled_coverage": 0.7078651685,
+    "pooled_exact_accuracy_among_accepted": 0.0158730159
+  },
+  {
+    "class": "LSIL",
+    "n": 1828,
+    "accepted": 1244,
+    "accepted_correct_exact": 592,
+    "pooled_coverage": 0.6805251641,
+    "pooled_exact_accuracy_among_accepted": 0.4758842444
+  },
+  {
+    "class": "ASC-H",
+    "n": 260,
+    "accepted": 181,
+    "accepted_correct_exact": 6,
+    "pooled_coverage": 0.6961538462,
+    "pooled_exact_accuracy_among_accepted": 0.0331491713
+  },
+  {
+    "class": "HSIL",
+    "n": 1276,
+    "accepted": 900,
+    "accepted_correct_exact": 440,
+    "pooled_coverage": 0.7053291536,
+    "pooled_exact_accuracy_among_accepted": 0.4888888889
+  },
+  {
+    "class": "SCC",
+    "n": 1305,
+    "accepted": 939,
+    "accepted_correct_exact": 422,
+    "pooled_coverage": 0.7195402299,
+    "pooled_exact_accuracy_among_accepted": 0.4494142705
+  }
+]

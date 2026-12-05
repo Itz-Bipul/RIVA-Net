@@ -1,0 +1,137 @@
+[
+  {
+    "Uncertainty measure": "1 − max probability",
+    "Outer fold": 0,
+    "Development threshold": "0.5762",
+    "Test cells": 3137,
+    "Accepted cells": 2284,
+    "Retained coverage": "0.7281",
+    "Accepted accuracy": "0.6419"
+  },
+  {
+    "Uncertainty measure": "Predictive entropy",
+    "Outer fold": 0,
+    "Development threshold": "1.5364",
+    "Test cells": 3137,
+    "Accepted cells": 2201,
+    "Retained coverage": "0.7016",
+    "Accepted accuracy": "0.6433"
+  },
+  {
+    "Uncertainty measure": "Ensemble MI",
+    "Outer fold": 0,
+    "Development threshold": "0.1458",
+    "Test cells": 3137,
+    "Accepted cells": 2461,
+    "Retained coverage": "0.7845",
+    "Accepted accuracy": "0.6018"
+  },
+  {
+    "Uncertainty measure": "1 − max probability",
+    "Outer fold": 1,
+    "Development threshold": "0.6014",
+    "Test cells": 2925,
+    "Accepted cells": 2346,
+    "Retained coverage": "0.8021",
+    "Accepted accuracy": "0.5575"
+  },
+  {
+    "Uncertainty measure": "Predictive entropy",
+    "Outer fold": 1,
+    "Development threshold": "1.6134",
+    "Test cells": 2925,
+    "Accepted cells": 2404,
+    "Retained coverage": "0.8219",
+    "Accepted accuracy": "0.5537"
+  },
+  {
+    "Uncertainty measure": "Ensemble MI",
+    "Outer fold": 1,
+    "Development threshold": "0.0643",
+    "Test cells": 2925,
+    "Accepted cells": 2459,
+    "Retained coverage": "0.8407",
+    "Accepted accuracy": "0.5514"
+  },
+  {
+    "Uncertainty measure": "1 − max probability",
+    "Outer fold": 2,
+    "Development threshold": "0.5865",
+    "Test cells": 2941,
+    "Accepted cells": 2498,
+    "Retained coverage": "0.8494",
+    "Accepted accuracy": "0.5985"
+  },
+  {
+    "Uncertainty measure": "Predictive entropy",
+    "Outer fold": 2,
+    "Development threshold": "1.5659",
+    "Test cells": 2941,
+    "Accepted cells": 2518,
+    "Retained coverage": "0.8562",
+    "Accepted accuracy": "0.5905"
+  },
+  {
+    "Uncertainty measure": "Ensemble MI",
+    "Outer fold": 2,
+    "Development threshold": "0.1028",
+    "Test cells": 2941,
+    "Accepted cells": 2288,
+    "Retained coverage": "0.7780",
+    "Accepted accuracy": "0.6001"
+  },
+  {
+    "Uncertainty measure": "1 − max probability",
+    "Outer fold": 3,
+    "Development threshold": "0.5947",
+    "Test cells": 2904,
+    "Accepted cells": 2309,
+    "Retained coverage": "0.7951",
+    "Accepted accuracy": "0.6107"
+  },
+  {
+    "Uncertainty measure": "Predictive entropy",
+    "Outer fold": 3,
+    "Development threshold": "1.5808",
+    "Test cells": 2904,
+    "Accepted cells": 2251,
+    "Retained coverage": "0.7751",
+    "Accepted accuracy": "0.6135"
+  },
+  {
+    "Uncertainty measure": "Ensemble MI",
+    "Outer fold": 3,
+    "Development threshold": "0.0686",
+    "Test cells": 2904,
+    "Accepted cells": 2274,
+    "Retained coverage": "0.7831",
+    "Accepted accuracy": "0.5910"
+  },
+  {
+    "Uncertainty measure": "1 − max probability",
+    "Outer fold": 4,
+    "Development threshold": "0.5567",
+    "Test cells": 2959,
+    "Accepted cells": 2211,
+    "Retained coverage": "0.7472",
+    "Accepted accuracy": "0.4971"
+  },
+  {
+    "Uncertainty measure": "Predictive entropy",
+    "Outer fold": 4,
+    "Development threshold": "1.5104",
+    "Test cells": 2959,
+    "Accepted cells": 2178,
+    "Retained coverage": "0.7361",
+    "Accepted accuracy": "0.5055"
+  },
+  {
+    "Uncertainty measure": "Ensemble MI",
+    "Outer fold": 4,
+    "Development threshold": "0.1581",
+    "Test cells": 2959,
+    "Accepted cells": 2240,
+    "Retained coverage": "0.7570",
+    "Accepted accuracy": "0.4875"
+  }
+]

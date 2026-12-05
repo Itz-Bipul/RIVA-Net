@@ -1,0 +1,28 @@
+% Requires booktabs, tabularx, array.
+\begin{table*}[t]
+\centering\small
+\caption{Pooled out-of-fold benchmark performance}\label{tab:table_2}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Pipeline & Accuracy & Macro-F1 [95\% CI] & Macro-AUROC & Macro-AP & NLL & ECE \\
+\midrule
+\strut{} RIVA-Net & 0.527 & 0.386 [0.342, 0.414] & 0.789 & 0.380 & 1.397 & 0.040 \\
+\strut{} RIVA-Net-plain & 0.531 & 0.373 [0.330, 0.400] & 0.813 & 0.380 & 1.297 & 0.132 \\
+\strut{} PVTv2-B2 & 0.513 & 0.368 [0.325, 0.396] & 0.804 & 0.367 & 1.416 & 0.157 \\
+\strut{} MaxViT-T & 0.507 & 0.359 [0.319, 0.383] & 0.811 & 0.371 & 1.329 & 0.156 \\
+\strut{} ConvNeXt-Tiny & 0.508 & 0.357 [0.311, 0.388] & 0.805 & 0.355 & 1.383 & 0.138 \\
+\strut{} Swin-Tiny & 0.519 & 0.356 [0.315, 0.385] & 0.823 & 0.369 & 1.325 & 0.130 \\
+\strut{} ResNet50 & 0.506 & 0.355 [0.314, 0.380] & 0.791 & 0.357 & 1.439 & 0.150 \\
+\strut{} DeiT-S & 0.506 & 0.353 [0.307, 0.383] & 0.817 & 0.353 & 1.319 & 0.115 \\
+\strut{} EfficientNetV2-S & 0.490 & 0.347 [0.307, 0.373] & 0.794 & 0.354 & 1.558 & 0.200 \\
+\strut{} MobileNetV3-Large & 0.489 & 0.336 [0.299, 0.360] & 0.799 & 0.339 & 1.411 & 0.146 \\
+\strut{} CAHC-Net & 0.512 & 0.335 [0.291, 0.370] & 0.786 & 0.345 & 1.305 & 0.061 \\
+\strut{} ViT-B16 & 0.464 & 0.327 [0.273, 0.367] & 0.779 & 0.317 & 1.450 & 0.119 \\
+\strut{} DINOv2 & 0.414 & 0.265 [0.230, 0.290] & 0.714 & 0.254 & 1.559 & 0.099 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\textwidth}\footnotesize All pipelines use 14,866 retained references across 111 stored filename groups. Scores describe saved pipelines with differing pretraining/recipes; no architecture-only causal comparison is claimed. NLL/ECE are lower-is-better. ECE uses 15 equal-width confidence bins. 95\% intervals use 10,000 filename-group bootstrap draws, conditional on the existing fitted predictions. Patient identities and uncertainty from training and model selection are not established by this resampling. These metrics precede the saved temperature-scaling stage; Table S3 reports both scaling stages. Table S11 discloses input, pretrained initialization, training and inference differences. RIVA-Net and RIVA-Net-plain share the same fitted architecture and weights.\end{minipage}
+\end{table*}

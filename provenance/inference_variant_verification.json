@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "variant": "plain",
+      "max_absolute_probability_difference": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "variant": "tta_only",
+      "max_absolute_probability_difference": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "variant": "prior_only_saved_tau",
+      "max_absolute_probability_difference": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "variant": "tta_plus_prior",
+      "max_absolute_probability_difference": 2.220446049250313e-16,
+      "passed": true
+    }
+  ],
+  "training": false,
+  "inference": false,
+  "calibrator_fitting": false,
+  "policy": "Stored TTA-selected strengths reused for prior-only; not retuned."
+}

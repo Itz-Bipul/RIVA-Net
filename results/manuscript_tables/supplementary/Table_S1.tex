@@ -1,0 +1,31 @@
+% Requires booktabs, longtable, array; pdflscape for tables with more than 8 columns.
+{\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.22500\linewidth}>{\raggedright\arraybackslash}p{0.22500\linewidth}>{\raggedright\arraybackslash}p{0.22500\linewidth}>{\raggedright\arraybackslash}p{0.22500\linewidth}@{}}
+\caption{Stored outer-fold partitions}\label{tab:table_s1}\\
+\toprule
+Outer fold & Role & Filename groups & Cells \\
+\midrule
+\endfirsthead
+\toprule
+Outer fold & Role & Filename groups & Cells \\
+\midrule
+\endhead
+\strut{} 0 & Training & 54 & 7828 \\
+\strut{} 0 & Development & 34 & 3901 \\
+\strut{} 0 & Held-out test & 23 & 3137 \\
+\strut{} 1 & Training & 61 & 7973 \\
+\strut{} 1 & Development & 28 & 3968 \\
+\strut{} 1 & Held-out test & 22 & 2925 \\
+\strut{} 2 & Training & 59 & 7902 \\
+\strut{} 2 & Development & 29 & 4023 \\
+\strut{} 2 & Held-out test & 23 & 2941 \\
+\strut{} 3 & Training & 58 & 7957 \\
+\strut{} 3 & Development & 31 & 4005 \\
+\strut{} 3 & Held-out test & 22 & 2904 \\
+\strut{} 4 & Training & 59 & 7998 \\
+\strut{} 4 & Development & 31 & 3909 \\
+\strut{} 4 & Held-out test & 21 & 2959 \\
+\bottomrule
+\end{longtable}
+}
+\noindent\begin{minipage}{\linewidth}\footnotesize These are filename-group counts. Development roles vary between outer folds; role counts must not be summed across folds as unique biological sources. Stored fold IDs are 0-4; Figure 1 uses schematic labels 1-5 for the same folds.\end{minipage}

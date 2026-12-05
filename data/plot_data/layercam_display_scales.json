@@ -1,0 +1,322 @@
+[
+  {
+    "cell_id": "cell_0000927",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.0,
+    "positive_99th_percentile": 0.0,
+    "constant": true,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0000927",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.004373755771666765,
+    "positive_99th_percentile": 0.0031683146953582764,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0010351",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.024091938510537148,
+    "positive_99th_percentile": 0.0159935150295496,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0010351",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.032243214547634125,
+    "positive_99th_percentile": 0.023142606019973755,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0003422",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.015474816784262657,
+    "positive_99th_percentile": 0.01115693710744381,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0003422",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.010173202492296696,
+    "positive_99th_percentile": 0.008209636434912682,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0003767",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.000848450988996774,
+    "positive_99th_percentile": 0.0004820501198992133,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0003767",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.002420190954580903,
+    "positive_99th_percentile": 0.001791647868230939,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0015244",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.08737639337778091,
+    "positive_99th_percentile": 0.063310407102108,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0015244",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.0176231786608696,
+    "positive_99th_percentile": 0.0133070582523942,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0004267",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.0,
+    "positive_99th_percentile": 0.0,
+    "constant": true,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0004267",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.00034527998650446534,
+    "positive_99th_percentile": 0.00025860988534986973,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0004505",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.0006146993837319314,
+    "positive_99th_percentile": 0.00034924340434372425,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0004505",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.057307805866003036,
+    "positive_99th_percentile": 0.03583335876464844,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0004906",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.08498527109622955,
+    "positive_99th_percentile": 0.04921017587184906,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0004906",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.023563435301184654,
+    "positive_99th_percentile": 0.01841788925230503,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0005021",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.00934537686407566,
+    "positive_99th_percentile": 0.006345625966787338,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0005021",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.04385653883218765,
+    "positive_99th_percentile": 0.03135039284825325,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0015831",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.03298666328191757,
+    "positive_99th_percentile": 0.01874147728085518,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0015831",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.011335884220898151,
+    "positive_99th_percentile": 0.007650069892406464,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0004835",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.0005237254081293941,
+    "positive_99th_percentile": 0.0003408371703699231,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0004835",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.004084534011781216,
+    "positive_99th_percentile": 0.002728563966229558,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0008851",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.015438957139849663,
+    "positive_99th_percentile": 0.013464760035276413,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0008851",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.06626956164836884,
+    "positive_99th_percentile": 0.05162237212061882,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0014373",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.015670429915189743,
+    "positive_99th_percentile": 0.012503228150308132,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0014373",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.006348455790430307,
+    "positive_99th_percentile": 0.003941690549254417,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0007344",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.03846759349107742,
+    "positive_99th_percentile": 0.03299877792596817,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0007344",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.013500521890819073,
+    "positive_99th_percentile": 0.010332131758332253,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0002211",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.03460441529750824,
+    "positive_99th_percentile": 0.020673878490924835,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0002211",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.013224638998508453,
+    "positive_99th_percentile": 0.008311314508318901,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0006588",
+    "branch": 0,
+    "raw_min": 0.0,
+    "raw_max": 0.021019862964749336,
+    "positive_99th_percentile": 0.011942502111196518,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  },
+  {
+    "cell_id": "cell_0006588",
+    "branch": 1,
+    "raw_min": 0.0,
+    "raw_max": 0.052907299250364304,
+    "positive_99th_percentile": 0.04042288661003113,
+    "constant": false,
+    "display_transform": "clip(raw / raw p99, 0, 1); zero for constant maps",
+    "max_overlay_alpha": 0.55
+  }
+]

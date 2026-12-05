@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "images": 959,
+  "sha256_matches": true,
+  "model_inference": false,
+  "training": false
+}

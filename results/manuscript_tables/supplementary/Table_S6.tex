@@ -1,0 +1,19 @@
+% Requires booktabs, longtable, array; pdflscape for tables with more than 8 columns.
+{\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.18000\linewidth}>{\raggedright\arraybackslash}p{0.18000\linewidth}>{\raggedright\arraybackslash}p{0.18000\linewidth}>{\raggedright\arraybackslash}p{0.18000\linewidth}>{\raggedright\arraybackslash}p{0.18000\linewidth}@{}}
+\caption{Performance by reference-annotation stratum}\label{tab:table_s6}\\
+\toprule
+Annotation stratum & Filename groups & Cells & Accuracy & Macro-F1 \\
+\midrule
+\endfirsthead
+\toprule
+Annotation stratum & Filename groups & Cells & Accuracy & Macro-F1 \\
+\midrule
+\endhead
+\strut{} Single annotation & 111 & 11496 & 0.474 & 0.358 \\
+\strut{} Multiple, unanimous & 32 & 1643 & 0.771 & 0.453 \\
+\strut{} Multiple, disagreement & 33 & 1727 & 0.645 & 0.372 \\
+\bottomrule
+\end{longtable}
+}
+\noindent\begin{minipage}{\linewidth}\footnotesize Strata have different cells and class distributions. Differences are descriptive, not causal evidence about expert agreement. Macro-F1 is computed with the saved fixed class list.\end{minipage}

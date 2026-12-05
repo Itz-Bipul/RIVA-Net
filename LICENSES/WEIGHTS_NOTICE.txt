@@ -1,0 +1,14 @@
+Fitted checkpoint files are distributed as separate research-release assets.
+The contributors' original fine-tuning contributions are provided under
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+The full CC BY-NC 4.0 text is in RIVA_DATA_CC_BY_NC_4.0.txt.
+
+This grant applies only to rights the contributors hold. Pretrained components
+retain their own upstream terms. The MIT software license is not a license
+grant for the pretrained parameter tensors or source dataset. The RIVA data
+are themselves supplied under CC BY-NC 4.0. Cite both this research release
+and the original dataset. Model identifiers and initialization differences
+are disclosed in results/manuscript_tables/supplementary/Table_S11.*.
+
+No ownership of third-party pretrained models is asserted. These frozen
+checkpoints are retrospective research artifacts, not a clinical product.

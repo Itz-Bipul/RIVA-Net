@@ -1,0 +1,16 @@
+fold,role,groups,cells
+0,train,54,7828
+0,validation,34,3901
+0,test,23,3137
+1,train,61,7973
+1,validation,28,3968
+1,test,22,2925
+2,train,59,7902
+2,validation,29,4023
+2,test,23,2941
+3,train,58,7957
+3,validation,31,4005
+3,test,22,2904
+4,train,59,7998
+4,validation,31,3909
+4,test,21,2959

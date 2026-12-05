@@ -1,0 +1,557 @@
+TY  - JOUR
+ID  - R01
+TI  - RIVA: An Image Dataset of Conventional Pap Smear Cytology with Multiple Independent Annotations
+AU  - Perez Bianchi, Paula
+AU  - Anselmo, Sol
+AU  - Vásquez Currié, Malena
+AU  - Medel, Jimena
+AU  - Uelf, Estefanía
+AU  - Dos Santos, Alicia
+AU  - Buosi, Noemí
+AU  - Vargas, Rosana
+AU  - Reves Szemere, Juliana
+AU  - Volcovinsky, Bruno
+AU  - Massaroli, Hugo
+AU  - Andrade, Manuel
+AU  - Monastra, Alejandro
+AU  - Iarussi, Emmanuel
+AU  - Siless, Viviana
+AU  - Bruno, Luciana
+PY  - 2025
+DO  - 10.1038/s41597-025-06280-2
+UR  - https://doi.org/10.1038/s41597-025-06280-2
+JO  - Scientific Data
+VL  - 12
+IS  - 1
+N1  - Published 9 December 2025.
+ER  - 
+
+
+TY  - JOUR
+ID  - R02
+TI  - Annotated Pap cell images and smear slices for cell classification
+AU  - Kupas, David
+AU  - Hajdu, Andras
+AU  - Kovacs, Ilona
+AU  - Hargitai, Zoltan
+AU  - Szombathy, Zita
+AU  - Harangi, Balazs
+PY  - 2024
+DO  - 10.1038/s41597-024-03596-3
+UR  - https://doi.org/10.1038/s41597-024-03596-3
+JO  - Scientific Data
+VL  - 11
+IS  - 1
+N1  - Published 7 July 2024; not a 2025 paper.
+ER  - 
+
+
+TY  - JOUR
+ID  - R03
+TI  - HiCervix: An Extensive Hierarchical Dataset and Benchmark for Cervical Cytology Classification
+AU  - Cai, De
+AU  - Chen, Jie
+AU  - Zhao, Junhan
+AU  - Xue, Yuan
+AU  - Yang, Sen
+AU  - Yuan, Wei
+AU  - Feng, Min
+AU  - Weng, Haiyan
+AU  - Liu, Shuguang
+AU  - Peng, Yulong
+AU  - Zhu, Junyou
+AU  - Wang, Kanran
+AU  - Jackson, Christopher
+AU  - Tang, Hongping
+AU  - Huang, Junzhou
+AU  - Wang, Xiyue
+PY  - 2024
+DO  - 10.1109/TMI.2024.3419697
+UR  - https://doi.org/10.1109/TMI.2024.3419697
+JO  - IEEE Transactions on Medical Imaging
+VL  - 43
+IS  - 12
+SP  - 4344-4355
+N1  - IEEE TMI 43(12), 4344–4355; December 2024 issue.
+ER  - 
+
+
+TY  - JOUR
+ID  - M01
+TI  - Deep integrated fusion of local and global features for cervical cell classification
+AU  - Fang, Ming
+AU  - Fu, Minghan
+AU  - Liao, Bo
+AU  - Lei, Xiujuan
+AU  - Wu, Fang-Xiang
+PY  - 2024
+DO  - 10.1016/j.compbiomed.2024.108153
+UR  - https://doi.org/10.1016/j.compbiomed.2024.108153
+JO  - Computers in Biology and Medicine
+VL  - 171
+SP  - 108153
+N1  - Volume 171, article 108153; March 2024.
+ER  - 
+
+
+TY  - JOUR
+ID  - M02
+TI  - Multi-scale window transformer for cervical cytopathology image recognition
+AU  - Yi, Jiaxiang
+AU  - Liu, Xiuli
+AU  - Cheng, Shenghua
+AU  - Chen, Li
+AU  - Zeng, Shaoqun
+PY  - 2024
+DO  - 10.1016/j.csbj.2024.04.028
+UR  - https://doi.org/10.1016/j.csbj.2024.04.028
+JO  - Computational and Structural Biotechnology Journal
+VL  - 24
+SP  - 314-321
+N1  - 19 April 2024 online; volume 24, pages 314–321.
+ER  - 
+
+
+TY  - JOUR
+ID  - M03
+TI  - Hierarchical hybrid prior-knowledge guided cervical cell classification
+AU  - Yang, Fan
+AU  - Yang, Bo
+AU  - He, Qiming
+AU  - Ji, Lili
+AU  - Yang, Yihui
+AU  - Guan, Tian
+AU  - Tang, Hongping
+PY  - 2025
+DO  - 10.1016/j.neucom.2025.130319
+UR  - https://doi.org/10.1016/j.neucom.2025.130319
+JO  - Neurocomputing
+VL  - 640
+SP  - 130319
+N1  - Volume 640, article 130319; 1 August 2025.
+ER  - 
+
+
+TY  - JOUR
+ID  - M04
+TI  - HCT-Net: A hybrid CNN-Transformer network for multi-class cervical cell classification
+AU  - Zhao, Yanli
+AU  - Fu, Chong
+AU  - Xu, Sen
+AU  - Cao, Lin
+AU  - Ma, Hong-feng
+PY  - 2026
+DO  - 10.1016/j.bspc.2025.108383
+UR  - https://doi.org/10.1016/j.bspc.2025.108383
+JO  - Biomedical Signal Processing and Control
+VL  - 112
+SP  - 108383
+N1  - February 2026 issue, volume 112 Part B. DOI contains 2025; do not label the issue as 2025.
+ER  - 
+
+
+TY  - JOUR
+ID  - M05
+TI  - Nucleus-centric joint segmentation and classification via adaptive convolution and cross-stage attention for cervical cytology
+AU  - Feng, Jianxiong
+AU  - Jiang, Huiyan
+AU  - Wang, Yu
+AU  - Chen, Yizhou
+AU  - Liu, Zhimin
+PY  - 2026
+DO  - 10.1016/j.asoc.2026.115367
+UR  - https://doi.org/10.1016/j.asoc.2026.115367
+JO  - Applied Soft Computing
+VL  - 199
+SP  - 115367
+N1  - Applied Soft Computing 199, 115367; 2026.
+ER  - 
+
+
+TY  - JOUR
+ID  - M06
+TI  - UniCAS: A foundation model for cervical cytology screening
+AU  - Jiang, Haotian
+AU  - Cai, Jiangdong
+AU  - Shen, Zhenrong
+AU  - Xu, Mengjie
+AU  - Fei, Manman
+AU  - Huang, Haolin
+AU  - Wang, Xinyu
+AU  - Bi, Rui
+AU  - Shen, Dinggang
+AU  - Zhang, Lichi
+AU  - Wang, Qian
+PY  - 2026
+DO  - 10.1016/j.xcrm.2025.102570
+UR  - https://doi.org/10.1016/j.xcrm.2025.102570
+JO  - Cell Reports Medicine
+VL  - 7
+IS  - 1
+SP  - 102570
+N1  - Published 20 January 2026; DOI contains 2025.
+ER  - 
+
+
+TY  - JOUR
+ID  - M07
+TI  - CytoGPT: A multimodal generative assistant for interpretable cervical cytology analysis
+AU  - Liu, Shijie
+AU  - Kang, Hongtao
+AU  - Qiao, Hui
+AU  - Xiao, Yuwei
+AU  - Hong, Qi
+AU  - Lu, Qiqi
+AU  - Hu, Junbo
+AU  - Wu, He
+AU  - Ye, Hua
+AU  - Yu, Ziheng
+AU  - Liu, Yang
+AU  - Xiong, Xi
+AU  - Yang, Ping
+AU  - Quan, Tingwei
+AU  - Cai, Jing
+AU  - Zeng, Shaoqun
+AU  - Chen, Li
+AU  - Liu, Xiuli
+AU  - Cheng, Shenghua
+PY  - 2027
+DO  - 10.1016/j.eswa.2026.134959
+UR  - https://doi.org/10.1016/j.eswa.2026.134959
+JO  - Expert Systems with Applications
+VL  - 334
+SP  - 134959
+N1  - Available online 3 November 2026; scheduled February 2027 issue. Included in this review by online availability.
+ER  - 
+
+
+TY  - JOUR
+ID  - M08
+TI  - Medical hierarchical image classification via dual-geometry image–text learning
+AU  - Fan, Lei
+AU  - Sowmya, Arcot
+AU  - Meijering, Erik
+AU  - Yu, Zhen
+AU  - Ge, Zongyuan
+AU  - Song, Yang
+PY  - 2026
+DO  - 10.1016/j.media.2026.104120
+UR  - https://doi.org/10.1016/j.media.2026.104120
+JO  - Medical Image Analysis
+VL  - 112
+SP  - 104120
+N1  - Online 30 April 2026; July 2026 issue, volume 112, article 104120.
+ER  - 
+
+
+TY  - JOUR
+ID  - C01
+TI  - Automatic screening system for conventional Pap smear analysis
+AU  - Kupas, David
+AU  - Kovacs, Ilona
+AU  - Hajdu, Andras
+AU  - Harangi, Balazs
+PY  - 2026
+DO  - 10.1016/j.bspc.2026.110716
+UR  - https://doi.org/10.1016/j.bspc.2026.110716
+JO  - Biomedical Signal Processing and Control
+VL  - 124
+SP  - 110716
+N1  - 15 September 2026; volume 124, article 110716.
+ER  - 
+
+
+TY  - JOUR
+ID  - C02
+TI  - Deep learning enabled liquid-based cytology model for cervical precancer and cancer detection
+AU  - Xue, Peng
+AU  - Dang, Le
+AU  - Kong, Ling-Hua
+AU  - Tang, Hong-Ping
+AU  - Xu, Hai-Miao
+AU  - Weng, Hai-Yan
+AU  - Wang, Zhe
+AU  - Wei, Rong-Gan
+AU  - Xu, Lian
+AU  - Li, Hong-Xia
+AU  - Niu, Hai-Yan
+AU  - Wang, Ming-Juan
+AU  - Ye, Zi-Chen
+AU  - Li, Zhi-Fang
+AU  - Chen, Wen
+AU  - Pan, Qin-Jing
+AU  - Zhang, Xun
+AU  - Rezhake, Remila
+AU  - Zhang, Li
+AU  - Jiang, Yu
+AU  - Qiao, You-Lin
+AU  - Zhu, Lan
+AU  - Zhao, Fang-Hui
+PY  - 2025
+DO  - 10.1038/s41467-025-58883-3
+UR  - https://doi.org/10.1038/s41467-025-58883-3
+JO  - Nature Communications
+VL  - 16
+IS  - 1
+N1  - 13 April 2025; Nature Communications 16, 3506.
+ER  - 
+
+
+TY  - JOUR
+ID  - C03
+TI  - Deep learning-assisted versus manual reading in routine cervical cytopathology: a multicentre randomised crossover trial
+AU  - Xue, Peng
+AU  - Tang, Hongping
+AU  - Weng, Haiyan
+AU  - Xu, Haimiao
+AU  - Kong, Linghua
+AU  - Pan, Qinjing
+AU  - Zhang, Xun
+AU  - Qiao, Youlin
+AU  - Zhao, Fanghui
+AU  - Zhu, Lan
+PY  - 2026
+DO  - 10.1038/s41746-026-02703-5
+UR  - https://doi.org/10.1038/s41746-026-02703-5
+JO  - npj Digital Medicine
+VL  - 9
+IS  - 1
+N1  - 5 May 2026; npj Digital Medicine 9, 422.
+ER  - 
+
+
+TY  - JOUR
+ID  - S01
+TI  - Uncertainty-aware and interpretable deep learning in cytopathology: toward trustworthy AI-powered diagnostics
+AU  - Mehmood, Shahid
+AU  - Hussain, Muzammil
+AU  - Khan, Muhammad Adnan
+PY  - 2026
+DO  - 10.1007/s00428-026-04727-4
+UR  - https://doi.org/10.1007/s00428-026-04727-4
+JO  - Virchows Archiv
+VL  - 489
+IS  - 5
+SP  - 1075-1104
+N1  - Online 16 September 2026; November 2026 issue, 489(5), 1075–1104.
+ER  - 
+
+
+TY  - JOUR
+ID  - S02
+TI  - Pre-analytical reporting in AI-assisted cervical cytology: a scoping review of data acquisition documentation
+AU  - Sultana, Alina Elena
+AU  - Condorovici, Răzvan George
+AU  - Duţă, Ştefana
+AU  - Dobre, Andra Laura
+AU  - Petean, Corina Elena
+PY  - 2026
+DO  - 10.3389/frai.2026.1884193
+UR  - https://doi.org/10.3389/frai.2026.1884193
+JO  - Frontiers in Artificial Intelligence
+VL  - 9
+N1  - 9 July 2026; volume 9, article 1884193.
+ER  - 
+
+
+TY  - JOUR
+ID  - U01
+TI  - Uncertainty-aware adaptive fusion with graceful degradation for trustworthy cervical cytology
+AU  - Chaabane, Slim Ben
+AU  - Bushnag, Anas
+AU  - Oyouni, Atif Abdulwahab A.
+AU  - Massoudi, Wassim
+AU  - Abuzneid, Shakour
+AU  - Aluneizi, Shatha
+PY  - 2026
+DO  - 10.1038/s41598-026-73797-w
+UR  - https://doi.org/10.1038/s41598-026-73797-w
+JO  - Scientific Reports
+N1  - Published 12 October 2026 as a peer-reviewed accepted early article; final version status may change.
+ER  - 
+
+
+TY  - JOUR
+ID  - X02
+TI  - Light-XAI: a CADx for explainable cervical cancer detection via attention-based lightweight convolutional neural networks and layer-wise feature fusion
+AU  - Attallah, Omneya
+PY  - 2026
+DO  - 10.1186/s13040-026-00540-6
+UR  - https://doi.org/10.1186/s13040-026-00540-6
+JO  - BioData Mining
+VL  - 19
+IS  - 1
+N1  - Published 10 April 2026; version of record 15 April 2026; BioData Mining 19, 26.
+ER  - 
+
+
+TY  - JOUR
+ID  - C04
+TI  - Artificial intelligence enables precision diagnosis of cervical cytology grades and cervical cancer
+AU  - Wang, Jue
+AU  - Yu, Yunfang
+AU  - Tan, Yujie
+AU  - Wan, Huan
+AU  - Zheng, Nafen
+AU  - He, Zifan
+AU  - Mao, Luhui
+AU  - Ren, Wei
+AU  - Chen, Kai
+AU  - Lin, Zhen
+AU  - He, Gui
+AU  - Chen, Yongjian
+AU  - Chen, Ruichao
+AU  - Xu, Hui
+AU  - Liu, Kai
+AU  - Yao, Qinyue
+AU  - Fu, Sha
+AU  - Song, Yang
+AU  - Chen, Qingyu
+AU  - Zuo, Lina
+AU  - Wei, Liya
+AU  - Wang, Jin
+AU  - Ouyang, Nengtai
+AU  - Yao, Herui
+PY  - 2024
+DO  - 10.1038/s41467-024-48705-3
+UR  - https://doi.org/10.1038/s41467-024-48705-3
+JO  - Nature Communications
+VL  - 15
+IS  - 1
+N1  - Published 22 May 2024; Nature Communications 15, 4369.
+ER  - 
+
+
+TY  - JOUR
+ID  - M09
+TI  - Multi-scale feature integration with enhanced cytomorph for high-accuracy cervical cytology classification
+AU  - İlgazi Kılıç, Elif
+AU  - Kılıç, Şafak
+PY  - 2026
+DO  - 10.1371/journal.pone.0351063
+UR  - https://doi.org/10.1371/journal.pone.0351063
+JO  - PLOS One
+VL  - 21
+IS  - 6
+SP  - e0351063
+N1  - Published 10 June 2026; volume 21(6), e0351063.
+ER  - 
+
+
+TY  - JOUR
+ID  - M10
+TI  - FMCerNet: frequency-aware multi-label learning for fine-grained cervical cytology screening
+AU  - Zhou, Linyun
+AU  - Cai, Qiuyu
+AU  - Wang, Xiaoling
+AU  - Li, Weihan
+AU  - Yang, Jian
+AU  - Song, Mingli
+AU  - Zhang, Jing
+AU  - Zhou, Feng
+AU  - You, Qihan
+AU  - Wang, Yudong
+AU  - Feng, Zunlei
+AU  - Zhang, Xiuming
+PY  - 2026
+DO  - 10.1093/bioinformatics/btag759
+UR  - https://doi.org/10.1093/bioinformatics/btag759
+JO  - Bioinformatics
+VL  - 42
+IS  - 10
+N1  - Published online 19 October 2026; corrected/typeset 28 October; volume 42(10), btag759.
+ER  - 
+
+
+TY  - JOUR
+ID  - M11
+TI  - CytoSet: Bethesda-order-aware set prediction for cervical cytology cell detection
+AU  - He, Cheng
+AU  - Chen, Fufeng
+AU  - Chen, Fuhai
+AU  - Guo, Weiwei
+AU  - Zheng, Houbing
+AU  - Yang, Chunxu
+AU  - Chen, Zhiwei
+AU  - Zhou, Qinqin
+AU  - Fang, Bin
+PY  - 2027
+DO  - 10.1016/j.neucom.2026.135398
+UR  - https://doi.org/10.1016/j.neucom.2026.135398
+JO  - Neurocomputing
+VL  - 710
+SP  - 135398
+N1  - Available online 13 October 2026; scheduled January 2027 issue. Included by online availability.
+ER  - 
+
+
+TY  - JOUR
+ID  - M12
+TI  - HBTF-Net: A hierarchical Bayesian multi-task fusion network for joint classification and segmentation of cervical cells
+AU  - Feng, Jianxiong
+AU  - Jiang, Huiyan
+AU  - Chen, Yizhou
+AU  - Liu, Zhimin
+AU  - Zhou, Xiangrong
+PY  - 2026
+DO  - 10.1016/j.bspc.2025.109192
+UR  - https://doi.org/10.1016/j.bspc.2025.109192
+JO  - Biomedical Signal Processing and Control
+VL  - 113
+SP  - 109192
+N1  - March 2026; volume 113, part D, article 109192.
+ER  - 
+
+
+TY  - JOUR
+ID  - M13
+TI  - MTLCS: A cervical auxiliary classification strategy based on multi-task learning
+AU  - Wen, Li
+AU  - Zhang, Xiaoqing
+AU  - Gou, Fangfang
+AU  - Wu, Jia
+PY  - 2026
+DO  - 10.1007/s40747-025-02165-4
+UR  - https://doi.org/10.1007/s40747-025-02165-4
+JO  - Complex & Intelligent Systems
+VL  - 12
+IS  - 1
+N1  - Online 29 December 2025; January 2026 issue, volume 12, article 47.
+ER  - 
+
+
+TY  - JOUR
+ID  - N01
+TI  - UFFL: Bridging slide- and cell-level annotations via unified feature fusion learning for cervical cancer screening
+AU  - Manman Fei
+AU  - Zhiyun Song
+AU  - Zhenrong Shen
+AU  - Mengjun Liu
+AU  - Qian Wang
+AU  - Lichi Zhang
+PY  - 2026
+JO  - Information Fusion
+VL  - 135
+SP  - 104427
+DO  - 10.1016/j.inffus.2026.104427
+UR  - https://doi.org/10.1016/j.inffus.2026.104427
+ER  - 
+
+
+TY  - JOUR
+ID  - N02
+TI  - Morphology semantics-guided vision language alignment for cervical cell image classification
+AU  - Jiaxin Lei
+AU  - Zunlei Feng
+AU  - Xiaoyan Sun
+AU  - Jingwen Ye
+AU  - Zhenming Yuan
+AU  - Jun Yu
+AU  - Jian Zhang
+PY  - 2026
+JO  - Pattern Recognition
+VL  - 180
+SP  - 114606
+DO  - 10.1016/j.patcog.2026.114606
+UR  - https://doi.org/10.1016/j.patcog.2026.114606
+ER  - 

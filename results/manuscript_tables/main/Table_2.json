@@ -1,0 +1,119 @@
+[
+  {
+    "Pipeline": "RIVA-Net",
+    "Accuracy": "0.527",
+    "Macro-F1 [95% CI]": "0.386 [0.342, 0.414]",
+    "Macro-AUROC": "0.789",
+    "Macro-AP": "0.380",
+    "NLL": "1.397",
+    "ECE": "0.040"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Accuracy": "0.531",
+    "Macro-F1 [95% CI]": "0.373 [0.330, 0.400]",
+    "Macro-AUROC": "0.813",
+    "Macro-AP": "0.380",
+    "NLL": "1.297",
+    "ECE": "0.132"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Accuracy": "0.513",
+    "Macro-F1 [95% CI]": "0.368 [0.325, 0.396]",
+    "Macro-AUROC": "0.804",
+    "Macro-AP": "0.367",
+    "NLL": "1.416",
+    "ECE": "0.157"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Accuracy": "0.507",
+    "Macro-F1 [95% CI]": "0.359 [0.319, 0.383]",
+    "Macro-AUROC": "0.811",
+    "Macro-AP": "0.371",
+    "NLL": "1.329",
+    "ECE": "0.156"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Accuracy": "0.508",
+    "Macro-F1 [95% CI]": "0.357 [0.311, 0.388]",
+    "Macro-AUROC": "0.805",
+    "Macro-AP": "0.355",
+    "NLL": "1.383",
+    "ECE": "0.138"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Accuracy": "0.519",
+    "Macro-F1 [95% CI]": "0.356 [0.315, 0.385]",
+    "Macro-AUROC": "0.823",
+    "Macro-AP": "0.369",
+    "NLL": "1.325",
+    "ECE": "0.130"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Accuracy": "0.506",
+    "Macro-F1 [95% CI]": "0.355 [0.314, 0.380]",
+    "Macro-AUROC": "0.791",
+    "Macro-AP": "0.357",
+    "NLL": "1.439",
+    "ECE": "0.150"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Accuracy": "0.506",
+    "Macro-F1 [95% CI]": "0.353 [0.307, 0.383]",
+    "Macro-AUROC": "0.817",
+    "Macro-AP": "0.353",
+    "NLL": "1.319",
+    "ECE": "0.115"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Accuracy": "0.490",
+    "Macro-F1 [95% CI]": "0.347 [0.307, 0.373]",
+    "Macro-AUROC": "0.794",
+    "Macro-AP": "0.354",
+    "NLL": "1.558",
+    "ECE": "0.200"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Accuracy": "0.489",
+    "Macro-F1 [95% CI]": "0.336 [0.299, 0.360]",
+    "Macro-AUROC": "0.799",
+    "Macro-AP": "0.339",
+    "NLL": "1.411",
+    "ECE": "0.146"
+  },
+  {
+    "Pipeline": "CAHC-Net",
+    "Accuracy": "0.512",
+    "Macro-F1 [95% CI]": "0.335 [0.291, 0.370]",
+    "Macro-AUROC": "0.786",
+    "Macro-AP": "0.345",
+    "NLL": "1.305",
+    "ECE": "0.061"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Accuracy": "0.464",
+    "Macro-F1 [95% CI]": "0.327 [0.273, 0.367]",
+    "Macro-AUROC": "0.779",
+    "Macro-AP": "0.317",
+    "NLL": "1.450",
+    "ECE": "0.119"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Accuracy": "0.414",
+    "Macro-F1 [95% CI]": "0.265 [0.230, 0.290]",
+    "Macro-AUROC": "0.714",
+    "Macro-AP": "0.254",
+    "NLL": "1.559",
+    "ECE": "0.099"
+  }
+]

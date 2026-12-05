@@ -1,0 +1,6 @@
+{
+  "recovery": "softmax(log(saved final probabilities) + saved tau * log(training prior)) per fold and seed, before seed averaging",
+  "prior_only_tau_policy": "saved strength chosen on TTA validation; not retuned for plain predictions",
+  "weights": "same saved EMA models across all four variants",
+  "architectural_ablation": false
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "name": "00_RIVA_Data_Preparation.ipynb",
+    "original_sha256": "24791c71f4333b481c1e2ec7cdc26d840af12ffecab1f48d9a58a9692bdf6e95",
+    "packaged_sha256": "03de1bb29f30fb984d6455fcbf50b7effac7ba5ee3d1bec5098e64eda7aec0d1",
+    "changes": "Removed earlier outputs and execution metadata; added a check before execution; edited markdown and code formatting. Scientific calculations were retained."
+  },
+  {
+    "name": "01_Train_ResNet50.ipynb",
+    "original_sha256": "fcc9b783f6b416d75ede22033ae0074e5457490968c8cefd7e456349fb06a365",
+    "packaged_sha256": "d96816366088dbd21dc21a147e66148f31c320f597ee5a3cafcd98c5223077d5",
+    "changes": "Removed earlier outputs and execution metadata; added a check before execution; edited markdown and code formatting. Scientific calculations were retained."
+  },
+  {
+    "name": "02_Train_EfficientNetV2S.ipynb",
+    "original_sha256": "141901fff11398a5f25f046cf1d6b0d6eac1b471f01cedf9f60db8cd6f2c2bcb",
+    "packaged_sha256": "bf68e8de181347ed32ea4eb688efbe9928edc068dc554e1b6863d4c07dedb2d8",
+    "changes": "Removed earlier outputs and execution metadata; added a check before execution; edited markdown and code formatting. Scientific calculations were retained."
+  },
+  {
+    "name": "03_Train_MobileNetV3.ipynb",
+    "original_sha256": "352d779b8f8db9c15030958408f1a09c09f114bfd29df1d5f6d8d0d02d35cecc",
+    "packaged_sha256": "69c0e99cb21916f2d405d17979c5604628ab007b0516a72af5c091d07e905b3c",
+    "changes": "Removed earlier outputs and execution metadata; added a check before execution; edited markdown and code formatting. Scientific calculations were retained."
+  },
+  {
+    "name": "04_Train_ConvNeXtTiny.ipynb",
+    "original_sha256": "77359daee0c7dfdfca376e13de192f1df4b68bb32d91e6a6ef2b56c4e42c3c56",
+    "packaged_sha256": "d36c348645cd56dd019a76513c0157201c5783d0abded24c6dba390bf1fabb73",
+    "changes": "Removed earlier outputs and execution metadata; added a check before execution; edited markdown and code formatting. Scientific calculations were retained."
+  },
+  {
+    "name": "05_Train_SwinTiny.ipynb",
+    "original_sha256": "85db006786935067c6e8e5aa5ebb70677bbc2fe2ce53a609535df93211390456",
+    "packaged_sha256": "aa7ba3ff342efd995b4fe82bf1aeb9ada2a4b4e197e95986e4a41f027d9210e6",
+    "changes": "Removed earlier outputs and execution metadata; added a check before execution; edited markdown and code formatting. Scientific calculations were retained."
+  },
+  {
+    "name": "06_Train_DINOv2.ipynb",
+    "original_sha256": "7e095a584b3467e0ebd725a9239e18efccd52c85c0eabfb5f3146c1fae643b36",
+    "packaged_sha256": "f1cf0a1eec990fce059311ae98e9ba2580edcb6154d6f2165b309224f5885df5",
+    "changes": "Removed earlier outputs and execution metadata; added a check before execution; edited markdown and code formatting. Scientific calculations were retained."
+  },
+  {
+    "name": "07_Train_CAHCNet_CBAMPlus.ipynb",
+    "original_sha256": "a8750b9d4481f63efd9ef3273932ba09a57a5102ec2bfa39ea4645e26961f4a6",
+    "packaged_sha256": "e56a5e0de2d1388e003de3157abb228f6aaf1cbe4b330e75c7d8f398bd88604a",
+    "changes": "Removed earlier outputs and execution metadata; added a check before execution; edited markdown and code formatting. Scientific calculations were retained."
+  },
+  {
+    "name": "10_Train_ViT_B16.ipynb",
+    "original_sha256": "e7bf0aae5c7e32962acf7db338e2ec34e6e942a4a99535dba07eb2fba6fc947c",
+    "packaged_sha256": "4738256d9c6a9bbe80469f4921a024208c9d4144d547a907486eff99faedff86",
+    "changes": "Removed earlier outputs and execution metadata; added a check before execution; edited markdown and code formatting. Scientific calculations were retained."
+  },
+  {
+    "name": "11_Train_DeiT_S.ipynb",
+    "original_sha256": "d690495b31129e80345bf2b8a208aa7f5a2e2a82af14710bcab33e6ccc44f397",
+    "packaged_sha256": "ca103ebc3dd24e9b8c4a7faa37bae4a3d55ad757dca285efc18ca1231fb18fc6",
+    "changes": "Removed earlier outputs and execution metadata; added a check before execution; edited markdown and code formatting. Scientific calculations were retained."
+  },
+  {
+    "name": "12_Train_PVTv2_B2.ipynb",
+    "original_sha256": "19ba739464d1dda34116dab5b4c57c8d82d7e6b4a283dd72aa0dc73aef7298e0",
+    "packaged_sha256": "5d648a211ece07dddff0ebcf101663d72d532ec8aa8e3270314d0b62f605e9b7",
+    "changes": "Removed earlier outputs and execution metadata; added a check before execution; edited markdown and code formatting. Scientific calculations were retained."
+  },
+  {
+    "name": "13_Train_MaxViT_T.ipynb",
+    "original_sha256": "7c0ca2aecdafdd361b09fb06f86ca49b2c63c19cf3705cbf2ca458a15c44ed1e",
+    "packaged_sha256": "82beaed5cf242c8201433c386914024baf6498e0b8b27badbaf884e70605ea41",
+    "changes": "Removed earlier outputs and execution metadata; added a check before execution; edited markdown and code formatting. Scientific calculations were retained."
+  },
+  {
+    "name": "14_Train_RIVANet.ipynb",
+    "original_sha256": "ec8c3b109be9d5a26ca1097178f383d81819a2685b905c4f981df406b7cf9ec5",
+    "packaged_sha256": "e05d1368e158b4becbf8e2ca594832709086e5bb68583520167978e14b716c4f",
+    "changes": "Removed earlier outputs and execution metadata; added a check before execution; edited markdown and code formatting. Scientific calculations were retained."
+  }
+]

@@ -1,0 +1,68 @@
+% Multipart protocol table. Requires booktabs, longtable, array.
+% Requires booktabs, longtable, array; pdflscape for tables with more than 8 columns.
+{\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.13000\linewidth}>{\raggedright\arraybackslash}p{0.20000\linewidth}>{\raggedright\arraybackslash}p{0.25000\linewidth}>{\raggedright\arraybackslash}p{0.07000\linewidth}>{\raggedright\arraybackslash}p{0.07000\linewidth}>{\raggedright\arraybackslash}p{0.06000\linewidth}>{\raggedright\arraybackslash}p{0.12000\linewidth}@{}}
+\caption{Input, training and inference protocols of the evaluated pipelines (A): Representations and requested initialization}\label{tab:table_s11}\label{tab:protocol_a}\\
+\toprule
+Pipeline & Input representation & Requested pretrained initialization & Nominal batch size & Training regimen & Source key & Observed epochs (min-max) \\
+\midrule
+\endfirsthead
+\toprule
+Pipeline & Input representation & Requested pretrained initialization & Nominal batch size & Training regimen & Source key & Observed epochs (min-max) \\
+\midrule
+\endhead
+\strut{} ResNet50 & Standard crop: 224 x 224 & torchvision ResNet50\_\allowbreak{}Weights.DEFAULT & 16 & B1 & NB01 & 10-23 \\
+\strut{} EfficientNetV2-S & Standard crop: 224 x 224 & torchvision EfficientNet\_\allowbreak{}V2\_\allowbreak{}S\_\allowbreak{}Weights.DEFAULT & 8 & B1 & NB02 & 11-21 \\
+\strut{} MobileNetV3-Large & Standard crop: 224 x 224 & torchvision MobileNet\_\allowbreak{}V3\_\allowbreak{}Large\_\allowbreak{}Weights.DEFAULT & 32 & B1 & NB03 & 10-21 \\
+\strut{} ConvNeXt-Tiny & Standard crop: 224 x 224 & torchvision ConvNeXt\_\allowbreak{}Tiny\_\allowbreak{}Weights.DEFAULT & 16 & B1 & NB04 & 9-22 \\
+\strut{} Swin-Tiny & Standard crop: 224 x 224 & torchvision Swin\_\allowbreak{}T\_\allowbreak{}Weights.DEFAULT & 8 & B1 & NB05 & 9-21 \\
+\strut{} DINOv2 & Standard crop: 224 x 224 & timm vit\_\allowbreak{}small\_\allowbreak{}patch14\_\allowbreak{}dinov2.lvd142m & 8 & B1 & NB06 & 13-32 \\
+\strut{} CAHC-Net & Local 128 x 128 and context 320 x 320; shared encoder & torchvision ConvNeXt\_\allowbreak{}Tiny\_\allowbreak{}Weights.DEFAULT & 8 & B2 & NB07 & 9-23 \\
+\strut{} ViT-B16 & Standard crop: 224 x 224 & timm vit\_\allowbreak{}base\_\allowbreak{}patch16\_\allowbreak{}224.augreg2\_\allowbreak{}in21k\_\allowbreak{}ft\_\allowbreak{}in1k & 16 & B1 & NB08 & 9-24 \\
+\strut{} DeiT-S & Standard crop: 224 x 224 & timm deit\_\allowbreak{}small\_\allowbreak{}patch16\_\allowbreak{}224.fb\_\allowbreak{}in1k & 32 & B1 & NB09 & 9-22 \\
+\strut{} PVTv2-B2 & Standard crop: 224 x 224 & timm pvt\_\allowbreak{}v2\_\allowbreak{}b2.in1k & 16 & B1 & NB10 & 9-31 \\
+\strut{} MaxViT-T & Standard crop: 224 x 224 & timm maxvit\_\allowbreak{}tiny\_\allowbreak{}tf\_\allowbreak{}224.in1k & 8 & B1 & NB11 & 9-20 \\
+\strut{} RIVA-Net & Standard 224 x 224 and context 320 x 320 resized to 256 x 256; shared encoder & timm convnext\_\allowbreak{}tiny.fb\_\allowbreak{}in22k\_\allowbreak{}ft\_\allowbreak{}in1k & 16 & B3 & NB12 & 10-27 \\
+\strut{} RIVA-Net-plain & Standard 224 x 224 and context 320 x 320 resized to 256 x 256; shared encoder & timm convnext\_\allowbreak{}tiny.fb\_\allowbreak{}in22k\_\allowbreak{}ft\_\allowbreak{}in1k & 16 & B3 & NB12 & 10-27 \\
+\bottomrule
+\end{longtable}
+}
+
+% Requires booktabs, longtable, array; pdflscape for tables with more than 8 columns.
+{\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.10000\linewidth}>{\raggedright\arraybackslash}p{0.26000\linewidth}>{\raggedright\arraybackslash}p{0.29000\linewidth}>{\raggedright\arraybackslash}p{0.25000\linewidth}@{}}
+\caption*{Table S11(B). Training and preprocessing regimens}\label{tab:protocol_b}\\
+\toprule
+Regimen & Supervision / loss & Optimization / selection (source configured) & Augmentation / normalization \\
+\midrule
+\endfirsthead
+\toprule
+Regimen & Supervision / loss & Optimization / selection (source configured) & Augmentation / normalization \\
+\midrule
+\endhead
+\strut{} B1: ten single-view baselines & Hard local unique modal labels; multiclass cross-entropy. No class weights or annotator reliability targets in the active single-view branch. & AdamW; learning rate 1e-4; weight decay 1e-4; cosine schedule; cap 50 epochs; patience 8; gradient clipping 1; AMP float16; select best development macro-F1 checkpoint; no EMA in source. & Saved notebook output selects the torchvision fallback: random horizontal/vertical flips, rotation up to 180 degrees and ColorJitter(0.08,0.08,0.04,0.01); ImageNet RGB mean/std. No augmentation at evaluation. \\
+\strut{} B2: historical CAHC-Net & Training-fold Dawid-Skene reliability targets; effective-number class weights (beta 0.999); focal multiclass term (gamma 2), plus 0.5 binary BCE and 0.25 hierarchy-consistency MSE in source. & AdamW; learning rate 1e-4; weight decay 1e-4; cosine schedule; cap 50 epochs; patience 8; gradient clipping 1; AMP float16; best development macro-F1 checkpoint. This is not the final RIVA-Net gate-control experiment. & Saved output selects the torchvision fallback; the local/context transforms are invoked independently in that path. Same transform family and ImageNet normalization as B1. The synchronized Albumentations branch is present in source but not selected in the saved output. \\
+\strut{} B3: RIVA-Net / RIVA-Net-plain (shared fits) & Hard local unique modal labels; cross-entropy with label smoothing 0.1. No learned annotator head, segmentation objective or ordinal loss. & AdamW; encoder/head learning rates 1e-4/1e-3; weight decay 0.05; one-epoch warmup then cosine schedule; cap 50 epochs; patience 8; gradient clipping 1; AMP float16; EMA decay 0.999; best plain EMA development macro-F1. Drop path 0.1; head dropout 0.3; final gate bias initialized to -2. & Shared random 90-degree rotation and horizontal flip for the crop pair; independent ColorJitter(0.1,0.1,0.05,0.01) per branch. ImageNet RGB mean/std. Context crop resized with bicubic interpolation. \\
+\bottomrule
+\end{longtable}
+}
+
+% Requires booktabs, longtable, array; pdflscape for tables with more than 8 columns.
+{\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.18000\linewidth}>{\raggedright\arraybackslash}p{0.22000\linewidth}>{\raggedright\arraybackslash}p{0.35000\linewidth}@{}}
+\caption*{Table S11(C). Recorded run coverage and inference}\label{tab:protocol_c}\\
+\toprule
+Pipeline group & Recorded histories / completion markers & Held-out prediction coverage & Inference / seed aggregation \\
+\midrule
+\endfirsthead
+\toprule
+Pipeline group & Recorded histories / completion markers & Held-out prediction coverage & Inference / seed aggregation \\
+\midrule
+\endhead
+\strut{} Ten single-view baselines and historical CAHC-Net & 15 per family (165 histories across 11 families); nominal settings and observed epoch ranges in panels A/B. & Each pipeline: 5 folds x 3 seeds; 14,866 unique cells. & Single-view/paired-view softmax as applicable; mean probabilities over three seeds. No TTA or prior adjustment in the source prediction path. \\
+\strut{} RIVA-Net and RIVA-Net-plain & 15 shared fitted EMA models and histories, with separate prediction files for the two inference labels. & Each inference label: 5 folds x 3 seeds; 14,866 unique cells. & RIVA-Net: eight-view probability mean within seed, development-selected prior adjustment within seed, then three-seed mean. Plain: the same fitted weights, one paired-view pass per seed, no TTA/prior adjustment, then three-seed mean. \\
+\bottomrule
+\end{longtable}
+}
+
+\noindent\begin{minipage}{\linewidth}\footnotesize\textbf{Table notes.} Configured settings are transcribed from notebook source; recorded histories, fold-seed coverage and completion markers are checked separately. They are not a reconstruction of every runtime override. The requested pretrained identifiers are preserved exactly. DEFAULT aliases and unpinned library weights do not supply an immutable pretrained checkpoint hash. ImageNet RGB normalization mean=(0.485,0.456,0.406), std=(0.229,0.224,0.225). All pipelines use the same stored outer-fold split and seeds 42,123,2026, with held-out predictions pooled over 14,866 retained references in 111 filename groups. RIVA-Net-plain and RIVA-Net share 15 fitted models, rather than representing 30 independently trained models. The benchmark has 13 evaluated pipelines and 12 model families with recorded histories. Development-selected prior strengths and fold-specific temperatures are distinct operations. Primary benchmark/inference-comparison scores precede temperature scaling; the existing temperature parameters are reused only in the specified probability-quality stage. No matched architectural training control is supplied by these historical comparisons. No training, inference, optimizer step or calibrator fit was performed to construct this table. Source keys NB01-NB12 identify the notebook text and hashes in protocol\_\allowbreak{}sources and Protocol\_\allowbreak{}Source\_\allowbreak{}Evidence.json; these are distinct from literature citation keys. Observed epoch ranges come from existing training\_\allowbreak{}history\_\allowbreak{}diagnostics.csv.\end{minipage}

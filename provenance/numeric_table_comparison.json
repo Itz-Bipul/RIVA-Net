@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "tables": 15,
+  "checks": [
+    {
+      "file": "benchmark_metrics.csv",
+      "rows": 13,
+      "columns": 8,
+      "max_absolute_difference": 3.0531133177191805e-16,
+      "passed": true
+    },
+    {
+      "file": "per_class_metrics.csv",
+      "rows": 104,
+      "columns": 5,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "file": "paired_benchmark_inference.csv",
+      "rows": 12,
+      "columns": 5,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "file": "inference_only_ablation_metrics.csv",
+      "rows": 4,
+      "columns": 8,
+      "max_absolute_difference": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "file": "inference_only_ablation_inference.csv",
+      "rows": 3,
+      "columns": 5,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "file": "calibration_summary.csv",
+      "rows": 26,
+      "columns": 3,
+      "max_absolute_difference": 3.0531133177191805e-16,
+      "passed": true
+    },
+    {
+      "file": "probability_quality_group_intervals.csv",
+      "rows": 78,
+      "columns": 2,
+      "max_absolute_difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "file": "uncertainty_error_detection.csv",
+      "rows": 39,
+      "columns": 4,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "file": "risk_coverage_summary.csv",
+      "rows": 39,
+      "columns": 2,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "file": "seed_metrics.csv",
+      "rows": 39,
+      "columns": 8,
+      "max_absolute_difference": 9.992007221626409e-16,
+      "passed": true
+    },
+    {
+      "file": "fold_metrics.csv",
+      "rows": 65,
+      "columns": 8,
+      "max_absolute_difference": 3.0531133177191805e-16,
+      "passed": true
+    },
+    {
+      "file": "validation_selected_operating_points.csv",
+      "rows": 195,
+      "columns": 5,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "file": "selective_per_class.csv",
+      "rows": 1560,
+      "columns": 5,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "file": "group_metric_intervals.csv",
+      "rows": 13,
+      "columns": 2,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "file": "group_class_intervals.csv",
+      "rows": 104,
+      "columns": 2,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    }
+  ],
+  "no_training": true,
+  "no_model_inference": true,
+  "note": "Exact archived intervals require the full 10,000 draws and recorded seed; reduced-draw CI smoke checks are not equivalent."
+}

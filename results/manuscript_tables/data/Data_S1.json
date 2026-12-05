@@ -1,0 +1,522 @@
+[
+  {
+    "Pipeline": "CAHC-Net",
+    "Outer fold": 0,
+    "Cells": 3137,
+    "Accuracy": "0.523",
+    "Macro-F1": "0.326",
+    "Macro-AUROC": "0.838"
+  },
+  {
+    "Pipeline": "CAHC-Net",
+    "Outer fold": 1,
+    "Cells": 2925,
+    "Accuracy": "0.516",
+    "Macro-F1": "0.324",
+    "Macro-AUROC": "0.821"
+  },
+  {
+    "Pipeline": "CAHC-Net",
+    "Outer fold": 2,
+    "Cells": 2941,
+    "Accuracy": "0.567",
+    "Macro-F1": "0.357",
+    "Macro-AUROC": "0.823"
+  },
+  {
+    "Pipeline": "CAHC-Net",
+    "Outer fold": 3,
+    "Cells": 2904,
+    "Accuracy": "0.465",
+    "Macro-F1": "0.270",
+    "Macro-AUROC": "0.809"
+  },
+  {
+    "Pipeline": "CAHC-Net",
+    "Outer fold": 4,
+    "Cells": 2959,
+    "Accuracy": "0.485",
+    "Macro-F1": "0.338",
+    "Macro-AUROC": "0.768"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Outer fold": 0,
+    "Cells": 3137,
+    "Accuracy": "0.550",
+    "Macro-F1": "0.407",
+    "Macro-AUROC": "0.854"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Outer fold": 1,
+    "Cells": 2925,
+    "Accuracy": "0.509",
+    "Macro-F1": "0.349",
+    "Macro-AUROC": "0.810"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Outer fold": 2,
+    "Cells": 2941,
+    "Accuracy": "0.522",
+    "Macro-F1": "0.311",
+    "Macro-AUROC": "0.807"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Outer fold": 3,
+    "Cells": 2904,
+    "Accuracy": "0.519",
+    "Macro-F1": "0.343",
+    "Macro-AUROC": "0.828"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Outer fold": 4,
+    "Cells": 2959,
+    "Accuracy": "0.439",
+    "Macro-F1": "0.314",
+    "Macro-AUROC": "0.774"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Outer fold": 0,
+    "Cells": 3137,
+    "Accuracy": "0.415",
+    "Macro-F1": "0.309",
+    "Macro-AUROC": "0.773"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Outer fold": 1,
+    "Cells": 2925,
+    "Accuracy": "0.417",
+    "Macro-F1": "0.262",
+    "Macro-AUROC": "0.735"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Outer fold": 2,
+    "Cells": 2941,
+    "Accuracy": "0.451",
+    "Macro-F1": "0.236",
+    "Macro-AUROC": "0.735"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Outer fold": 3,
+    "Cells": 2904,
+    "Accuracy": "0.405",
+    "Macro-F1": "0.252",
+    "Macro-AUROC": "0.672"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Outer fold": 4,
+    "Cells": 2959,
+    "Accuracy": "0.384",
+    "Macro-F1": "0.227",
+    "Macro-AUROC": "0.691"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Outer fold": 0,
+    "Cells": 3137,
+    "Accuracy": "0.552",
+    "Macro-F1": "0.424",
+    "Macro-AUROC": "0.836"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Outer fold": 1,
+    "Cells": 2925,
+    "Accuracy": "0.514",
+    "Macro-F1": "0.350",
+    "Macro-AUROC": "0.844"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Outer fold": 2,
+    "Cells": 2941,
+    "Accuracy": "0.524",
+    "Macro-F1": "0.318",
+    "Macro-AUROC": "0.822"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Outer fold": 3,
+    "Cells": 2904,
+    "Accuracy": "0.489",
+    "Macro-F1": "0.325",
+    "Macro-AUROC": "0.809"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Outer fold": 4,
+    "Cells": 2959,
+    "Accuracy": "0.446",
+    "Macro-F1": "0.287",
+    "Macro-AUROC": "0.805"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Outer fold": 0,
+    "Cells": 3137,
+    "Accuracy": "0.514",
+    "Macro-F1": "0.371",
+    "Macro-AUROC": "0.789"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Outer fold": 1,
+    "Cells": 2925,
+    "Accuracy": "0.495",
+    "Macro-F1": "0.345",
+    "Macro-AUROC": "0.817"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Outer fold": 2,
+    "Cells": 2941,
+    "Accuracy": "0.514",
+    "Macro-F1": "0.315",
+    "Macro-AUROC": "0.806"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Outer fold": 3,
+    "Cells": 2904,
+    "Accuracy": "0.502",
+    "Macro-F1": "0.359",
+    "Macro-AUROC": "0.814"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Outer fold": 4,
+    "Cells": 2959,
+    "Accuracy": "0.426",
+    "Macro-F1": "0.304",
+    "Macro-AUROC": "0.766"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Outer fold": 0,
+    "Cells": 3137,
+    "Accuracy": "0.507",
+    "Macro-F1": "0.386",
+    "Macro-AUROC": "0.818"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Outer fold": 1,
+    "Cells": 2925,
+    "Accuracy": "0.508",
+    "Macro-F1": "0.360",
+    "Macro-AUROC": "0.840"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Outer fold": 2,
+    "Cells": 2941,
+    "Accuracy": "0.538",
+    "Macro-F1": "0.321",
+    "Macro-AUROC": "0.808"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Outer fold": 3,
+    "Cells": 2904,
+    "Accuracy": "0.520",
+    "Macro-F1": "0.361",
+    "Macro-AUROC": "0.825"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Outer fold": 4,
+    "Cells": 2959,
+    "Accuracy": "0.461",
+    "Macro-F1": "0.331",
+    "Macro-AUROC": "0.805"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Outer fold": 0,
+    "Cells": 3137,
+    "Accuracy": "0.498",
+    "Macro-F1": "0.368",
+    "Macro-AUROC": "0.812"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Outer fold": 1,
+    "Cells": 2925,
+    "Accuracy": "0.492",
+    "Macro-F1": "0.309",
+    "Macro-AUROC": "0.814"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Outer fold": 2,
+    "Cells": 2941,
+    "Accuracy": "0.521",
+    "Macro-F1": "0.308",
+    "Macro-AUROC": "0.797"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Outer fold": 3,
+    "Cells": 2904,
+    "Accuracy": "0.497",
+    "Macro-F1": "0.344",
+    "Macro-AUROC": "0.818"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Outer fold": 4,
+    "Cells": 2959,
+    "Accuracy": "0.436",
+    "Macro-F1": "0.313",
+    "Macro-AUROC": "0.779"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Outer fold": 0,
+    "Cells": 3137,
+    "Accuracy": "0.545",
+    "Macro-F1": "0.437",
+    "Macro-AUROC": "0.807"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Outer fold": 1,
+    "Cells": 2925,
+    "Accuracy": "0.518",
+    "Macro-F1": "0.341",
+    "Macro-AUROC": "0.843"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Outer fold": 2,
+    "Cells": 2941,
+    "Accuracy": "0.555",
+    "Macro-F1": "0.349",
+    "Macro-AUROC": "0.830"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Outer fold": 3,
+    "Cells": 2904,
+    "Accuracy": "0.500",
+    "Macro-F1": "0.336",
+    "Macro-AUROC": "0.797"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Outer fold": 4,
+    "Cells": 2959,
+    "Accuracy": "0.446",
+    "Macro-F1": "0.314",
+    "Macro-AUROC": "0.799"
+  },
+  {
+    "Pipeline": "RIVA-Net",
+    "Outer fold": 0,
+    "Cells": 3137,
+    "Accuracy": "0.567",
+    "Macro-F1": "0.426",
+    "Macro-AUROC": "0.824"
+  },
+  {
+    "Pipeline": "RIVA-Net",
+    "Outer fold": 1,
+    "Cells": 2925,
+    "Accuracy": "0.509",
+    "Macro-F1": "0.335",
+    "Macro-AUROC": "0.799"
+  },
+  {
+    "Pipeline": "RIVA-Net",
+    "Outer fold": 2,
+    "Cells": 2941,
+    "Accuracy": "0.559",
+    "Macro-F1": "0.343",
+    "Macro-AUROC": "0.779"
+  },
+  {
+    "Pipeline": "RIVA-Net",
+    "Outer fold": 3,
+    "Cells": 2904,
+    "Accuracy": "0.544",
+    "Macro-F1": "0.443",
+    "Macro-AUROC": "0.829"
+  },
+  {
+    "Pipeline": "RIVA-Net",
+    "Outer fold": 4,
+    "Cells": 2959,
+    "Accuracy": "0.452",
+    "Macro-F1": "0.326",
+    "Macro-AUROC": "0.720"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Outer fold": 0,
+    "Cells": 3137,
+    "Accuracy": "0.567",
+    "Macro-F1": "0.418",
+    "Macro-AUROC": "0.846"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Outer fold": 1,
+    "Cells": 2925,
+    "Accuracy": "0.519",
+    "Macro-F1": "0.341",
+    "Macro-AUROC": "0.820"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Outer fold": 2,
+    "Cells": 2941,
+    "Accuracy": "0.559",
+    "Macro-F1": "0.333",
+    "Macro-AUROC": "0.807"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Outer fold": 3,
+    "Cells": 2904,
+    "Accuracy": "0.550",
+    "Macro-F1": "0.399",
+    "Macro-AUROC": "0.845"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Outer fold": 4,
+    "Cells": 2959,
+    "Accuracy": "0.458",
+    "Macro-F1": "0.317",
+    "Macro-AUROC": "0.743"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Outer fold": 0,
+    "Cells": 3137,
+    "Accuracy": "0.515",
+    "Macro-F1": "0.375",
+    "Macro-AUROC": "0.795"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Outer fold": 1,
+    "Cells": 2925,
+    "Accuracy": "0.512",
+    "Macro-F1": "0.338",
+    "Macro-AUROC": "0.807"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Outer fold": 2,
+    "Cells": 2941,
+    "Accuracy": "0.549",
+    "Macro-F1": "0.336",
+    "Macro-AUROC": "0.808"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Outer fold": 3,
+    "Cells": 2904,
+    "Accuracy": "0.496",
+    "Macro-F1": "0.361",
+    "Macro-AUROC": "0.786"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Outer fold": 4,
+    "Cells": 2959,
+    "Accuracy": "0.457",
+    "Macro-F1": "0.314",
+    "Macro-AUROC": "0.806"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Outer fold": 0,
+    "Cells": 3137,
+    "Accuracy": "0.560",
+    "Macro-F1": "0.415",
+    "Macro-AUROC": "0.847"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Outer fold": 1,
+    "Cells": 2925,
+    "Accuracy": "0.501",
+    "Macro-F1": "0.326",
+    "Macro-AUROC": "0.836"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Outer fold": 2,
+    "Cells": 2941,
+    "Accuracy": "0.581",
+    "Macro-F1": "0.350",
+    "Macro-AUROC": "0.850"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Outer fold": 3,
+    "Cells": 2904,
+    "Accuracy": "0.510",
+    "Macro-F1": "0.348",
+    "Macro-AUROC": "0.820"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Outer fold": 4,
+    "Cells": 2959,
+    "Accuracy": "0.441",
+    "Macro-F1": "0.294",
+    "Macro-AUROC": "0.785"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Outer fold": 0,
+    "Cells": 3137,
+    "Accuracy": "0.478",
+    "Macro-F1": "0.385",
+    "Macro-AUROC": "0.814"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Outer fold": 1,
+    "Cells": 2925,
+    "Accuracy": "0.488",
+    "Macro-F1": "0.309",
+    "Macro-AUROC": "0.803"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Outer fold": 2,
+    "Cells": 2941,
+    "Accuracy": "0.489",
+    "Macro-F1": "0.300",
+    "Macro-AUROC": "0.787"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Outer fold": 3,
+    "Cells": 2904,
+    "Accuracy": "0.456",
+    "Macro-F1": "0.297",
+    "Macro-AUROC": "0.757"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Outer fold": 4,
+    "Cells": 2959,
+    "Accuracy": "0.410",
+    "Macro-F1": "0.261",
+    "Macro-AUROC": "0.772"
+  }
+]

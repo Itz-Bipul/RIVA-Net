@@ -1,0 +1,7 @@
+{
+  "original_sha256": "89a7447c66cae8718f51227ccbc77db5d1bc9488fde5448e8797a2fcdcdcf731",
+  "public_uncompressed_sha256": "16141b24c908bf5a328f07b8065fbe0bf1c8db4d1f44910046c1d49dc29d028a",
+  "public_gzip_sha256": "3d1de452711e002291212020c89e7bfaef74f4cd18a2fe8511f878bacdeca911",
+  "changes": "Replaced the local Python executable path and standardized kernel metadata, markdown and code formatting. Existing numerical outputs and figures were retained; the notebook was not rerun.",
+  "cells": 36
+}

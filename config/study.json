@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "classes": [
+    "NILM",
+    "ENDO",
+    "INFL",
+    "ASC-US",
+    "LSIL",
+    "ASC-H",
+    "HSIL",
+    "SCC"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "bootstrap_seed": 20261204,
+  "bootstrap_draws": 10000,
+  "reference_cells": 14866,
+  "filename_groups": 111,
+  "annotation_marks": 26158,
+  "local_candidates": 16211,
+  "excluded_ties": 1345,
+  "primary_pipeline": "RIVA-Net",
+  "strongest_comparator": "PVTv2-B2",
+  "temperature_stage": "Separate; main benchmark precedes temperature scaling",
+  "group_unit": "filename-derived, not verified patient identity",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "raw_dataset": {
+    "doi": "10.5281/zenodo.17288879",
+    "record": "https://zenodo.org/records/17288879",
+    "url": "https://zenodo.org/records/17288879/files/riva_1.0.zip?download=1",
+    "filename": "riva_1.0.zip",
+    "md5": "89329be851bac81c7b13bde413ae6a6f",
+    "license": "CC-BY-NC-4.0"
+  },
+  "manifest_sha256": "2c61a8fd842756051964b783400c35b0e10542a668420280d0c0f11188aca0e9",
+  "annotation_manifest_sha256": "10b9672484613a7953652e6f75cb95aaccde2a41c8a57c8eb1fdacaf1f3463d8",
+  "split_sha256": "06e3ca00e46cea8c102ef63e628e6df2b5fa7b7955c52b250cb007d3a10de928"
+}

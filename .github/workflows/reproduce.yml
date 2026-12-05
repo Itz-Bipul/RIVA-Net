@@ -1,0 +1,20 @@
+name: Fixed-prediction reproduction
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  cpu-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements-analysis.txt
+      - run: python -m pip install -e . --no-deps
+      - run: python scripts/verify_package.py
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/reconstruct_reference.py
+      - run: python scripts/reproduce_results.py --draws 10000
+      - run: python scripts/validate_reproduction.py

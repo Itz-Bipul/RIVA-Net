@@ -1,0 +1,157 @@
+[
+  {
+    "path": "data/predictions/CAHC-Net_calibrated.csv.gz",
+    "original_sha256": "95edf4ac384093e81a74bba4350f799fb2c2a250a9124735f87a73fb41b9dd50",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/CAHC-Net_oof.csv.gz",
+    "original_sha256": "db607b65207c0aeee168c20f131d391dfb8f7cb4881f1b80ccbdeaa82804316a",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/ConvNeXt-Tiny_calibrated.csv.gz",
+    "original_sha256": "c6bc568b18856ee7b187bdb2a04d2f35e99b2dc19090ce78af8ea215c4db41b4",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/ConvNeXt-Tiny_oof.csv.gz",
+    "original_sha256": "78c8f4ff67d93d9e5168897ef6ff85680202f7865e7b0af60ed595c4b3a382b1",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/DeiT-S_calibrated.csv.gz",
+    "original_sha256": "43881d82a578fbd45b76fee3b8a58af4fb9d2f580adf1fc045eb0a46316114b7",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/DeiT-S_oof.csv.gz",
+    "original_sha256": "0c4ccdd80226e7b59f5b75813d403169add920f69926c0998e67c7f73ea1b9d7",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/DINOv2_calibrated.csv.gz",
+    "original_sha256": "cee605cdf359f57db09ab3bc351ee5480eb9e94cf7b410a960df2c65ecfd1dd5",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/DINOv2_oof.csv.gz",
+    "original_sha256": "013c5a69feb1cdbca10fdd6c24dd15ee03ceb3d653e164953c2709160be30b3c",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/EfficientNetV2-S_calibrated.csv.gz",
+    "original_sha256": "5fe288554866b8d61f9d0f6524c184feac58144991a1b5e606b7791e2e9b3585",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/EfficientNetV2-S_oof.csv.gz",
+    "original_sha256": "f19a406f95cbfa426212d95c63a92cce40a5a64aad14d933ebd17f34225297ba",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/inference_ablation_plain.csv.gz",
+    "original_sha256": "6dfaef57c7e58bb563ae63c20ad89b682c16a57c7257de67acb5118231fb6f71",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/inference_ablation_prior_only_saved_tau.csv.gz",
+    "original_sha256": "da6102f2fc19ab270788c0b0802af6f9cb123e750d833a8c452b97cc173e7636",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/inference_ablation_tta_only.csv.gz",
+    "original_sha256": "7b86052ac0e9369e7e430ceb8c3ae15dd89572c7513abeeee29a895a7f1cdf5f",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/inference_ablation_tta_plus_prior.csv.gz",
+    "original_sha256": "1c6b87c00c1bf318959d3845eade31f4ec939560c8afca8198a83eecba65d34a",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/MaxViT-T_calibrated.csv.gz",
+    "original_sha256": "5951f5b43d056fd0c51fcd656240028639177b31d1b5d7dea75a91afee5dd8b6",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/MaxViT-T_oof.csv.gz",
+    "original_sha256": "ac53a0359892cd684747402adb4ba2102cfa6c53d7c3fd5e76cdee4fe2f1c0d9",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/MobileNetV3-Large_calibrated.csv.gz",
+    "original_sha256": "c4f7e89484daacb2d154ef0fcd810e78e40f64c2bbbac679894f14a30c294089",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/MobileNetV3-Large_oof.csv.gz",
+    "original_sha256": "723c92c58083440826d70903781db5fa6d69ab5a8a197a2303ddfb37bac1a634",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/PVTv2-B2_calibrated.csv.gz",
+    "original_sha256": "c7b0b54e4b5c124379a0528d4fdd5d4a0db77c8ab9aba655db6c0ad2a8fa102f",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/PVTv2-B2_oof.csv.gz",
+    "original_sha256": "b3b355ab6662cb929ee6922e23cb0502be1bc998b3497372b022013f51718071",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/ResNet50_calibrated.csv.gz",
+    "original_sha256": "b9a4c4e0e76fd8ce46a432f0e366035add01ee23648cf36df256d4adc365175b",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/ResNet50_oof.csv.gz",
+    "original_sha256": "1c148f9934af533f97278a58558f10bdc44738ce675a39ed54ecc80d81851c89",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/RIVA-Net-plain_calibrated.csv.gz",
+    "original_sha256": "0d58527e05d8f011a34360012ffe45736e20265010402637189b721af8d294e5",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/RIVA-Net-plain_oof.csv.gz",
+    "original_sha256": "2ec0223e2ba88e0152a3b8594662f482feee51064472dd88b79a31e4cf4af870",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/RIVA-Net_calibrated.csv.gz",
+    "original_sha256": "1af9a3bc8e3b15ddbd2477fbea23afb19058d9a24c81e812e195f4836ca8c401",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/RIVA-Net_oof.csv.gz",
+    "original_sha256": "b5262c12b16b06ae9113e313a43d2b2026fa38159999dcacbb1daf0bf9ffe111",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/Swin-Tiny_calibrated.csv.gz",
+    "original_sha256": "76da257b64c35c07b7eeb81e0389d85ed487e6553098643a4c6310739cf4320f",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/Swin-Tiny_oof.csv.gz",
+    "original_sha256": "fe00347db8a99ad610e3218675940b1a0a142f09e35bcef79c59a8ae0ff9d69f",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/ViT-B16_calibrated.csv.gz",
+    "original_sha256": "3b6927352da08877184f65346523db13c9fb717832966d0504152895fc4d551e",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/predictions/ViT-B16_oof.csv.gz",
+    "original_sha256": "694fced0582c40325ca8fdf55243d57e5305ea59a2bcaf3e82a1102035fff455",
+    "description": "Verified corrected predictions; decompression restores original CSV bytes."
+  },
+  {
+    "path": "data/metadata/cell_manifest.csv",
+    "original_sha256": "2c61a8fd842756051964b783400c35b0e10542a668420280d0c0f11188aca0e9",
+    "description": "Original exact local manifest; E-drive path columns are historical metadata and are not used by portable image resolution."
+  }
+]

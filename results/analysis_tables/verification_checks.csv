@@ -1,0 +1,737 @@
+check,passed
+unique cell identifiers,True
+configured hash: Dataset/outputs/manifests/cell_manifest.csv,True
+configured hash: Dataset/outputs/manifests/raw_annotation_manifest.csv,True
+configured hash: Dataset/outputs/splits/cv_splits.csv,True
+exact unique annotation membership,True
+annotation membership and unique-modal targets,True
+group disjointness fold 0,True
+complete group coverage fold 0,True
+group disjointness fold 1,True
+complete group coverage fold 1,True
+group disjointness fold 2,True
+complete group coverage fold 2,True
+group disjointness fold 3,True
+complete group coverage fold 3,True
+group disjointness fold 4,True
+complete group coverage fold 4,True
+one held-out fold per stored group,True
+CAHC-Net OOF cohort,True
+CAHC-Net OOF target,True
+CAHC-Net OOF group,True
+CAHC-Net OOF argmax,True
+CAHC-Net test unique run/cell,True
+CAHC-Net test fold/seed coverage,True
+CAHC-Net test metadata,True
+CAHC-Net test argmax,True
+CAHC-Net test fold 0 seed 42 membership,True
+CAHC-Net test fold 0 seed 123 membership,True
+CAHC-Net test fold 0 seed 2026 membership,True
+CAHC-Net test fold 1 seed 42 membership,True
+CAHC-Net test fold 1 seed 123 membership,True
+CAHC-Net test fold 1 seed 2026 membership,True
+CAHC-Net test fold 2 seed 42 membership,True
+CAHC-Net test fold 2 seed 123 membership,True
+CAHC-Net test fold 2 seed 2026 membership,True
+CAHC-Net test fold 3 seed 42 membership,True
+CAHC-Net test fold 3 seed 123 membership,True
+CAHC-Net test fold 3 seed 2026 membership,True
+CAHC-Net test fold 4 seed 42 membership,True
+CAHC-Net test fold 4 seed 123 membership,True
+CAHC-Net test fold 4 seed 2026 membership,True
+CAHC-Net three-seed ensemble reproduction,True
+CAHC-Net validation unique run/cell,True
+CAHC-Net validation fold/seed coverage,True
+CAHC-Net validation metadata,True
+CAHC-Net validation argmax,True
+CAHC-Net validation fold 0 seed 42 membership,True
+CAHC-Net validation fold 0 seed 123 membership,True
+CAHC-Net validation fold 0 seed 2026 membership,True
+CAHC-Net validation fold 1 seed 42 membership,True
+CAHC-Net validation fold 1 seed 123 membership,True
+CAHC-Net validation fold 1 seed 2026 membership,True
+CAHC-Net validation fold 2 seed 42 membership,True
+CAHC-Net validation fold 2 seed 123 membership,True
+CAHC-Net validation fold 2 seed 2026 membership,True
+CAHC-Net validation fold 3 seed 42 membership,True
+CAHC-Net validation fold 3 seed 123 membership,True
+CAHC-Net validation fold 3 seed 2026 membership,True
+CAHC-Net validation fold 4 seed 42 membership,True
+CAHC-Net validation fold 4 seed 123 membership,True
+CAHC-Net validation fold 4 seed 2026 membership,True
+ConvNeXt-Tiny OOF cohort,True
+ConvNeXt-Tiny OOF target,True
+ConvNeXt-Tiny OOF group,True
+ConvNeXt-Tiny OOF argmax,True
+ConvNeXt-Tiny test unique run/cell,True
+ConvNeXt-Tiny test fold/seed coverage,True
+ConvNeXt-Tiny test metadata,True
+ConvNeXt-Tiny test argmax,True
+ConvNeXt-Tiny test fold 0 seed 42 membership,True
+ConvNeXt-Tiny test fold 0 seed 123 membership,True
+ConvNeXt-Tiny test fold 0 seed 2026 membership,True
+ConvNeXt-Tiny test fold 1 seed 42 membership,True
+ConvNeXt-Tiny test fold 1 seed 123 membership,True
+ConvNeXt-Tiny test fold 1 seed 2026 membership,True
+ConvNeXt-Tiny test fold 2 seed 42 membership,True
+ConvNeXt-Tiny test fold 2 seed 123 membership,True
+ConvNeXt-Tiny test fold 2 seed 2026 membership,True
+ConvNeXt-Tiny test fold 3 seed 42 membership,True
+ConvNeXt-Tiny test fold 3 seed 123 membership,True
+ConvNeXt-Tiny test fold 3 seed 2026 membership,True
+ConvNeXt-Tiny test fold 4 seed 42 membership,True
+ConvNeXt-Tiny test fold 4 seed 123 membership,True
+ConvNeXt-Tiny test fold 4 seed 2026 membership,True
+ConvNeXt-Tiny three-seed ensemble reproduction,True
+ConvNeXt-Tiny validation unique run/cell,True
+ConvNeXt-Tiny validation fold/seed coverage,True
+ConvNeXt-Tiny validation metadata,True
+ConvNeXt-Tiny validation argmax,True
+ConvNeXt-Tiny validation fold 0 seed 42 membership,True
+ConvNeXt-Tiny validation fold 0 seed 123 membership,True
+ConvNeXt-Tiny validation fold 0 seed 2026 membership,True
+ConvNeXt-Tiny validation fold 1 seed 42 membership,True
+ConvNeXt-Tiny validation fold 1 seed 123 membership,True
+ConvNeXt-Tiny validation fold 1 seed 2026 membership,True
+ConvNeXt-Tiny validation fold 2 seed 42 membership,True
+ConvNeXt-Tiny validation fold 2 seed 123 membership,True
+ConvNeXt-Tiny validation fold 2 seed 2026 membership,True
+ConvNeXt-Tiny validation fold 3 seed 42 membership,True
+ConvNeXt-Tiny validation fold 3 seed 123 membership,True
+ConvNeXt-Tiny validation fold 3 seed 2026 membership,True
+ConvNeXt-Tiny validation fold 4 seed 42 membership,True
+ConvNeXt-Tiny validation fold 4 seed 123 membership,True
+ConvNeXt-Tiny validation fold 4 seed 2026 membership,True
+DINOv2 OOF cohort,True
+DINOv2 OOF target,True
+DINOv2 OOF group,True
+DINOv2 OOF argmax,True
+DINOv2 test unique run/cell,True
+DINOv2 test fold/seed coverage,True
+DINOv2 test metadata,True
+DINOv2 test argmax,True
+DINOv2 test fold 0 seed 42 membership,True
+DINOv2 test fold 0 seed 123 membership,True
+DINOv2 test fold 0 seed 2026 membership,True
+DINOv2 test fold 1 seed 42 membership,True
+DINOv2 test fold 1 seed 123 membership,True
+DINOv2 test fold 1 seed 2026 membership,True
+DINOv2 test fold 2 seed 42 membership,True
+DINOv2 test fold 2 seed 123 membership,True
+DINOv2 test fold 2 seed 2026 membership,True
+DINOv2 test fold 3 seed 42 membership,True
+DINOv2 test fold 3 seed 123 membership,True
+DINOv2 test fold 3 seed 2026 membership,True
+DINOv2 test fold 4 seed 42 membership,True
+DINOv2 test fold 4 seed 123 membership,True
+DINOv2 test fold 4 seed 2026 membership,True
+DINOv2 three-seed ensemble reproduction,True
+DINOv2 validation unique run/cell,True
+DINOv2 validation fold/seed coverage,True
+DINOv2 validation metadata,True
+DINOv2 validation argmax,True
+DINOv2 validation fold 0 seed 42 membership,True
+DINOv2 validation fold 0 seed 123 membership,True
+DINOv2 validation fold 0 seed 2026 membership,True
+DINOv2 validation fold 1 seed 42 membership,True
+DINOv2 validation fold 1 seed 123 membership,True
+DINOv2 validation fold 1 seed 2026 membership,True
+DINOv2 validation fold 2 seed 42 membership,True
+DINOv2 validation fold 2 seed 123 membership,True
+DINOv2 validation fold 2 seed 2026 membership,True
+DINOv2 validation fold 3 seed 42 membership,True
+DINOv2 validation fold 3 seed 123 membership,True
+DINOv2 validation fold 3 seed 2026 membership,True
+DINOv2 validation fold 4 seed 42 membership,True
+DINOv2 validation fold 4 seed 123 membership,True
+DINOv2 validation fold 4 seed 2026 membership,True
+DeiT-S OOF cohort,True
+DeiT-S OOF target,True
+DeiT-S OOF group,True
+DeiT-S OOF argmax,True
+DeiT-S test unique run/cell,True
+DeiT-S test fold/seed coverage,True
+DeiT-S test metadata,True
+DeiT-S test argmax,True
+DeiT-S test fold 0 seed 42 membership,True
+DeiT-S test fold 0 seed 123 membership,True
+DeiT-S test fold 0 seed 2026 membership,True
+DeiT-S test fold 1 seed 42 membership,True
+DeiT-S test fold 1 seed 123 membership,True
+DeiT-S test fold 1 seed 2026 membership,True
+DeiT-S test fold 2 seed 42 membership,True
+DeiT-S test fold 2 seed 123 membership,True
+DeiT-S test fold 2 seed 2026 membership,True
+DeiT-S test fold 3 seed 42 membership,True
+DeiT-S test fold 3 seed 123 membership,True
+DeiT-S test fold 3 seed 2026 membership,True
+DeiT-S test fold 4 seed 42 membership,True
+DeiT-S test fold 4 seed 123 membership,True
+DeiT-S test fold 4 seed 2026 membership,True
+DeiT-S three-seed ensemble reproduction,True
+DeiT-S validation unique run/cell,True
+DeiT-S validation fold/seed coverage,True
+DeiT-S validation metadata,True
+DeiT-S validation argmax,True
+DeiT-S validation fold 0 seed 42 membership,True
+DeiT-S validation fold 0 seed 123 membership,True
+DeiT-S validation fold 0 seed 2026 membership,True
+DeiT-S validation fold 1 seed 42 membership,True
+DeiT-S validation fold 1 seed 123 membership,True
+DeiT-S validation fold 1 seed 2026 membership,True
+DeiT-S validation fold 2 seed 42 membership,True
+DeiT-S validation fold 2 seed 123 membership,True
+DeiT-S validation fold 2 seed 2026 membership,True
+DeiT-S validation fold 3 seed 42 membership,True
+DeiT-S validation fold 3 seed 123 membership,True
+DeiT-S validation fold 3 seed 2026 membership,True
+DeiT-S validation fold 4 seed 42 membership,True
+DeiT-S validation fold 4 seed 123 membership,True
+DeiT-S validation fold 4 seed 2026 membership,True
+EfficientNetV2-S OOF cohort,True
+EfficientNetV2-S OOF target,True
+EfficientNetV2-S OOF group,True
+EfficientNetV2-S OOF argmax,True
+EfficientNetV2-S test unique run/cell,True
+EfficientNetV2-S test fold/seed coverage,True
+EfficientNetV2-S test metadata,True
+EfficientNetV2-S test argmax,True
+EfficientNetV2-S test fold 0 seed 42 membership,True
+EfficientNetV2-S test fold 0 seed 123 membership,True
+EfficientNetV2-S test fold 0 seed 2026 membership,True
+EfficientNetV2-S test fold 1 seed 42 membership,True
+EfficientNetV2-S test fold 1 seed 123 membership,True
+EfficientNetV2-S test fold 1 seed 2026 membership,True
+EfficientNetV2-S test fold 2 seed 42 membership,True
+EfficientNetV2-S test fold 2 seed 123 membership,True
+EfficientNetV2-S test fold 2 seed 2026 membership,True
+EfficientNetV2-S test fold 3 seed 42 membership,True
+EfficientNetV2-S test fold 3 seed 123 membership,True
+EfficientNetV2-S test fold 3 seed 2026 membership,True
+EfficientNetV2-S test fold 4 seed 42 membership,True
+EfficientNetV2-S test fold 4 seed 123 membership,True
+EfficientNetV2-S test fold 4 seed 2026 membership,True
+EfficientNetV2-S three-seed ensemble reproduction,True
+EfficientNetV2-S validation unique run/cell,True
+EfficientNetV2-S validation fold/seed coverage,True
+EfficientNetV2-S validation metadata,True
+EfficientNetV2-S validation argmax,True
+EfficientNetV2-S validation fold 0 seed 42 membership,True
+EfficientNetV2-S validation fold 0 seed 123 membership,True
+EfficientNetV2-S validation fold 0 seed 2026 membership,True
+EfficientNetV2-S validation fold 1 seed 42 membership,True
+EfficientNetV2-S validation fold 1 seed 123 membership,True
+EfficientNetV2-S validation fold 1 seed 2026 membership,True
+EfficientNetV2-S validation fold 2 seed 42 membership,True
+EfficientNetV2-S validation fold 2 seed 123 membership,True
+EfficientNetV2-S validation fold 2 seed 2026 membership,True
+EfficientNetV2-S validation fold 3 seed 42 membership,True
+EfficientNetV2-S validation fold 3 seed 123 membership,True
+EfficientNetV2-S validation fold 3 seed 2026 membership,True
+EfficientNetV2-S validation fold 4 seed 42 membership,True
+EfficientNetV2-S validation fold 4 seed 123 membership,True
+EfficientNetV2-S validation fold 4 seed 2026 membership,True
+MaxViT-T OOF cohort,True
+MaxViT-T OOF target,True
+MaxViT-T OOF group,True
+MaxViT-T OOF argmax,True
+MaxViT-T test unique run/cell,True
+MaxViT-T test fold/seed coverage,True
+MaxViT-T test metadata,True
+MaxViT-T test argmax,True
+MaxViT-T test fold 0 seed 42 membership,True
+MaxViT-T test fold 0 seed 123 membership,True
+MaxViT-T test fold 0 seed 2026 membership,True
+MaxViT-T test fold 1 seed 42 membership,True
+MaxViT-T test fold 1 seed 123 membership,True
+MaxViT-T test fold 1 seed 2026 membership,True
+MaxViT-T test fold 2 seed 42 membership,True
+MaxViT-T test fold 2 seed 123 membership,True
+MaxViT-T test fold 2 seed 2026 membership,True
+MaxViT-T test fold 3 seed 42 membership,True
+MaxViT-T test fold 3 seed 123 membership,True
+MaxViT-T test fold 3 seed 2026 membership,True
+MaxViT-T test fold 4 seed 42 membership,True
+MaxViT-T test fold 4 seed 123 membership,True
+MaxViT-T test fold 4 seed 2026 membership,True
+MaxViT-T three-seed ensemble reproduction,True
+MaxViT-T validation unique run/cell,True
+MaxViT-T validation fold/seed coverage,True
+MaxViT-T validation metadata,True
+MaxViT-T validation argmax,True
+MaxViT-T validation fold 0 seed 42 membership,True
+MaxViT-T validation fold 0 seed 123 membership,True
+MaxViT-T validation fold 0 seed 2026 membership,True
+MaxViT-T validation fold 1 seed 42 membership,True
+MaxViT-T validation fold 1 seed 123 membership,True
+MaxViT-T validation fold 1 seed 2026 membership,True
+MaxViT-T validation fold 2 seed 42 membership,True
+MaxViT-T validation fold 2 seed 123 membership,True
+MaxViT-T validation fold 2 seed 2026 membership,True
+MaxViT-T validation fold 3 seed 42 membership,True
+MaxViT-T validation fold 3 seed 123 membership,True
+MaxViT-T validation fold 3 seed 2026 membership,True
+MaxViT-T validation fold 4 seed 42 membership,True
+MaxViT-T validation fold 4 seed 123 membership,True
+MaxViT-T validation fold 4 seed 2026 membership,True
+MobileNetV3-Large OOF cohort,True
+MobileNetV3-Large OOF target,True
+MobileNetV3-Large OOF group,True
+MobileNetV3-Large OOF argmax,True
+MobileNetV3-Large test unique run/cell,True
+MobileNetV3-Large test fold/seed coverage,True
+MobileNetV3-Large test metadata,True
+MobileNetV3-Large test argmax,True
+MobileNetV3-Large test fold 0 seed 42 membership,True
+MobileNetV3-Large test fold 0 seed 123 membership,True
+MobileNetV3-Large test fold 0 seed 2026 membership,True
+MobileNetV3-Large test fold 1 seed 42 membership,True
+MobileNetV3-Large test fold 1 seed 123 membership,True
+MobileNetV3-Large test fold 1 seed 2026 membership,True
+MobileNetV3-Large test fold 2 seed 42 membership,True
+MobileNetV3-Large test fold 2 seed 123 membership,True
+MobileNetV3-Large test fold 2 seed 2026 membership,True
+MobileNetV3-Large test fold 3 seed 42 membership,True
+MobileNetV3-Large test fold 3 seed 123 membership,True
+MobileNetV3-Large test fold 3 seed 2026 membership,True
+MobileNetV3-Large test fold 4 seed 42 membership,True
+MobileNetV3-Large test fold 4 seed 123 membership,True
+MobileNetV3-Large test fold 4 seed 2026 membership,True
+MobileNetV3-Large three-seed ensemble reproduction,True
+MobileNetV3-Large validation unique run/cell,True
+MobileNetV3-Large validation fold/seed coverage,True
+MobileNetV3-Large validation metadata,True
+MobileNetV3-Large validation argmax,True
+MobileNetV3-Large validation fold 0 seed 42 membership,True
+MobileNetV3-Large validation fold 0 seed 123 membership,True
+MobileNetV3-Large validation fold 0 seed 2026 membership,True
+MobileNetV3-Large validation fold 1 seed 42 membership,True
+MobileNetV3-Large validation fold 1 seed 123 membership,True
+MobileNetV3-Large validation fold 1 seed 2026 membership,True
+MobileNetV3-Large validation fold 2 seed 42 membership,True
+MobileNetV3-Large validation fold 2 seed 123 membership,True
+MobileNetV3-Large validation fold 2 seed 2026 membership,True
+MobileNetV3-Large validation fold 3 seed 42 membership,True
+MobileNetV3-Large validation fold 3 seed 123 membership,True
+MobileNetV3-Large validation fold 3 seed 2026 membership,True
+MobileNetV3-Large validation fold 4 seed 42 membership,True
+MobileNetV3-Large validation fold 4 seed 123 membership,True
+MobileNetV3-Large validation fold 4 seed 2026 membership,True
+PVTv2-B2 OOF cohort,True
+PVTv2-B2 OOF target,True
+PVTv2-B2 OOF group,True
+PVTv2-B2 OOF argmax,True
+PVTv2-B2 test unique run/cell,True
+PVTv2-B2 test fold/seed coverage,True
+PVTv2-B2 test metadata,True
+PVTv2-B2 test argmax,True
+PVTv2-B2 test fold 0 seed 42 membership,True
+PVTv2-B2 test fold 0 seed 123 membership,True
+PVTv2-B2 test fold 0 seed 2026 membership,True
+PVTv2-B2 test fold 1 seed 42 membership,True
+PVTv2-B2 test fold 1 seed 123 membership,True
+PVTv2-B2 test fold 1 seed 2026 membership,True
+PVTv2-B2 test fold 2 seed 42 membership,True
+PVTv2-B2 test fold 2 seed 123 membership,True
+PVTv2-B2 test fold 2 seed 2026 membership,True
+PVTv2-B2 test fold 3 seed 42 membership,True
+PVTv2-B2 test fold 3 seed 123 membership,True
+PVTv2-B2 test fold 3 seed 2026 membership,True
+PVTv2-B2 test fold 4 seed 42 membership,True
+PVTv2-B2 test fold 4 seed 123 membership,True
+PVTv2-B2 test fold 4 seed 2026 membership,True
+PVTv2-B2 three-seed ensemble reproduction,True
+PVTv2-B2 validation unique run/cell,True
+PVTv2-B2 validation fold/seed coverage,True
+PVTv2-B2 validation metadata,True
+PVTv2-B2 validation argmax,True
+PVTv2-B2 validation fold 0 seed 42 membership,True
+PVTv2-B2 validation fold 0 seed 123 membership,True
+PVTv2-B2 validation fold 0 seed 2026 membership,True
+PVTv2-B2 validation fold 1 seed 42 membership,True
+PVTv2-B2 validation fold 1 seed 123 membership,True
+PVTv2-B2 validation fold 1 seed 2026 membership,True
+PVTv2-B2 validation fold 2 seed 42 membership,True
+PVTv2-B2 validation fold 2 seed 123 membership,True
+PVTv2-B2 validation fold 2 seed 2026 membership,True
+PVTv2-B2 validation fold 3 seed 42 membership,True
+PVTv2-B2 validation fold 3 seed 123 membership,True
+PVTv2-B2 validation fold 3 seed 2026 membership,True
+PVTv2-B2 validation fold 4 seed 42 membership,True
+PVTv2-B2 validation fold 4 seed 123 membership,True
+PVTv2-B2 validation fold 4 seed 2026 membership,True
+RIVA-Net OOF cohort,True
+RIVA-Net OOF target,True
+RIVA-Net OOF group,True
+RIVA-Net OOF argmax,True
+RIVA-Net test unique run/cell,True
+RIVA-Net test fold/seed coverage,True
+RIVA-Net test metadata,True
+RIVA-Net test argmax,True
+RIVA-Net test fold 0 seed 42 membership,True
+RIVA-Net test fold 0 seed 123 membership,True
+RIVA-Net test fold 0 seed 2026 membership,True
+RIVA-Net test fold 1 seed 42 membership,True
+RIVA-Net test fold 1 seed 123 membership,True
+RIVA-Net test fold 1 seed 2026 membership,True
+RIVA-Net test fold 2 seed 42 membership,True
+RIVA-Net test fold 2 seed 123 membership,True
+RIVA-Net test fold 2 seed 2026 membership,True
+RIVA-Net test fold 3 seed 42 membership,True
+RIVA-Net test fold 3 seed 123 membership,True
+RIVA-Net test fold 3 seed 2026 membership,True
+RIVA-Net test fold 4 seed 42 membership,True
+RIVA-Net test fold 4 seed 123 membership,True
+RIVA-Net test fold 4 seed 2026 membership,True
+RIVA-Net three-seed ensemble reproduction,True
+RIVA-Net validation unique run/cell,True
+RIVA-Net validation fold/seed coverage,True
+RIVA-Net validation metadata,True
+RIVA-Net validation argmax,True
+RIVA-Net validation fold 0 seed 42 membership,True
+RIVA-Net validation fold 0 seed 123 membership,True
+RIVA-Net validation fold 0 seed 2026 membership,True
+RIVA-Net validation fold 1 seed 42 membership,True
+RIVA-Net validation fold 1 seed 123 membership,True
+RIVA-Net validation fold 1 seed 2026 membership,True
+RIVA-Net validation fold 2 seed 42 membership,True
+RIVA-Net validation fold 2 seed 123 membership,True
+RIVA-Net validation fold 2 seed 2026 membership,True
+RIVA-Net validation fold 3 seed 42 membership,True
+RIVA-Net validation fold 3 seed 123 membership,True
+RIVA-Net validation fold 3 seed 2026 membership,True
+RIVA-Net validation fold 4 seed 42 membership,True
+RIVA-Net validation fold 4 seed 123 membership,True
+RIVA-Net validation fold 4 seed 2026 membership,True
+RIVA-Net-plain OOF cohort,True
+RIVA-Net-plain OOF target,True
+RIVA-Net-plain OOF group,True
+RIVA-Net-plain OOF argmax,True
+RIVA-Net-plain test unique run/cell,True
+RIVA-Net-plain test fold/seed coverage,True
+RIVA-Net-plain test metadata,True
+RIVA-Net-plain test argmax,True
+RIVA-Net-plain test fold 0 seed 42 membership,True
+RIVA-Net-plain test fold 0 seed 123 membership,True
+RIVA-Net-plain test fold 0 seed 2026 membership,True
+RIVA-Net-plain test fold 1 seed 42 membership,True
+RIVA-Net-plain test fold 1 seed 123 membership,True
+RIVA-Net-plain test fold 1 seed 2026 membership,True
+RIVA-Net-plain test fold 2 seed 42 membership,True
+RIVA-Net-plain test fold 2 seed 123 membership,True
+RIVA-Net-plain test fold 2 seed 2026 membership,True
+RIVA-Net-plain test fold 3 seed 42 membership,True
+RIVA-Net-plain test fold 3 seed 123 membership,True
+RIVA-Net-plain test fold 3 seed 2026 membership,True
+RIVA-Net-plain test fold 4 seed 42 membership,True
+RIVA-Net-plain test fold 4 seed 123 membership,True
+RIVA-Net-plain test fold 4 seed 2026 membership,True
+RIVA-Net-plain three-seed ensemble reproduction,True
+RIVA-Net-plain validation unique run/cell,True
+RIVA-Net-plain validation fold/seed coverage,True
+RIVA-Net-plain validation metadata,True
+RIVA-Net-plain validation argmax,True
+RIVA-Net-plain validation fold 0 seed 42 membership,True
+RIVA-Net-plain validation fold 0 seed 123 membership,True
+RIVA-Net-plain validation fold 0 seed 2026 membership,True
+RIVA-Net-plain validation fold 1 seed 42 membership,True
+RIVA-Net-plain validation fold 1 seed 123 membership,True
+RIVA-Net-plain validation fold 1 seed 2026 membership,True
+RIVA-Net-plain validation fold 2 seed 42 membership,True
+RIVA-Net-plain validation fold 2 seed 123 membership,True
+RIVA-Net-plain validation fold 2 seed 2026 membership,True
+RIVA-Net-plain validation fold 3 seed 42 membership,True
+RIVA-Net-plain validation fold 3 seed 123 membership,True
+RIVA-Net-plain validation fold 3 seed 2026 membership,True
+RIVA-Net-plain validation fold 4 seed 42 membership,True
+RIVA-Net-plain validation fold 4 seed 123 membership,True
+RIVA-Net-plain validation fold 4 seed 2026 membership,True
+ResNet50 OOF cohort,True
+ResNet50 OOF target,True
+ResNet50 OOF group,True
+ResNet50 OOF argmax,True
+ResNet50 test unique run/cell,True
+ResNet50 test fold/seed coverage,True
+ResNet50 test metadata,True
+ResNet50 test argmax,True
+ResNet50 test fold 0 seed 42 membership,True
+ResNet50 test fold 0 seed 123 membership,True
+ResNet50 test fold 0 seed 2026 membership,True
+ResNet50 test fold 1 seed 42 membership,True
+ResNet50 test fold 1 seed 123 membership,True
+ResNet50 test fold 1 seed 2026 membership,True
+ResNet50 test fold 2 seed 42 membership,True
+ResNet50 test fold 2 seed 123 membership,True
+ResNet50 test fold 2 seed 2026 membership,True
+ResNet50 test fold 3 seed 42 membership,True
+ResNet50 test fold 3 seed 123 membership,True
+ResNet50 test fold 3 seed 2026 membership,True
+ResNet50 test fold 4 seed 42 membership,True
+ResNet50 test fold 4 seed 123 membership,True
+ResNet50 test fold 4 seed 2026 membership,True
+ResNet50 three-seed ensemble reproduction,True
+ResNet50 validation unique run/cell,True
+ResNet50 validation fold/seed coverage,True
+ResNet50 validation metadata,True
+ResNet50 validation argmax,True
+ResNet50 validation fold 0 seed 42 membership,True
+ResNet50 validation fold 0 seed 123 membership,True
+ResNet50 validation fold 0 seed 2026 membership,True
+ResNet50 validation fold 1 seed 42 membership,True
+ResNet50 validation fold 1 seed 123 membership,True
+ResNet50 validation fold 1 seed 2026 membership,True
+ResNet50 validation fold 2 seed 42 membership,True
+ResNet50 validation fold 2 seed 123 membership,True
+ResNet50 validation fold 2 seed 2026 membership,True
+ResNet50 validation fold 3 seed 42 membership,True
+ResNet50 validation fold 3 seed 123 membership,True
+ResNet50 validation fold 3 seed 2026 membership,True
+ResNet50 validation fold 4 seed 42 membership,True
+ResNet50 validation fold 4 seed 123 membership,True
+ResNet50 validation fold 4 seed 2026 membership,True
+Swin-Tiny OOF cohort,True
+Swin-Tiny OOF target,True
+Swin-Tiny OOF group,True
+Swin-Tiny OOF argmax,True
+Swin-Tiny test unique run/cell,True
+Swin-Tiny test fold/seed coverage,True
+Swin-Tiny test metadata,True
+Swin-Tiny test argmax,True
+Swin-Tiny test fold 0 seed 42 membership,True
+Swin-Tiny test fold 0 seed 123 membership,True
+Swin-Tiny test fold 0 seed 2026 membership,True
+Swin-Tiny test fold 1 seed 42 membership,True
+Swin-Tiny test fold 1 seed 123 membership,True
+Swin-Tiny test fold 1 seed 2026 membership,True
+Swin-Tiny test fold 2 seed 42 membership,True
+Swin-Tiny test fold 2 seed 123 membership,True
+Swin-Tiny test fold 2 seed 2026 membership,True
+Swin-Tiny test fold 3 seed 42 membership,True
+Swin-Tiny test fold 3 seed 123 membership,True
+Swin-Tiny test fold 3 seed 2026 membership,True
+Swin-Tiny test fold 4 seed 42 membership,True
+Swin-Tiny test fold 4 seed 123 membership,True
+Swin-Tiny test fold 4 seed 2026 membership,True
+Swin-Tiny three-seed ensemble reproduction,True
+Swin-Tiny validation unique run/cell,True
+Swin-Tiny validation fold/seed coverage,True
+Swin-Tiny validation metadata,True
+Swin-Tiny validation argmax,True
+Swin-Tiny validation fold 0 seed 42 membership,True
+Swin-Tiny validation fold 0 seed 123 membership,True
+Swin-Tiny validation fold 0 seed 2026 membership,True
+Swin-Tiny validation fold 1 seed 42 membership,True
+Swin-Tiny validation fold 1 seed 123 membership,True
+Swin-Tiny validation fold 1 seed 2026 membership,True
+Swin-Tiny validation fold 2 seed 42 membership,True
+Swin-Tiny validation fold 2 seed 123 membership,True
+Swin-Tiny validation fold 2 seed 2026 membership,True
+Swin-Tiny validation fold 3 seed 42 membership,True
+Swin-Tiny validation fold 3 seed 123 membership,True
+Swin-Tiny validation fold 3 seed 2026 membership,True
+Swin-Tiny validation fold 4 seed 42 membership,True
+Swin-Tiny validation fold 4 seed 123 membership,True
+Swin-Tiny validation fold 4 seed 2026 membership,True
+ViT-B16 OOF cohort,True
+ViT-B16 OOF target,True
+ViT-B16 OOF group,True
+ViT-B16 OOF argmax,True
+ViT-B16 test unique run/cell,True
+ViT-B16 test fold/seed coverage,True
+ViT-B16 test metadata,True
+ViT-B16 test argmax,True
+ViT-B16 test fold 0 seed 42 membership,True
+ViT-B16 test fold 0 seed 123 membership,True
+ViT-B16 test fold 0 seed 2026 membership,True
+ViT-B16 test fold 1 seed 42 membership,True
+ViT-B16 test fold 1 seed 123 membership,True
+ViT-B16 test fold 1 seed 2026 membership,True
+ViT-B16 test fold 2 seed 42 membership,True
+ViT-B16 test fold 2 seed 123 membership,True
+ViT-B16 test fold 2 seed 2026 membership,True
+ViT-B16 test fold 3 seed 42 membership,True
+ViT-B16 test fold 3 seed 123 membership,True
+ViT-B16 test fold 3 seed 2026 membership,True
+ViT-B16 test fold 4 seed 42 membership,True
+ViT-B16 test fold 4 seed 123 membership,True
+ViT-B16 test fold 4 seed 2026 membership,True
+ViT-B16 three-seed ensemble reproduction,True
+ViT-B16 validation unique run/cell,True
+ViT-B16 validation fold/seed coverage,True
+ViT-B16 validation metadata,True
+ViT-B16 validation argmax,True
+ViT-B16 validation fold 0 seed 42 membership,True
+ViT-B16 validation fold 0 seed 123 membership,True
+ViT-B16 validation fold 0 seed 2026 membership,True
+ViT-B16 validation fold 1 seed 42 membership,True
+ViT-B16 validation fold 1 seed 123 membership,True
+ViT-B16 validation fold 1 seed 2026 membership,True
+ViT-B16 validation fold 2 seed 42 membership,True
+ViT-B16 validation fold 2 seed 123 membership,True
+ViT-B16 validation fold 2 seed 2026 membership,True
+ViT-B16 validation fold 3 seed 42 membership,True
+ViT-B16 validation fold 3 seed 123 membership,True
+ViT-B16 validation fold 3 seed 2026 membership,True
+ViT-B16 validation fold 4 seed 42 membership,True
+ViT-B16 validation fold 4 seed 123 membership,True
+ViT-B16 validation fold 4 seed 2026 membership,True
+historical component context_only cohort,True
+historical component dual_no_attention cohort,True
+historical component dual_standard_cbam cohort,True
+historical component full_cbamplus cohort,True
+historical component gated_fusion cohort,True
+historical component hard_targets cohort,True
+historical component local_only cohort,True
+historical component no_auxiliary_binary cohort,True
+historical component separate_encoders cohort,True
+historical component uniform_soft_targets cohort,True
+historical balancing BalancedSampler cohort,True
+historical balancing CBFocal cohort,True
+historical balancing CBFocal_Hierarchical cohort,True
+historical balancing CE_Natural cohort,True
+historical balancing LogitAdjusted cohort,True
+historical balancing WeightedCE cohort,True
+CAHC-Net saved temperature folds,True
+CAHC-Net temperature validation provenance fold 0,True
+CAHC-Net temperature validation provenance fold 1,True
+CAHC-Net temperature validation provenance fold 2,True
+CAHC-Net temperature validation provenance fold 3,True
+CAHC-Net temperature validation provenance fold 4,True
+ConvNeXt-Tiny saved temperature folds,True
+ConvNeXt-Tiny temperature validation provenance fold 0,True
+ConvNeXt-Tiny temperature validation provenance fold 1,True
+ConvNeXt-Tiny temperature validation provenance fold 2,True
+ConvNeXt-Tiny temperature validation provenance fold 3,True
+ConvNeXt-Tiny temperature validation provenance fold 4,True
+DINOv2 saved temperature folds,True
+DINOv2 temperature validation provenance fold 0,True
+DINOv2 temperature validation provenance fold 1,True
+DINOv2 temperature validation provenance fold 2,True
+DINOv2 temperature validation provenance fold 3,True
+DINOv2 temperature validation provenance fold 4,True
+DeiT-S saved temperature folds,True
+DeiT-S temperature validation provenance fold 0,True
+DeiT-S temperature validation provenance fold 1,True
+DeiT-S temperature validation provenance fold 2,True
+DeiT-S temperature validation provenance fold 3,True
+DeiT-S temperature validation provenance fold 4,True
+EfficientNetV2-S saved temperature folds,True
+EfficientNetV2-S temperature validation provenance fold 0,True
+EfficientNetV2-S temperature validation provenance fold 1,True
+EfficientNetV2-S temperature validation provenance fold 2,True
+EfficientNetV2-S temperature validation provenance fold 3,True
+EfficientNetV2-S temperature validation provenance fold 4,True
+MaxViT-T saved temperature folds,True
+MaxViT-T temperature validation provenance fold 0,True
+MaxViT-T temperature validation provenance fold 1,True
+MaxViT-T temperature validation provenance fold 2,True
+MaxViT-T temperature validation provenance fold 3,True
+MaxViT-T temperature validation provenance fold 4,True
+MobileNetV3-Large saved temperature folds,True
+MobileNetV3-Large temperature validation provenance fold 0,True
+MobileNetV3-Large temperature validation provenance fold 1,True
+MobileNetV3-Large temperature validation provenance fold 2,True
+MobileNetV3-Large temperature validation provenance fold 3,True
+MobileNetV3-Large temperature validation provenance fold 4,True
+PVTv2-B2 saved temperature folds,True
+PVTv2-B2 temperature validation provenance fold 0,True
+PVTv2-B2 temperature validation provenance fold 1,True
+PVTv2-B2 temperature validation provenance fold 2,True
+PVTv2-B2 temperature validation provenance fold 3,True
+PVTv2-B2 temperature validation provenance fold 4,True
+RIVA-Net saved temperature folds,True
+RIVA-Net temperature validation provenance fold 0,True
+RIVA-Net temperature validation provenance fold 1,True
+RIVA-Net temperature validation provenance fold 2,True
+RIVA-Net temperature validation provenance fold 3,True
+RIVA-Net temperature validation provenance fold 4,True
+RIVA-Net-plain saved temperature folds,True
+RIVA-Net-plain temperature validation provenance fold 0,True
+RIVA-Net-plain temperature validation provenance fold 1,True
+RIVA-Net-plain temperature validation provenance fold 2,True
+RIVA-Net-plain temperature validation provenance fold 3,True
+RIVA-Net-plain temperature validation provenance fold 4,True
+ResNet50 saved temperature folds,True
+ResNet50 temperature validation provenance fold 0,True
+ResNet50 temperature validation provenance fold 1,True
+ResNet50 temperature validation provenance fold 2,True
+ResNet50 temperature validation provenance fold 3,True
+ResNet50 temperature validation provenance fold 4,True
+Swin-Tiny saved temperature folds,True
+Swin-Tiny temperature validation provenance fold 0,True
+Swin-Tiny temperature validation provenance fold 1,True
+Swin-Tiny temperature validation provenance fold 2,True
+Swin-Tiny temperature validation provenance fold 3,True
+Swin-Tiny temperature validation provenance fold 4,True
+ViT-B16 saved temperature folds,True
+ViT-B16 temperature validation provenance fold 0,True
+ViT-B16 temperature validation provenance fold 1,True
+ViT-B16 temperature validation provenance fold 2,True
+ViT-B16 temperature validation provenance fold 3,True
+ViT-B16 temperature validation provenance fold 4,True
+CUDA available for bounded checkpoint/XAI analysis,True
+saved checkpoint plain prediction reproduction probe,True
+full final-pipeline reproduction cell_0000927,True
+plain checkpoint reproduction cell_0000927,True
+inverse-adjustment TTA reconstruction cell_0000927,True
+head restored after randomization cell_0000927,True
+full final-pipeline reproduction cell_0004835,True
+plain checkpoint reproduction cell_0004835,True
+inverse-adjustment TTA reconstruction cell_0004835,True
+head restored after randomization cell_0004835,True
+full final-pipeline reproduction cell_0015244,True
+plain checkpoint reproduction cell_0015244,True
+inverse-adjustment TTA reconstruction cell_0015244,True
+head restored after randomization cell_0015244,True
+full final-pipeline reproduction cell_0008851,True
+plain checkpoint reproduction cell_0008851,True
+inverse-adjustment TTA reconstruction cell_0008851,True
+head restored after randomization cell_0008851,True
+full final-pipeline reproduction cell_0004267,True
+plain checkpoint reproduction cell_0004267,True
+inverse-adjustment TTA reconstruction cell_0004267,True
+head restored after randomization cell_0004267,True
+full final-pipeline reproduction cell_0014373,True
+plain checkpoint reproduction cell_0014373,True
+inverse-adjustment TTA reconstruction cell_0014373,True
+head restored after randomization cell_0014373,True
+full final-pipeline reproduction cell_0004505,True
+plain checkpoint reproduction cell_0004505,True
+inverse-adjustment TTA reconstruction cell_0004505,True
+head restored after randomization cell_0004505,True
+full final-pipeline reproduction cell_0010351,True
+plain checkpoint reproduction cell_0010351,True
+inverse-adjustment TTA reconstruction cell_0010351,True
+head restored after randomization cell_0010351,True
+full final-pipeline reproduction cell_0004906,True
+plain checkpoint reproduction cell_0004906,True
+inverse-adjustment TTA reconstruction cell_0004906,True
+head restored after randomization cell_0004906,True
+full final-pipeline reproduction cell_0007344,True
+plain checkpoint reproduction cell_0007344,True
+inverse-adjustment TTA reconstruction cell_0007344,True
+head restored after randomization cell_0007344,True
+full final-pipeline reproduction cell_0005021,True
+plain checkpoint reproduction cell_0005021,True
+inverse-adjustment TTA reconstruction cell_0005021,True
+head restored after randomization cell_0005021,True
+full final-pipeline reproduction cell_0002211,True
+plain checkpoint reproduction cell_0002211,True
+inverse-adjustment TTA reconstruction cell_0002211,True
+head restored after randomization cell_0002211,True
+full final-pipeline reproduction cell_0015831,True
+plain checkpoint reproduction cell_0015831,True
+inverse-adjustment TTA reconstruction cell_0015831,True
+head restored after randomization cell_0015831,True
+full final-pipeline reproduction cell_0003422,True
+plain checkpoint reproduction cell_0003422,True
+inverse-adjustment TTA reconstruction cell_0003422,True
+head restored after randomization cell_0003422,True
+full final-pipeline reproduction cell_0003767,True
+plain checkpoint reproduction cell_0003767,True
+inverse-adjustment TTA reconstruction cell_0003767,True
+head restored after randomization cell_0003767,True
+full final-pipeline reproduction cell_0006588,True
+plain checkpoint reproduction cell_0006588,True
+inverse-adjustment TTA reconstruction cell_0006588,True
+head restored after randomization cell_0006588,True

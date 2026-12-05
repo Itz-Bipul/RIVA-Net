@@ -1,0 +1,38 @@
+[
+  {
+    "Inference variant": "Plain",
+    "Macro-F1": "0.373",
+    "ΔF1 vs plain [95% CI]": "Reference",
+    "Holm p": ", ",
+    "Macro-AUROC": "0.813",
+    "NLL": "1.297",
+    "ECE": "0.132"
+  },
+  {
+    "Inference variant": "TTA only",
+    "Macro-F1": "0.374",
+    "ΔF1 vs plain [95% CI]": "0.001 [-0.002, 0.004]",
+    "Holm p": "0.628",
+    "Macro-AUROC": "0.816",
+    "NLL": "1.281",
+    "ECE": "0.124"
+  },
+  {
+    "Inference variant": "Prior only*",
+    "Macro-F1": "0.386",
+    "ΔF1 vs plain [95% CI]": "0.013 [0.003, 0.025]",
+    "Holm p": "0.232",
+    "Macro-AUROC": "0.785",
+    "NLL": "1.411",
+    "ECE": "0.048"
+  },
+  {
+    "Inference variant": "TTA + prior",
+    "Macro-F1": "0.386",
+    "ΔF1 vs plain [95% CI]": "0.013 [0.003, 0.024]",
+    "Holm p": "0.219",
+    "Macro-AUROC": "0.789",
+    "NLL": "1.397",
+    "ECE": "0.040"
+  }
+]

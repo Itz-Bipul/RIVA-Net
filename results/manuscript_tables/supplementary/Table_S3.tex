@@ -1,0 +1,42 @@
+% Requires booktabs, longtable, array; pdflscape for tables with more than 8 columns.
+{\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.18000\linewidth}>{\raggedright\arraybackslash}p{0.18000\linewidth}>{\raggedright\arraybackslash}p{0.18000\linewidth}>{\raggedright\arraybackslash}p{0.18000\linewidth}>{\raggedright\arraybackslash}p{0.18000\linewidth}@{}}
+\caption{Probability quality before and after development-fitted temperature scaling}\label{tab:table_s3}\\
+\toprule
+Pipeline & Scaling stage & ECE & NLL & Brier score \\
+\midrule
+\endfirsthead
+\toprule
+Pipeline & Scaling stage & ECE & NLL & Brier score \\
+\midrule
+\endhead
+\strut{} CAHC-Net & Before scaling & 0.0614 & 1.3052 & 0.6262 \\
+\strut{} CAHC-Net & Development-fitted temperature scaling & 0.0542 & 1.3024 & 0.6235 \\
+\strut{} ConvNeXt-Tiny & Before scaling & 0.1384 & 1.3829 & 0.6568 \\
+\strut{} ConvNeXt-Tiny & Development-fitted temperature scaling & 0.0244 & 1.2536 & 0.6194 \\
+\strut{} DINOv2 & Before scaling & 0.0994 & 1.5586 & 0.7197 \\
+\strut{} DINOv2 & Development-fitted temperature scaling & 0.0192 & 1.5004 & 0.7032 \\
+\strut{} DeiT-S & Before scaling & 0.1151 & 1.3194 & 0.6435 \\
+\strut{} DeiT-S & Development-fitted temperature scaling & 0.0253 & 1.2490 & 0.6210 \\
+\strut{} EfficientNetV2-S & Before scaling & 0.2001 & 1.5578 & 0.6947 \\
+\strut{} EfficientNetV2-S & Development-fitted temperature scaling & 0.0344 & 1.2928 & 0.6321 \\
+\strut{} MaxViT-T & Before scaling & 0.1562 & 1.3288 & 0.6482 \\
+\strut{} MaxViT-T & Development-fitted temperature scaling & 0.0444 & 1.2277 & 0.6132 \\
+\strut{} MobileNetV3-Large & Before scaling & 0.1460 & 1.4115 & 0.6676 \\
+\strut{} MobileNetV3-Large & Development-fitted temperature scaling & 0.0426 & 1.2969 & 0.6357 \\
+\strut{} PVTv2-B2 & Before scaling & 0.1566 & 1.4160 & 0.6528 \\
+\strut{} PVTv2-B2 & Development-fitted temperature scaling & 0.0182 & 1.2573 & 0.6157 \\
+\strut{} RIVA-Net & Before scaling & 0.0400 & 1.3969 & 0.6338 \\
+\strut{} RIVA-Net & Development-fitted temperature scaling & 0.0164 & 1.3884 & 0.6311 \\
+\strut{} RIVA-Net-plain & Before scaling & 0.1320 & 1.2969 & 0.6332 \\
+\strut{} RIVA-Net-plain & Development-fitted temperature scaling & 0.0548 & 1.2641 & 0.6105 \\
+\strut{} ResNet50 & Before scaling & 0.1504 & 1.4391 & 0.6635 \\
+\strut{} ResNet50 & Development-fitted temperature scaling & 0.0216 & 1.2826 & 0.6249 \\
+\strut{} Swin-Tiny & Before scaling & 0.1302 & 1.3250 & 0.6349 \\
+\strut{} Swin-Tiny & Development-fitted temperature scaling & 0.0147 & 1.2214 & 0.6059 \\
+\strut{} ViT-B16 & Before scaling & 0.1192 & 1.4503 & 0.6775 \\
+\strut{} ViT-B16 & Development-fitted temperature scaling & 0.0223 & 1.3609 & 0.6549 \\
+\bottomrule
+\end{longtable}
+}
+\noindent\begin{minipage}{\linewidth}\footnotesize Before/after denotes the existing fold-specific temperature-scaling stage, not the inference ablation. No temperature was refitted. ECE uses 15 equal-width top-label bins; multiclass Brier is the summed classwise squared error. All scores are lower-is-better.\end{minipage}

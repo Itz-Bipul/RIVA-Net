@@ -1,0 +1,31 @@
+% Requires booktabs, longtable, array; pdflscape for tables with more than 8 columns.
+{\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.12857\linewidth}>{\raggedright\arraybackslash}p{0.12857\linewidth}>{\raggedright\arraybackslash}p{0.12857\linewidth}>{\raggedright\arraybackslash}p{0.12857\linewidth}>{\raggedright\arraybackslash}p{0.12857\linewidth}>{\raggedright\arraybackslash}p{0.12857\linewidth}>{\raggedright\arraybackslash}p{0.12857\linewidth}@{}}
+\caption{Development-fixed cell-referral operating points}\label{tab:table_s4}\\
+\toprule
+Uncertainty measure & Outer fold & Development threshold & Test cells & Accepted cells & Retained coverage & Accepted accuracy \\
+\midrule
+\endfirsthead
+\toprule
+Uncertainty measure & Outer fold & Development threshold & Test cells & Accepted cells & Retained coverage & Accepted accuracy \\
+\midrule
+\endhead
+\strut{} 1 - max probability & 0 & 0.5762 & 3137 & 2284 & 0.7281 & 0.6419 \\
+\strut{} Predictive entropy & 0 & 1.5364 & 3137 & 2201 & 0.7016 & 0.6433 \\
+\strut{} Ensemble MI & 0 & 0.1458 & 3137 & 2461 & 0.7845 & 0.6018 \\
+\strut{} 1 - max probability & 1 & 0.6014 & 2925 & 2346 & 0.8021 & 0.5575 \\
+\strut{} Predictive entropy & 1 & 1.6134 & 2925 & 2404 & 0.8219 & 0.5537 \\
+\strut{} Ensemble MI & 1 & 0.0643 & 2925 & 2459 & 0.8407 & 0.5514 \\
+\strut{} 1 - max probability & 2 & 0.5865 & 2941 & 2498 & 0.8494 & 0.5985 \\
+\strut{} Predictive entropy & 2 & 1.5659 & 2941 & 2518 & 0.8562 & 0.5905 \\
+\strut{} Ensemble MI & 2 & 0.1028 & 2941 & 2288 & 0.7780 & 0.6001 \\
+\strut{} 1 - max probability & 3 & 0.5947 & 2904 & 2309 & 0.7951 & 0.6107 \\
+\strut{} Predictive entropy & 3 & 1.5808 & 2904 & 2251 & 0.7751 & 0.6135 \\
+\strut{} Ensemble MI & 3 & 0.0686 & 2904 & 2274 & 0.7831 & 0.5910 \\
+\strut{} 1 - max probability & 4 & 0.5567 & 2959 & 2211 & 0.7472 & 0.4971 \\
+\strut{} Predictive entropy & 4 & 1.5104 & 2959 & 2178 & 0.7361 & 0.5055 \\
+\strut{} Ensemble MI & 4 & 0.1581 & 2959 & 2240 & 0.7570 & 0.4875 \\
+\bottomrule
+\end{longtable}
+}
+\noindent\begin{minipage}{\linewidth}\footnotesize Each fold chooses the 80th percentile of development uncertainty, then applies it unchanged to that fold’s test cases. Confidence uncertainty is 1-maximum probability. This is retrospective cell-level referral, not clinical screening validation.\end{minipage}

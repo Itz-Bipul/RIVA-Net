@@ -1,0 +1,24 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this research release and the original RIVA dataset. Add the author details before publication.",
+  "type": "software",
+  "title": "RIVA-Net reproducibility package: context-based cervical-cell classification under annotation ambiguity",
+  "version": "1.0.0",
+  "date-released": "2026-12-05",
+  "authors": [
+    {
+      "name": "[need to complete]"
+    }
+  ],
+  "license": "MIT",
+  "abstract": "Code, saved predictions, analysis notebooks, manuscript figures and tables, and a catalog of fitted models for the retrospective RIVA-Net study. Data and model licenses are documented separately from the software license.",
+  "keywords": [
+    "cervical cytology",
+    "RIVA",
+    "context fusion",
+    "reproducibility",
+    "calibration",
+    "explainability"
+  ],
+  "repository-code": "https://github.com/Itz-Bipul/RIVA-Net"
+}

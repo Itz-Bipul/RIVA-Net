@@ -1,0 +1,452 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "13 pipeline labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "fold 0: separated stored groups",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "fold 1: separated stored groups",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "fold 2: separated stored groups",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "fold 3: separated stored groups",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "fold 4: separated stored groups",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "14866 references / 111 stored filename groups",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CAHC-Net: aligned cell identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CAHC-Net: local reference and filename group",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CAHC-Net: argmax labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CAHC-Net: all archived benchmark metrics reproduced",
+      "passed": true,
+      "detail": 5.551115123125783e-17
+    },
+    {
+      "check": "CAHC-Net: test fold/seed coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CAHC-Net: mean of three seed probabilities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ConvNeXt-Tiny: aligned cell identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ConvNeXt-Tiny: local reference and filename group",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ConvNeXt-Tiny: argmax labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ConvNeXt-Tiny: all archived benchmark metrics reproduced",
+      "passed": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "ConvNeXt-Tiny: test fold/seed coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ConvNeXt-Tiny: mean of three seed probabilities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "DeiT-S: aligned cell identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "DeiT-S: local reference and filename group",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "DeiT-S: argmax labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "DeiT-S: all archived benchmark metrics reproduced",
+      "passed": true,
+      "detail": 2.220446049250313e-16
+    },
+    {
+      "check": "DeiT-S: test fold/seed coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "DeiT-S: mean of three seed probabilities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "DINOv2: aligned cell identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "DINOv2: local reference and filename group",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "DINOv2: argmax labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "DINOv2: all archived benchmark metrics reproduced",
+      "passed": true,
+      "detail": 6.938893903907228e-17
+    },
+    {
+      "check": "DINOv2: test fold/seed coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "DINOv2: mean of three seed probabilities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "EfficientNetV2-S: aligned cell identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "EfficientNetV2-S: local reference and filename group",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "EfficientNetV2-S: argmax labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "EfficientNetV2-S: all archived benchmark metrics reproduced",
+      "passed": true,
+      "detail": 2.498001805406602e-16
+    },
+    {
+      "check": "EfficientNetV2-S: test fold/seed coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "EfficientNetV2-S: mean of three seed probabilities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "MaxViT-T: aligned cell identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "MaxViT-T: local reference and filename group",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "MaxViT-T: argmax labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "MaxViT-T: all archived benchmark metrics reproduced",
+      "passed": true,
+      "detail": 1.942890293094024e-16
+    },
+    {
+      "check": "MaxViT-T: test fold/seed coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "MaxViT-T: mean of three seed probabilities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "MobileNetV3-Large: aligned cell identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "MobileNetV3-Large: local reference and filename group",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "MobileNetV3-Large: argmax labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "MobileNetV3-Large: all archived benchmark metrics reproduced",
+      "passed": true,
+      "detail": 3.0531133177191805e-16
+    },
+    {
+      "check": "MobileNetV3-Large: test fold/seed coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "MobileNetV3-Large: mean of three seed probabilities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "PVTv2-B2: aligned cell identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "PVTv2-B2: local reference and filename group",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "PVTv2-B2: argmax labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "PVTv2-B2: all archived benchmark metrics reproduced",
+      "passed": true,
+      "detail": 2.220446049250313e-16
+    },
+    {
+      "check": "PVTv2-B2: test fold/seed coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "PVTv2-B2: mean of three seed probabilities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ResNet50: aligned cell identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ResNet50: local reference and filename group",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ResNet50: argmax labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ResNet50: all archived benchmark metrics reproduced",
+      "passed": true,
+      "detail": 1.942890293094024e-16
+    },
+    {
+      "check": "ResNet50: test fold/seed coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ResNet50: mean of three seed probabilities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "RIVA-Net-plain: aligned cell identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "RIVA-Net-plain: local reference and filename group",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "RIVA-Net-plain: argmax labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "RIVA-Net-plain: all archived benchmark metrics reproduced",
+      "passed": true,
+      "detail": 2.220446049250313e-16
+    },
+    {
+      "check": "RIVA-Net-plain: test fold/seed coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "RIVA-Net-plain: mean of three seed probabilities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "RIVA-Net: aligned cell identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "RIVA-Net: local reference and filename group",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "RIVA-Net: argmax labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "RIVA-Net: all archived benchmark metrics reproduced",
+      "passed": true,
+      "detail": 1.249000902703301e-16
+    },
+    {
+      "check": "RIVA-Net: test fold/seed coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "RIVA-Net: mean of three seed probabilities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Swin-Tiny: aligned cell identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Swin-Tiny: local reference and filename group",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Swin-Tiny: argmax labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Swin-Tiny: all archived benchmark metrics reproduced",
+      "passed": true,
+      "detail": 2.498001805406602e-16
+    },
+    {
+      "check": "Swin-Tiny: test fold/seed coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Swin-Tiny: mean of three seed probabilities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ViT-B16: aligned cell identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ViT-B16: local reference and filename group",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ViT-B16: argmax labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ViT-B16: all archived benchmark metrics reproduced",
+      "passed": true,
+      "detail": 6.938893903907228e-17
+    },
+    {
+      "check": "ViT-B16: test fold/seed coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ViT-B16: mean of three seed probabilities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All saved-temperature probability scores reproduced",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All referral accepted/correct counts reproduced",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "32 saved XAI branch AUC advantages reproduced",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261204,
+  "model_training": false,
+  "calibrator_fitting": false,
+  "model_inference": false,
+  "numerical_xai_recalculation": false,
+  "note": "XAI AUCs were recomputed from stored perturbation curves; attribution functions were not re-evaluated. Filename-group intervals condition on fitted predictions."
+}

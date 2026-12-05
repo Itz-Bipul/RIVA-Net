@@ -1,0 +1,10 @@
+topic,state,evidence
+Physical cell reconstruction,unresolved prerequisite,"16,211 local candidates versus 15,949 published cells; greedy clustering differs from the published construction. Requires canonical mapping or independent validation."
+Biological independence,unverified patient identities,111 stored filename groups; patient/slide/specimen fields empty. Stored-group disjointness passed; patient independence is not established.
+Independent reference standard,not available,"Most retained references have one annotation, and ties are excluded. Tie inference reports observed-vote compatibility only."
+Matched architectural training controls,"not performed, per user instruction","No training, fine-tuning, optimizer updates or calibrator fitting. Inference-only ablations share existing models and do not isolate the context architecture."
+External testing,not available,No verified independent external dataset/inference protocol supplied; existing external summary is blocked.
+Expert/reader validation,not available,No genuine blinded ratings or independent expert concepts/masks supplied; no reader-benefit or expert-localization claim.
+XAI scope,bounded exploratory evaluation,"16 selected unique cases, not a population sample. IG convergence is explicitly flagged. Explains plain matching-fold seed-42 float32 logits, not full final-ensemble decisions."
+Robustness,exploratory saved subset,64 class-stratified cells with repeated perturbations; label preservation unverified. Does not establish scanner/site robustness or causal shortcuts.
+Calibration and study selection,retrospective development,Saved temperatures and model choices reuse development data. Group resampling is conditional on fitted predictions and omits training/model-selection uncertainty.

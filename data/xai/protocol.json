@@ -1,0 +1,40 @@
+{
+  "sample_seed": 20261204,
+  "n_cases": 16,
+  "groups": 16,
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "model_seed": 42,
+  "explained_function": "single-seed, matching-fold plain EMA logits in float32",
+  "methods": [
+    "joint Integrated Gradients",
+    "LayerCAM",
+    "branch occlusion sensitivity"
+  ],
+  "ig_nodes": [
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024
+  ],
+  "ig_abs_completeness_tolerance": 0.002,
+  "ig_relative_completeness_tolerance": 0.01,
+  "ig_successive_relative_l1_tolerance": 0.05,
+  "ig_batch_size": 8,
+  "random_head_control": "LayerCAM only; head randomized in memory then restored; checkpoint untouched",
+  "deletion_insertion_steps": 8,
+  "random_orders": 3,
+  "no_model_training": true,
+  "classification_unit": "unique modal annotation; supplied cell center",
+  "class_source_sha256": "a476b2e8cce758e93434a20122d526c9990d381c797515ce4447386032a11d19",
+  "manifest_sha256": "2c61a8fd842756051964b783400c35b0e10542a668420280d0c0f11188aca0e9",
+  "split_sha256": "06e3ca00e46cea8c102ef63e628e6df2b5fa7b7955c52b250cb007d3a10de928",
+  "plain_predictions_sha256": "9921839bb90d0983aba93f88f7e8f8274d13928dd1f57dcb6e3df04f54c8a01f"
+}

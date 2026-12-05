@@ -1,0 +1,22 @@
+% Requires booktabs, longtable, array; pdflscape for tables with more than 8 columns.
+{\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.30000\linewidth}>{\raggedright\arraybackslash}p{0.30000\linewidth}>{\raggedright\arraybackslash}p{0.30000\linewidth}@{}}
+\caption{Final-pipeline probability scores with group intervals}\label{tab:table_s9}\\
+\toprule
+Scaling stage & Score & Estimate [95\% group-bootstrap CI] \\
+\midrule
+\endfirsthead
+\toprule
+Scaling stage & Score & Estimate [95\% group-bootstrap CI] \\
+\midrule
+\endhead
+\strut{} Before scaling & NLL & 1.397 [1.301, 1.500] \\
+\strut{} Before scaling & BRIER & 0.634 [0.596, 0.673] \\
+\strut{} Before scaling & ECE & 0.040 [0.024, 0.072] \\
+\strut{} Development-fitted temperature scaling & NLL & 1.388 [1.299, 1.484] \\
+\strut{} Development-fitted temperature scaling & BRIER & 0.631 [0.595, 0.669] \\
+\strut{} Development-fitted temperature scaling & ECE & 0.016 [0.013, 0.045] \\
+\bottomrule
+\end{longtable}
+}
+\noindent\begin{minipage}{\linewidth}\footnotesize Development-fitted fold-specific temperatures were already selected on development predictions; no refitting occurs. Intervals condition on those temperatures and fitted models. These are marginal intervals for each score/stage; they are not a paired confidence interval or test of the before/after difference. Overlap does not by itself settle a paired comparison.\end{minipage}

@@ -1,0 +1,25 @@
+% Requires booktabs, tabularx, array.
+\begin{table*}[t]
+\centering\small
+\caption{Resource and reference construction}\label{tab:table_1}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Unit / subset & Count & Interpretation \\
+\midrule
+\strut{} Image patches & 959 & Published resource and local images \\
+\strut{} Raw annotation marks & 26158 & Individual expert marks \\
+\strut{} Published unique cells (descriptor) & 15949 & Canonical descriptor; not reconciled to local candidates \\
+\strut{} Local candidate clusters & 16211 & Local reconstruction \\
+\strut{} Excluded tied candidates & 1345 & No unique modal target \\
+\strut{} Retained references with a unique modal label & 14866 & Primary classification denominator \\
+\strut{} Retained single-annotation cells & 11496 & 77.33\% of retained references \\
+\strut{} Retained 50\% unique pluralities & 289 & Not strict-majority targets \\
+\strut{} Filename-derived evaluation groups & 111 & Patient/slide/specimen fields empty \\
+\strut{} Patients reported by dataset descriptor & 115 & Published descriptor; differs from local stored group count \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\textwidth}\footnotesize Annotation marks, local clusters and published canonical cells are different units. Unique modal targets are not independent adjudication. Local-to-canonical mapping and biological identity remain unresolved. Published counts follow the dataset descriptor (DOI 10.1038/s41597-025-06280-2); locally derived groups do not establish patient identity.\end{minipage}
+\end{table*}

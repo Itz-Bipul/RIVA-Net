@@ -1,0 +1,1621 @@
+{
+  "1": {
+    "title": "Resource and reference construction",
+    "rows": [
+      {
+        "Unit / subset": "Image patches",
+        "Count": 959,
+        "Interpretation": "Published resource and local images"
+      },
+      {
+        "Unit / subset": "Raw annotation marks",
+        "Count": 26158,
+        "Interpretation": "Individual expert marks"
+      },
+      {
+        "Unit / subset": "Published unique cells (descriptor)",
+        "Count": 15949,
+        "Interpretation": "Canonical descriptor; not reconciled to local candidates"
+      },
+      {
+        "Unit / subset": "Local candidate clusters",
+        "Count": 16211,
+        "Interpretation": "Local reconstruction"
+      },
+      {
+        "Unit / subset": "Excluded tied candidates",
+        "Count": 1345,
+        "Interpretation": "No unique modal target"
+      },
+      {
+        "Unit / subset": "Retained references with a unique modal label",
+        "Count": 14866,
+        "Interpretation": "Primary classification denominator"
+      },
+      {
+        "Unit / subset": "Retained single-annotation cells",
+        "Count": 11496,
+        "Interpretation": "77.33% of retained references"
+      },
+      {
+        "Unit / subset": "Retained 50% unique pluralities",
+        "Count": 289,
+        "Interpretation": "Not strict-majority targets"
+      },
+      {
+        "Unit / subset": "Filename-derived evaluation groups",
+        "Count": 111,
+        "Interpretation": "Patient/slide/specimen fields empty"
+      },
+      {
+        "Unit / subset": "Patients reported by dataset descriptor",
+        "Count": 115,
+        "Interpretation": "Published descriptor; differs from local stored group count"
+      }
+    ],
+    "notes": "Annotation marks, local clusters and published canonical cells are different units. Unique modal targets are not independent adjudication. Local-to-canonical mapping and biological identity remain unresolved. Published counts follow the dataset descriptor (DOI 10.1038/s41597-025-06280-2); locally derived groups do not establish patient identity.",
+    "source": "46/02_Main_Tables/Table_1"
+  },
+  "2": {
+    "title": "Pooled out-of-fold benchmark performance",
+    "rows": [
+      {
+        "Pipeline": "RIVA-Net",
+        "Accuracy": "0.527",
+        "Macro-F1 [95% CI]": "0.386 [0.342, 0.414]",
+        "Macro-AUROC": "0.789",
+        "Macro-AP": "0.380",
+        "NLL": "1.397",
+        "ECE": "0.040"
+      },
+      {
+        "Pipeline": "RIVA-Net-plain",
+        "Accuracy": "0.531",
+        "Macro-F1 [95% CI]": "0.373 [0.330, 0.400]",
+        "Macro-AUROC": "0.813",
+        "Macro-AP": "0.380",
+        "NLL": "1.297",
+        "ECE": "0.132"
+      },
+      {
+        "Pipeline": "PVTv2-B2",
+        "Accuracy": "0.513",
+        "Macro-F1 [95% CI]": "0.368 [0.325, 0.396]",
+        "Macro-AUROC": "0.804",
+        "Macro-AP": "0.367",
+        "NLL": "1.416",
+        "ECE": "0.157"
+      },
+      {
+        "Pipeline": "MaxViT-T",
+        "Accuracy": "0.507",
+        "Macro-F1 [95% CI]": "0.359 [0.319, 0.383]",
+        "Macro-AUROC": "0.811",
+        "Macro-AP": "0.371",
+        "NLL": "1.329",
+        "ECE": "0.156"
+      },
+      {
+        "Pipeline": "ConvNeXt-Tiny",
+        "Accuracy": "0.508",
+        "Macro-F1 [95% CI]": "0.357 [0.311, 0.388]",
+        "Macro-AUROC": "0.805",
+        "Macro-AP": "0.355",
+        "NLL": "1.383",
+        "ECE": "0.138"
+      },
+      {
+        "Pipeline": "Swin-Tiny",
+        "Accuracy": "0.519",
+        "Macro-F1 [95% CI]": "0.356 [0.315, 0.385]",
+        "Macro-AUROC": "0.823",
+        "Macro-AP": "0.369",
+        "NLL": "1.325",
+        "ECE": "0.130"
+      },
+      {
+        "Pipeline": "ResNet50",
+        "Accuracy": "0.506",
+        "Macro-F1 [95% CI]": "0.355 [0.314, 0.380]",
+        "Macro-AUROC": "0.791",
+        "Macro-AP": "0.357",
+        "NLL": "1.439",
+        "ECE": "0.150"
+      },
+      {
+        "Pipeline": "DeiT-S",
+        "Accuracy": "0.506",
+        "Macro-F1 [95% CI]": "0.353 [0.307, 0.383]",
+        "Macro-AUROC": "0.817",
+        "Macro-AP": "0.353",
+        "NLL": "1.319",
+        "ECE": "0.115"
+      },
+      {
+        "Pipeline": "EfficientNetV2-S",
+        "Accuracy": "0.490",
+        "Macro-F1 [95% CI]": "0.347 [0.307, 0.373]",
+        "Macro-AUROC": "0.794",
+        "Macro-AP": "0.354",
+        "NLL": "1.558",
+        "ECE": "0.200"
+      },
+      {
+        "Pipeline": "MobileNetV3-Large",
+        "Accuracy": "0.489",
+        "Macro-F1 [95% CI]": "0.336 [0.299, 0.360]",
+        "Macro-AUROC": "0.799",
+        "Macro-AP": "0.339",
+        "NLL": "1.411",
+        "ECE": "0.146"
+      },
+      {
+        "Pipeline": "CAHC-Net",
+        "Accuracy": "0.512",
+        "Macro-F1 [95% CI]": "0.335 [0.291, 0.370]",
+        "Macro-AUROC": "0.786",
+        "Macro-AP": "0.345",
+        "NLL": "1.305",
+        "ECE": "0.061"
+      },
+      {
+        "Pipeline": "ViT-B16",
+        "Accuracy": "0.464",
+        "Macro-F1 [95% CI]": "0.327 [0.273, 0.367]",
+        "Macro-AUROC": "0.779",
+        "Macro-AP": "0.317",
+        "NLL": "1.450",
+        "ECE": "0.119"
+      },
+      {
+        "Pipeline": "DINOv2",
+        "Accuracy": "0.414",
+        "Macro-F1 [95% CI]": "0.265 [0.230, 0.290]",
+        "Macro-AUROC": "0.714",
+        "Macro-AP": "0.254",
+        "NLL": "1.559",
+        "ECE": "0.099"
+      }
+    ],
+    "notes": "All pipelines use 14,866 retained references across 111 stored filename groups. Scores describe saved pipelines with differing pretraining/recipes; no architecture-only causal comparison is claimed. NLL/ECE are lower-is-better. ECE uses 15 equal-width confidence bins. 95% intervals use 10,000 filename-group bootstrap draws, conditional on the existing fitted predictions. Patient identities and uncertainty from training and model selection are not established by this resampling. These metrics precede the saved temperature-scaling stage; Table S3 reports both scaling stages. Table S11 discloses input, pretrained initialization, training and inference differences. RIVA-Net and RIVA-Net-plain share the same fitted architecture and weights.",
+    "source": "46/02_Main_Tables/Table_2"
+  },
+  "3": {
+    "title": "Final RIVA-Net classwise performance",
+    "rows": [
+      {
+        "Reference class": "NILM",
+        "Cells": 4707,
+        "Filename groups": 99,
+        "Correct / reference": "3303/4707",
+        "Precision": "0.635",
+        "Recall [95% CI]": "0.702 [0.630, 0.764]",
+        "F1": "0.667"
+      },
+      {
+        "Reference class": "ENDO",
+        "Cells": 755,
+        "Filename groups": 40,
+        "Correct / reference": "424/755",
+        "Precision": "0.513",
+        "Recall [95% CI]": "0.562 [0.300, 0.741]",
+        "F1": "0.536"
+      },
+      {
+        "Reference class": "INFL",
+        "Cells": 4557,
+        "Filename groups": 98,
+        "Correct / reference": "2272/4557",
+        "Precision": "0.542",
+        "Recall [95% CI]": "0.499 [0.426, 0.566]",
+        "F1": "0.519"
+      },
+      {
+        "Reference class": "ASC-US",
+        "Cells": 178,
+        "Filename groups": 44,
+        "Correct / reference": "5/178",
+        "Precision": "0.030",
+        "Recall [95% CI]": "0.028 [0.006, 0.060]",
+        "F1": "0.029"
+      },
+      {
+        "Reference class": "LSIL",
+        "Cells": 1828,
+        "Filename groups": 85,
+        "Correct / reference": "787/1828",
+        "Precision": "0.426",
+        "Recall [95% CI]": "0.431 [0.349, 0.513]",
+        "F1": "0.428"
+      },
+      {
+        "Reference class": "ASC-H",
+        "Cells": 260,
+        "Filename groups": 46,
+        "Correct / reference": "23/260",
+        "Precision": "0.078",
+        "Recall [95% CI]": "0.088 [0.021, 0.198]",
+        "F1": "0.083"
+      },
+      {
+        "Reference class": "HSIL",
+        "Cells": 1276,
+        "Filename groups": 63,
+        "Correct / reference": "532/1276",
+        "Precision": "0.393",
+        "Recall [95% CI]": "0.417 [0.313, 0.509]",
+        "F1": "0.404"
+      },
+      {
+        "Reference class": "SCC",
+        "Cells": 1305,
+        "Filename groups": 29,
+        "Correct / reference": "483/1305",
+        "Precision": "0.490",
+        "Recall [95% CI]": "0.370 [0.173, 0.581]",
+        "F1": "0.422"
+      }
+    ],
+    "notes": "Filename groups overlap between categories and must not be summed as independent patients. Correct counts are diagonal entries of the confusion matrix. 95% intervals use 10,000 filename-group bootstrap draws, conditional on the existing fitted predictions. Patient identities and uncertainty from training and model selection are not established by this resampling. NILM, negative for intraepithelial lesion or malignancy; ENDO, endocervical cells; INFL, inflammatory cells; ASC-US, atypical squamous cells of undetermined significance; LSIL, low-grade squamous intraepithelial lesion; ASC-H, atypical squamous cells, cannot exclude HSIL; HSIL, high-grade squamous intraepithelial lesion; SCC, squamous cell carcinoma.",
+    "source": "46/02_Main_Tables/Table_3"
+  },
+  "4": {
+    "title": "Comparison of inference configurations using the same fitted RIVA-Net models",
+    "rows": [
+      {
+        "Inference variant": "Plain",
+        "Macro-F1": "0.373",
+        "ΔF1 vs plain [95% CI]": "Reference",
+        "Holm p": ", ",
+        "Macro-AUROC": "0.813",
+        "NLL": "1.297",
+        "ECE": "0.132"
+      },
+      {
+        "Inference variant": "TTA only",
+        "Macro-F1": "0.374",
+        "ΔF1 vs plain [95% CI]": "0.001 [-0.002, 0.004]",
+        "Holm p": "0.628",
+        "Macro-AUROC": "0.816",
+        "NLL": "1.281",
+        "ECE": "0.124"
+      },
+      {
+        "Inference variant": "Prior only*",
+        "Macro-F1": "0.386",
+        "ΔF1 vs plain [95% CI]": "0.013 [0.003, 0.025]",
+        "Holm p": "0.232",
+        "Macro-AUROC": "0.785",
+        "NLL": "1.411",
+        "ECE": "0.048"
+      },
+      {
+        "Inference variant": "TTA + prior",
+        "Macro-F1": "0.386",
+        "ΔF1 vs plain [95% CI]": "0.013 [0.003, 0.024]",
+        "Holm p": "0.219",
+        "Macro-AUROC": "0.789",
+        "NLL": "1.397",
+        "ECE": "0.040"
+      }
+    ],
+    "notes": "No training or recalibration was performed. *Prior-only uses strengths selected in the original TTA-development setting, without retuning. Intervals are unadjusted paired group-bootstrap intervals; Holm p values adjust the separate three-contrast group-swap test family. These inferential procedures need not yield identical threshold decisions. All contrasts are retrospective and conditional on saved fitted predictions. The three-contrast Holm family here differs from the 12-comparison benchmark family in Table S2; adjusted p values can therefore differ for the same underlying contrast.",
+    "source": "46/02_Main_Tables/Table_4"
+  },
+  "S1": {
+    "title": "Stored outer-fold partitions",
+    "rows": [
+      {
+        "Outer fold": 0,
+        "Role": "Training",
+        "Filename groups": 54,
+        "Cells": 7828
+      },
+      {
+        "Outer fold": 0,
+        "Role": "Development",
+        "Filename groups": 34,
+        "Cells": 3901
+      },
+      {
+        "Outer fold": 0,
+        "Role": "Held-out test",
+        "Filename groups": 23,
+        "Cells": 3137
+      },
+      {
+        "Outer fold": 1,
+        "Role": "Training",
+        "Filename groups": 61,
+        "Cells": 7973
+      },
+      {
+        "Outer fold": 1,
+        "Role": "Development",
+        "Filename groups": 28,
+        "Cells": 3968
+      },
+      {
+        "Outer fold": 1,
+        "Role": "Held-out test",
+        "Filename groups": 22,
+        "Cells": 2925
+      },
+      {
+        "Outer fold": 2,
+        "Role": "Training",
+        "Filename groups": 59,
+        "Cells": 7902
+      },
+      {
+        "Outer fold": 2,
+        "Role": "Development",
+        "Filename groups": 29,
+        "Cells": 4023
+      },
+      {
+        "Outer fold": 2,
+        "Role": "Held-out test",
+        "Filename groups": 23,
+        "Cells": 2941
+      },
+      {
+        "Outer fold": 3,
+        "Role": "Training",
+        "Filename groups": 58,
+        "Cells": 7957
+      },
+      {
+        "Outer fold": 3,
+        "Role": "Development",
+        "Filename groups": 31,
+        "Cells": 4005
+      },
+      {
+        "Outer fold": 3,
+        "Role": "Held-out test",
+        "Filename groups": 22,
+        "Cells": 2904
+      },
+      {
+        "Outer fold": 4,
+        "Role": "Training",
+        "Filename groups": 59,
+        "Cells": 7998
+      },
+      {
+        "Outer fold": 4,
+        "Role": "Development",
+        "Filename groups": 31,
+        "Cells": 3909
+      },
+      {
+        "Outer fold": 4,
+        "Role": "Held-out test",
+        "Filename groups": 21,
+        "Cells": 2959
+      }
+    ],
+    "notes": "These are filename-group counts. Development roles vary between outer folds; role counts must not be summed across folds as unique biological sources. Stored fold IDs are 0 to 4; Figure 1 uses schematic labels 1 to 5 for the same folds.",
+    "source": "46/04_Supplementary_Tables/Table_S1"
+  },
+  "S2": {
+    "title": "Paired benchmark comparisons",
+    "rows": [
+      {
+        "Comparator": "CAHC-Net",
+        "Final RIVA-Net − comparator": "0.051 [0.003, 0.100]",
+        "Group-swap p": "0.0686",
+        "Holm p": "0.2744"
+      },
+      {
+        "Comparator": "ConvNeXt-Tiny",
+        "Final RIVA-Net − comparator": "0.029 [0.005, 0.056]",
+        "Group-swap p": "0.0307",
+        "Holm p": "0.1897"
+      },
+      {
+        "Comparator": "DINOv2",
+        "Final RIVA-Net − comparator": "0.121 [0.089, 0.148]",
+        "Group-swap p": "0.0001",
+        "Holm p": "0.0012"
+      },
+      {
+        "Comparator": "DeiT-S",
+        "Final RIVA-Net − comparator": "0.034 [0.006, 0.063]",
+        "Group-swap p": "0.0271",
+        "Holm p": "0.1897"
+      },
+      {
+        "Comparator": "EfficientNetV2-S",
+        "Final RIVA-Net − comparator": "0.039 [0.017, 0.059]",
+        "Group-swap p": "0.0005",
+        "Holm p": "0.0055"
+      },
+      {
+        "Comparator": "MaxViT-T",
+        "Final RIVA-Net − comparator": "0.027 [0.001, 0.053]",
+        "Group-swap p": "0.0519",
+        "Holm p": "0.2595"
+      },
+      {
+        "Comparator": "MobileNetV3-Large",
+        "Final RIVA-Net − comparator": "0.050 [0.019, 0.076]",
+        "Group-swap p": "0.0029",
+        "Holm p": "0.0261"
+      },
+      {
+        "Comparator": "PVTv2-B2",
+        "Final RIVA-Net − comparator": "0.018 [-0.002, 0.042]",
+        "Group-swap p": "0.1448",
+        "Holm p": "0.2744"
+      },
+      {
+        "Comparator": "RIVA-Net-plain",
+        "Final RIVA-Net − comparator": "0.013 [0.003, 0.024]",
+        "Group-swap p": "0.0729",
+        "Holm p": "0.2744"
+      },
+      {
+        "Comparator": "ResNet50",
+        "Final RIVA-Net − comparator": "0.032 [0.014, 0.047]",
+        "Group-swap p": "0.0015",
+        "Holm p": "0.0150"
+      },
+      {
+        "Comparator": "Swin-Tiny",
+        "Final RIVA-Net − comparator": "0.030 [0.002, 0.056]",
+        "Group-swap p": "0.0927",
+        "Holm p": "0.2744"
+      },
+      {
+        "Comparator": "ViT-B16",
+        "Final RIVA-Net − comparator": "0.060 [0.022, 0.103]",
+        "Group-swap p": "0.0032",
+        "Holm p": "0.0261"
+      }
+    ],
+    "notes": "Twelve comparisons form one Holm family. Group-swap tests and percentile bootstrap intervals are different inferential procedures. Intervals are unadjusted. 95% intervals use 10,000 filename-group bootstrap draws, conditional on the existing fitted predictions. Patient identities and uncertainty from training and model selection are not established by this resampling.",
+    "source": "46/04_Supplementary_Tables/Table_S2"
+  },
+  "S3": {
+    "title": "Probability quality before and after development-fitted temperature scaling",
+    "rows": [
+      {
+        "Pipeline": "CAHC-Net",
+        "Scaling stage": "Before scaling",
+        "ECE": "0.0614",
+        "NLL": "1.3052",
+        "Brier score": "0.6262"
+      },
+      {
+        "Pipeline": "CAHC-Net",
+        "Scaling stage": "Development-fitted temperature scaling",
+        "ECE": "0.0542",
+        "NLL": "1.3024",
+        "Brier score": "0.6235"
+      },
+      {
+        "Pipeline": "ConvNeXt-Tiny",
+        "Scaling stage": "Before scaling",
+        "ECE": "0.1384",
+        "NLL": "1.3829",
+        "Brier score": "0.6568"
+      },
+      {
+        "Pipeline": "ConvNeXt-Tiny",
+        "Scaling stage": "Development-fitted temperature scaling",
+        "ECE": "0.0244",
+        "NLL": "1.2536",
+        "Brier score": "0.6194"
+      },
+      {
+        "Pipeline": "DINOv2",
+        "Scaling stage": "Before scaling",
+        "ECE": "0.0994",
+        "NLL": "1.5586",
+        "Brier score": "0.7197"
+      },
+      {
+        "Pipeline": "DINOv2",
+        "Scaling stage": "Development-fitted temperature scaling",
+        "ECE": "0.0192",
+        "NLL": "1.5004",
+        "Brier score": "0.7032"
+      },
+      {
+        "Pipeline": "DeiT-S",
+        "Scaling stage": "Before scaling",
+        "ECE": "0.1151",
+        "NLL": "1.3194",
+        "Brier score": "0.6435"
+      },
+      {
+        "Pipeline": "DeiT-S",
+        "Scaling stage": "Development-fitted temperature scaling",
+        "ECE": "0.0253",
+        "NLL": "1.2490",
+        "Brier score": "0.6210"
+      },
+      {
+        "Pipeline": "EfficientNetV2-S",
+        "Scaling stage": "Before scaling",
+        "ECE": "0.2001",
+        "NLL": "1.5578",
+        "Brier score": "0.6947"
+      },
+      {
+        "Pipeline": "EfficientNetV2-S",
+        "Scaling stage": "Development-fitted temperature scaling",
+        "ECE": "0.0344",
+        "NLL": "1.2928",
+        "Brier score": "0.6321"
+      },
+      {
+        "Pipeline": "MaxViT-T",
+        "Scaling stage": "Before scaling",
+        "ECE": "0.1562",
+        "NLL": "1.3288",
+        "Brier score": "0.6482"
+      },
+      {
+        "Pipeline": "MaxViT-T",
+        "Scaling stage": "Development-fitted temperature scaling",
+        "ECE": "0.0444",
+        "NLL": "1.2277",
+        "Brier score": "0.6132"
+      },
+      {
+        "Pipeline": "MobileNetV3-Large",
+        "Scaling stage": "Before scaling",
+        "ECE": "0.1460",
+        "NLL": "1.4115",
+        "Brier score": "0.6676"
+      },
+      {
+        "Pipeline": "MobileNetV3-Large",
+        "Scaling stage": "Development-fitted temperature scaling",
+        "ECE": "0.0426",
+        "NLL": "1.2969",
+        "Brier score": "0.6357"
+      },
+      {
+        "Pipeline": "PVTv2-B2",
+        "Scaling stage": "Before scaling",
+        "ECE": "0.1566",
+        "NLL": "1.4160",
+        "Brier score": "0.6528"
+      },
+      {
+        "Pipeline": "PVTv2-B2",
+        "Scaling stage": "Development-fitted temperature scaling",
+        "ECE": "0.0182",
+        "NLL": "1.2573",
+        "Brier score": "0.6157"
+      },
+      {
+        "Pipeline": "RIVA-Net",
+        "Scaling stage": "Before scaling",
+        "ECE": "0.0400",
+        "NLL": "1.3969",
+        "Brier score": "0.6338"
+      },
+      {
+        "Pipeline": "RIVA-Net",
+        "Scaling stage": "Development-fitted temperature scaling",
+        "ECE": "0.0164",
+        "NLL": "1.3884",
+        "Brier score": "0.6311"
+      },
+      {
+        "Pipeline": "RIVA-Net-plain",
+        "Scaling stage": "Before scaling",
+        "ECE": "0.1320",
+        "NLL": "1.2969",
+        "Brier score": "0.6332"
+      },
+      {
+        "Pipeline": "RIVA-Net-plain",
+        "Scaling stage": "Development-fitted temperature scaling",
+        "ECE": "0.0548",
+        "NLL": "1.2641",
+        "Brier score": "0.6105"
+      },
+      {
+        "Pipeline": "ResNet50",
+        "Scaling stage": "Before scaling",
+        "ECE": "0.1504",
+        "NLL": "1.4391",
+        "Brier score": "0.6635"
+      },
+      {
+        "Pipeline": "ResNet50",
+        "Scaling stage": "Development-fitted temperature scaling",
+        "ECE": "0.0216",
+        "NLL": "1.2826",
+        "Brier score": "0.6249"
+      },
+      {
+        "Pipeline": "Swin-Tiny",
+        "Scaling stage": "Before scaling",
+        "ECE": "0.1302",
+        "NLL": "1.3250",
+        "Brier score": "0.6349"
+      },
+      {
+        "Pipeline": "Swin-Tiny",
+        "Scaling stage": "Development-fitted temperature scaling",
+        "ECE": "0.0147",
+        "NLL": "1.2214",
+        "Brier score": "0.6059"
+      },
+      {
+        "Pipeline": "ViT-B16",
+        "Scaling stage": "Before scaling",
+        "ECE": "0.1192",
+        "NLL": "1.4503",
+        "Brier score": "0.6775"
+      },
+      {
+        "Pipeline": "ViT-B16",
+        "Scaling stage": "Development-fitted temperature scaling",
+        "ECE": "0.0223",
+        "NLL": "1.3609",
+        "Brier score": "0.6549"
+      }
+    ],
+    "notes": "Before/after denotes the existing fold-specific temperature-scaling stage, not the inference ablation. No temperature was refitted. ECE uses 15 equal-width top-label bins; multiclass Brier is the summed classwise squared error. All scores are lower-is-better.",
+    "source": "46/04_Supplementary_Tables/Table_S5"
+  },
+  "S4": {
+    "title": "Development-fixed cell-referral operating points",
+    "rows": [
+      {
+        "Uncertainty measure": "1 − max probability",
+        "Outer fold": 0,
+        "Development threshold": "0.5762",
+        "Test cells": 3137,
+        "Accepted cells": 2284,
+        "Retained coverage": "0.7281",
+        "Accepted accuracy": "0.6419"
+      },
+      {
+        "Uncertainty measure": "Predictive entropy",
+        "Outer fold": 0,
+        "Development threshold": "1.5364",
+        "Test cells": 3137,
+        "Accepted cells": 2201,
+        "Retained coverage": "0.7016",
+        "Accepted accuracy": "0.6433"
+      },
+      {
+        "Uncertainty measure": "Ensemble MI",
+        "Outer fold": 0,
+        "Development threshold": "0.1458",
+        "Test cells": 3137,
+        "Accepted cells": 2461,
+        "Retained coverage": "0.7845",
+        "Accepted accuracy": "0.6018"
+      },
+      {
+        "Uncertainty measure": "1 − max probability",
+        "Outer fold": 1,
+        "Development threshold": "0.6014",
+        "Test cells": 2925,
+        "Accepted cells": 2346,
+        "Retained coverage": "0.8021",
+        "Accepted accuracy": "0.5575"
+      },
+      {
+        "Uncertainty measure": "Predictive entropy",
+        "Outer fold": 1,
+        "Development threshold": "1.6134",
+        "Test cells": 2925,
+        "Accepted cells": 2404,
+        "Retained coverage": "0.8219",
+        "Accepted accuracy": "0.5537"
+      },
+      {
+        "Uncertainty measure": "Ensemble MI",
+        "Outer fold": 1,
+        "Development threshold": "0.0643",
+        "Test cells": 2925,
+        "Accepted cells": 2459,
+        "Retained coverage": "0.8407",
+        "Accepted accuracy": "0.5514"
+      },
+      {
+        "Uncertainty measure": "1 − max probability",
+        "Outer fold": 2,
+        "Development threshold": "0.5865",
+        "Test cells": 2941,
+        "Accepted cells": 2498,
+        "Retained coverage": "0.8494",
+        "Accepted accuracy": "0.5985"
+      },
+      {
+        "Uncertainty measure": "Predictive entropy",
+        "Outer fold": 2,
+        "Development threshold": "1.5659",
+        "Test cells": 2941,
+        "Accepted cells": 2518,
+        "Retained coverage": "0.8562",
+        "Accepted accuracy": "0.5905"
+      },
+      {
+        "Uncertainty measure": "Ensemble MI",
+        "Outer fold": 2,
+        "Development threshold": "0.1028",
+        "Test cells": 2941,
+        "Accepted cells": 2288,
+        "Retained coverage": "0.7780",
+        "Accepted accuracy": "0.6001"
+      },
+      {
+        "Uncertainty measure": "1 − max probability",
+        "Outer fold": 3,
+        "Development threshold": "0.5947",
+        "Test cells": 2904,
+        "Accepted cells": 2309,
+        "Retained coverage": "0.7951",
+        "Accepted accuracy": "0.6107"
+      },
+      {
+        "Uncertainty measure": "Predictive entropy",
+        "Outer fold": 3,
+        "Development threshold": "1.5808",
+        "Test cells": 2904,
+        "Accepted cells": 2251,
+        "Retained coverage": "0.7751",
+        "Accepted accuracy": "0.6135"
+      },
+      {
+        "Uncertainty measure": "Ensemble MI",
+        "Outer fold": 3,
+        "Development threshold": "0.0686",
+        "Test cells": 2904,
+        "Accepted cells": 2274,
+        "Retained coverage": "0.7831",
+        "Accepted accuracy": "0.5910"
+      },
+      {
+        "Uncertainty measure": "1 − max probability",
+        "Outer fold": 4,
+        "Development threshold": "0.5567",
+        "Test cells": 2959,
+        "Accepted cells": 2211,
+        "Retained coverage": "0.7472",
+        "Accepted accuracy": "0.4971"
+      },
+      {
+        "Uncertainty measure": "Predictive entropy",
+        "Outer fold": 4,
+        "Development threshold": "1.5104",
+        "Test cells": 2959,
+        "Accepted cells": 2178,
+        "Retained coverage": "0.7361",
+        "Accepted accuracy": "0.5055"
+      },
+      {
+        "Uncertainty measure": "Ensemble MI",
+        "Outer fold": 4,
+        "Development threshold": "0.1581",
+        "Test cells": 2959,
+        "Accepted cells": 2240,
+        "Retained coverage": "0.7570",
+        "Accepted accuracy": "0.4875"
+      }
+    ],
+    "notes": "Each fold chooses the 80th percentile of development uncertainty, then applies it unchanged to that fold’s test cases. Confidence uncertainty is 1−maximum probability. This is retrospective cell-level referral, not clinical screening validation.",
+    "source": "46/04_Supplementary_Tables/Table_S6"
+  },
+  "S5": {
+    "title": "Pooled classwise referral denominators",
+    "rows": [
+      {
+        "Uncertainty measure": "1 − max probability",
+        "Reference class": "ASC-H",
+        "Cells": 260,
+        "Accepted cells": 181,
+        "Accepted correct": 6,
+        "Retained coverage": "0.696",
+        "Exact accuracy among accepted": "0.033"
+      },
+      {
+        "Uncertainty measure": "1 − max probability",
+        "Reference class": "ASC-US",
+        "Cells": 178,
+        "Accepted cells": 126,
+        "Accepted correct": 2,
+        "Retained coverage": "0.708",
+        "Exact accuracy among accepted": "0.016"
+      },
+      {
+        "Uncertainty measure": "1 − max probability",
+        "Reference class": "ENDO",
+        "Cells": 755,
+        "Accepted cells": 589,
+        "Accepted correct": 364,
+        "Retained coverage": "0.780",
+        "Exact accuracy among accepted": "0.618"
+      },
+      {
+        "Uncertainty measure": "1 − max probability",
+        "Reference class": "HSIL",
+        "Cells": 1276,
+        "Accepted cells": 900,
+        "Accepted correct": 440,
+        "Retained coverage": "0.705",
+        "Exact accuracy among accepted": "0.489"
+      },
+      {
+        "Uncertainty measure": "1 − max probability",
+        "Reference class": "INFL",
+        "Cells": 4557,
+        "Accepted cells": 3578,
+        "Accepted correct": 1888,
+        "Retained coverage": "0.785",
+        "Exact accuracy among accepted": "0.528"
+      },
+      {
+        "Uncertainty measure": "1 − max probability",
+        "Reference class": "LSIL",
+        "Cells": 1828,
+        "Accepted cells": 1244,
+        "Accepted correct": 592,
+        "Retained coverage": "0.681",
+        "Exact accuracy among accepted": "0.476"
+      },
+      {
+        "Uncertainty measure": "1 − max probability",
+        "Reference class": "NILM",
+        "Cells": 4707,
+        "Accepted cells": 4091,
+        "Accepted correct": 3064,
+        "Retained coverage": "0.869",
+        "Exact accuracy among accepted": "0.749"
+      },
+      {
+        "Uncertainty measure": "1 − max probability",
+        "Reference class": "SCC",
+        "Cells": 1305,
+        "Accepted cells": 939,
+        "Accepted correct": 422,
+        "Retained coverage": "0.720",
+        "Exact accuracy among accepted": "0.449"
+      },
+      {
+        "Uncertainty measure": "Ensemble MI",
+        "Reference class": "ASC-H",
+        "Cells": 260,
+        "Accepted cells": 167,
+        "Accepted correct": 6,
+        "Retained coverage": "0.642",
+        "Exact accuracy among accepted": "0.036"
+      },
+      {
+        "Uncertainty measure": "Ensemble MI",
+        "Reference class": "ASC-US",
+        "Cells": 178,
+        "Accepted cells": 131,
+        "Accepted correct": 2,
+        "Retained coverage": "0.736",
+        "Exact accuracy among accepted": "0.015"
+      },
+      {
+        "Uncertainty measure": "Ensemble MI",
+        "Reference class": "ENDO",
+        "Cells": 755,
+        "Accepted cells": 498,
+        "Accepted correct": 296,
+        "Retained coverage": "0.660",
+        "Exact accuracy among accepted": "0.594"
+      },
+      {
+        "Uncertainty measure": "Ensemble MI",
+        "Reference class": "HSIL",
+        "Cells": 1276,
+        "Accepted cells": 770,
+        "Accepted correct": 345,
+        "Retained coverage": "0.603",
+        "Exact accuracy among accepted": "0.448"
+      },
+      {
+        "Uncertainty measure": "Ensemble MI",
+        "Reference class": "INFL",
+        "Cells": 4557,
+        "Accepted cells": 3758,
+        "Accepted correct": 1903,
+        "Retained coverage": "0.825",
+        "Exact accuracy among accepted": "0.506"
+      },
+      {
+        "Uncertainty measure": "Ensemble MI",
+        "Reference class": "LSIL",
+        "Cells": 1828,
+        "Accepted cells": 1362,
+        "Accepted correct": 606,
+        "Retained coverage": "0.745",
+        "Exact accuracy among accepted": "0.445"
+      },
+      {
+        "Uncertainty measure": "Ensemble MI",
+        "Reference class": "NILM",
+        "Cells": 4707,
+        "Accepted cells": 4194,
+        "Accepted correct": 3088,
+        "Retained coverage": "0.891",
+        "Exact accuracy among accepted": "0.736"
+      },
+      {
+        "Uncertainty measure": "Ensemble MI",
+        "Reference class": "SCC",
+        "Cells": 1305,
+        "Accepted cells": 842,
+        "Accepted correct": 400,
+        "Retained coverage": "0.645",
+        "Exact accuracy among accepted": "0.475"
+      },
+      {
+        "Uncertainty measure": "Predictive entropy",
+        "Reference class": "ASC-H",
+        "Cells": 260,
+        "Accepted cells": 178,
+        "Accepted correct": 6,
+        "Retained coverage": "0.685",
+        "Exact accuracy among accepted": "0.034"
+      },
+      {
+        "Uncertainty measure": "Predictive entropy",
+        "Reference class": "ASC-US",
+        "Cells": 178,
+        "Accepted cells": 123,
+        "Accepted correct": 2,
+        "Retained coverage": "0.691",
+        "Exact accuracy among accepted": "0.016"
+      },
+      {
+        "Uncertainty measure": "Predictive entropy",
+        "Reference class": "ENDO",
+        "Cells": 755,
+        "Accepted cells": 594,
+        "Accepted correct": 363,
+        "Retained coverage": "0.787",
+        "Exact accuracy among accepted": "0.611"
+      },
+      {
+        "Uncertainty measure": "Predictive entropy",
+        "Reference class": "HSIL",
+        "Cells": 1276,
+        "Accepted cells": 903,
+        "Accepted correct": 441,
+        "Retained coverage": "0.708",
+        "Exact accuracy among accepted": "0.488"
+      },
+      {
+        "Uncertainty measure": "Predictive entropy",
+        "Reference class": "INFL",
+        "Cells": 4557,
+        "Accepted cells": 3508,
+        "Accepted correct": 1822,
+        "Retained coverage": "0.770",
+        "Exact accuracy among accepted": "0.519"
+      },
+      {
+        "Uncertainty measure": "Predictive entropy",
+        "Reference class": "LSIL",
+        "Cells": 1828,
+        "Accepted cells": 1173,
+        "Accepted correct": 566,
+        "Retained coverage": "0.642",
+        "Exact accuracy among accepted": "0.483"
+      },
+      {
+        "Uncertainty measure": "Predictive entropy",
+        "Reference class": "NILM",
+        "Cells": 4707,
+        "Accepted cells": 4118,
+        "Accepted correct": 3087,
+        "Retained coverage": "0.875",
+        "Exact accuracy among accepted": "0.750"
+      },
+      {
+        "Uncertainty measure": "Predictive entropy",
+        "Reference class": "SCC",
+        "Cells": 1305,
+        "Accepted cells": 955,
+        "Accepted correct": 429,
+        "Retained coverage": "0.732",
+        "Exact accuracy among accepted": "0.449"
+      }
+    ],
+    "notes": "Counts aggregate disjoint outer-test cases using fold-specific development-selected thresholds. Exact accuracy among accepted reference-class cases conditions on acceptance; it is not sensitivity for the full class. Accepted counts of zero yield undefined accuracy.",
+    "source": "46/04_Supplementary_Tables/Table_S7"
+  },
+  "S6": {
+    "title": "Performance by reference-annotation stratum",
+    "rows": [
+      {
+        "Annotation stratum": "Single annotation",
+        "Filename groups": 111,
+        "Cells": 11496,
+        "Accuracy": "0.474",
+        "Macro-F1": "0.358"
+      },
+      {
+        "Annotation stratum": "Multiple, unanimous",
+        "Filename groups": 32,
+        "Cells": 1643,
+        "Accuracy": "0.771",
+        "Macro-F1": "0.453"
+      },
+      {
+        "Annotation stratum": "Multiple, disagreement",
+        "Filename groups": 33,
+        "Cells": 1727,
+        "Accuracy": "0.645",
+        "Macro-F1": "0.372"
+      }
+    ],
+    "notes": "Strata have different cells and class distributions. Differences are descriptive, not causal evidence about expert agreement. Macro-F1 is computed with the saved fixed class list.",
+    "source": "46/04_Supplementary_Tables/Table_S8"
+  },
+  "S7": {
+    "title": "All selected XAI cases and IG convergence",
+    "rows": [
+      {
+        "Cell ID": "cell_0000927",
+        "Reference class": "NILM",
+        "Predicted class": "NILM",
+        "Outer fold": 1,
+        "Correct prediction": "Yes",
+        "IG nodes": 256,
+        "Absolute IG residual": "0.00238",
+        "Relative IG residual": "0.00069",
+        "Successive relative L1": "0.00215",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.0771"
+      },
+      {
+        "Cell ID": "cell_0004835",
+        "Reference class": "NILM",
+        "Predicted class": "INFL",
+        "Outer fold": 2,
+        "Correct prediction": "No",
+        "IG nodes": 128,
+        "Absolute IG residual": "0.01421",
+        "Relative IG residual": "0.00439",
+        "Successive relative L1": "0.00442",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.1385"
+      },
+      {
+        "Cell ID": "cell_0015244",
+        "Reference class": "ENDO",
+        "Predicted class": "ENDO",
+        "Outer fold": 0,
+        "Correct prediction": "Yes",
+        "IG nodes": 128,
+        "Absolute IG residual": "0.00969",
+        "Relative IG residual": "0.00359",
+        "Successive relative L1": "0.00380",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.1660"
+      },
+      {
+        "Cell ID": "cell_0008851",
+        "Reference class": "ENDO",
+        "Predicted class": "SCC",
+        "Outer fold": 4,
+        "Correct prediction": "No",
+        "IG nodes": 512,
+        "Absolute IG residual": "0.00704",
+        "Relative IG residual": "0.00206",
+        "Successive relative L1": "0.00042",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.1947"
+      },
+      {
+        "Cell ID": "cell_0004267",
+        "Reference class": "INFL",
+        "Predicted class": "INFL",
+        "Outer fold": 4,
+        "Correct prediction": "Yes",
+        "IG nodes": 128,
+        "Absolute IG residual": "0.02152",
+        "Relative IG residual": "0.00616",
+        "Successive relative L1": "0.00426",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.0099"
+      },
+      {
+        "Cell ID": "cell_0014373",
+        "Reference class": "INFL",
+        "Predicted class": "NILM",
+        "Outer fold": 0,
+        "Correct prediction": "No",
+        "IG nodes": 128,
+        "Absolute IG residual": "0.02743",
+        "Relative IG residual": "0.00859",
+        "Successive relative L1": "0.00760",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.0318"
+      },
+      {
+        "Cell ID": "cell_0004505",
+        "Reference class": "ASC-US",
+        "Predicted class": "ASC-US",
+        "Outer fold": 4,
+        "Correct prediction": "Yes",
+        "IG nodes": 128,
+        "Absolute IG residual": "0.00861",
+        "Relative IG residual": "0.00197",
+        "Successive relative L1": "0.00160",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.0768"
+      },
+      {
+        "Cell ID": "cell_0010351",
+        "Reference class": "ASC-US",
+        "Predicted class": "INFL",
+        "Outer fold": 3,
+        "Correct prediction": "No",
+        "IG nodes": 128,
+        "Absolute IG residual": "0.00324",
+        "Relative IG residual": "0.00170",
+        "Successive relative L1": "0.00105",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.1833"
+      },
+      {
+        "Cell ID": "cell_0004906",
+        "Reference class": "LSIL",
+        "Predicted class": "LSIL",
+        "Outer fold": 1,
+        "Correct prediction": "Yes",
+        "IG nodes": 256,
+        "Absolute IG residual": "0.00107",
+        "Relative IG residual": "0.00220",
+        "Successive relative L1": "0.00026",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.1284"
+      },
+      {
+        "Cell ID": "cell_0007344",
+        "Reference class": "LSIL",
+        "Predicted class": "INFL",
+        "Outer fold": 0,
+        "Correct prediction": "No",
+        "IG nodes": 256,
+        "Absolute IG residual": "0.00023",
+        "Relative IG residual": "0.00041",
+        "Successive relative L1": "0.00067",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.1109"
+      },
+      {
+        "Cell ID": "cell_0005021",
+        "Reference class": "ASC-H",
+        "Predicted class": "ASC-H",
+        "Outer fold": 4,
+        "Correct prediction": "Yes",
+        "IG nodes": 128,
+        "Absolute IG residual": "0.00676",
+        "Relative IG residual": "0.00224",
+        "Successive relative L1": "0.00163",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.2049"
+      },
+      {
+        "Cell ID": "cell_0002211",
+        "Reference class": "ASC-H",
+        "Predicted class": "HSIL",
+        "Outer fold": 0,
+        "Correct prediction": "No",
+        "IG nodes": 128,
+        "Absolute IG residual": "0.00445",
+        "Relative IG residual": "0.00230",
+        "Successive relative L1": "0.00346",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.1491"
+      },
+      {
+        "Cell ID": "cell_0015831",
+        "Reference class": "HSIL",
+        "Predicted class": "HSIL",
+        "Outer fold": 3,
+        "Correct prediction": "Yes",
+        "IG nodes": 128,
+        "Absolute IG residual": "0.00254",
+        "Relative IG residual": "0.00080",
+        "Successive relative L1": "0.00224",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.0567"
+      },
+      {
+        "Cell ID": "cell_0003422",
+        "Reference class": "HSIL",
+        "Predicted class": "SCC",
+        "Outer fold": 3,
+        "Correct prediction": "No",
+        "IG nodes": 128,
+        "Absolute IG residual": "0.01418",
+        "Relative IG residual": "0.00575",
+        "Successive relative L1": "0.00228",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.0945"
+      },
+      {
+        "Cell ID": "cell_0003767",
+        "Reference class": "SCC",
+        "Predicted class": "SCC",
+        "Outer fold": 4,
+        "Correct prediction": "Yes",
+        "IG nodes": 128,
+        "Absolute IG residual": "0.00545",
+        "Relative IG residual": "0.00148",
+        "Successive relative L1": "0.01073",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.0456"
+      },
+      {
+        "Cell ID": "cell_0006588",
+        "Reference class": "SCC",
+        "Predicted class": "LSIL",
+        "Outer fold": 2,
+        "Correct prediction": "No",
+        "IG nodes": 256,
+        "Absolute IG residual": "0.00897",
+        "Relative IG residual": "0.00418",
+        "Successive relative L1": "0.00052",
+        "Both criteria passed": "Yes",
+        "Gate (plain seed 42)": "0.2290"
+      }
+    ],
+    "notes": "Two predeclared cases per reference class, with distinct stored groups. Explanations target matching-fold seed-42 plain FP32 logits. All 16 cases met completeness (absolute residual ≤0.002 OR relative ≤1%) AND successive-resolution relative-L1 ≤5% criteria. Numerical convergence is not clinical or population validation. Gate values are existing scalar outputs of the same matched-fold plain seed-42 models for these selected cases; they are not a population distribution or causal test.",
+    "source": "46/04_Supplementary_Tables/Table_S9"
+  },
+  "S9": {
+    "title": "Final-pipeline probability scores with group intervals",
+    "rows": [
+      {
+        "Scaling stage": "Before scaling",
+        "Score": "NLL",
+        "Estimate [95% group-bootstrap CI]": "1.397 [1.301, 1.500]"
+      },
+      {
+        "Scaling stage": "Before scaling",
+        "Score": "BRIER",
+        "Estimate [95% group-bootstrap CI]": "0.634 [0.596, 0.673]"
+      },
+      {
+        "Scaling stage": "Before scaling",
+        "Score": "ECE",
+        "Estimate [95% group-bootstrap CI]": "0.040 [0.024, 0.072]"
+      },
+      {
+        "Scaling stage": "Development-fitted temperature scaling",
+        "Score": "NLL",
+        "Estimate [95% group-bootstrap CI]": "1.388 [1.299, 1.484]"
+      },
+      {
+        "Scaling stage": "Development-fitted temperature scaling",
+        "Score": "BRIER",
+        "Estimate [95% group-bootstrap CI]": "0.631 [0.595, 0.669]"
+      },
+      {
+        "Scaling stage": "Development-fitted temperature scaling",
+        "Score": "ECE",
+        "Estimate [95% group-bootstrap CI]": "0.016 [0.013, 0.045]"
+      }
+    ],
+    "notes": "Development-fitted fold-specific temperatures were already selected on development predictions; no refitting occurs. Intervals condition on those temperatures and fitted models. These are marginal intervals for each score/stage; they are not a paired confidence interval or test of the before/after difference. Overlap does not by itself settle a paired comparison.",
+    "source": "46/04_Supplementary_Tables/Table_S13"
+  },
+  "S10": {
+    "title": "Repeated single-case warm latency and workload",
+    "rows": [
+      {
+        "Pipeline": "Plain seed 42",
+        "Median latency (ms)": "25.01",
+        "95th percentile (ms)": "25.35",
+        "Model evaluations / cell": 1,
+        "Encoder calls / cell": 2
+      },
+      {
+        "Pipeline": "3 seeds × 8 TTA",
+        "Median latency (ms)": "479.92",
+        "95th percentile (ms)": "518.57",
+        "Model evaluations / cell": 24,
+        "Encoder calls / cell": 48
+      }
+    ],
+    "notes": "RTX 5060; batch 1; the same one fold-0 cell repeated 20 times per pipeline; AMP float16; three preceding full-ensemble warmups, with shared warmed encoders for the plain run; checkpoints already resident. This is repeated-case warm timing, not a latency distribution across 20 different cells or full-slide throughput. Includes crop I/O, preprocessing, transfer and applicable TTA/adjustment/averaging. Excludes checkpoint loading, detection and slide aggregation. Percentiles describe timed repetitions, not inferential confidence intervals.",
+    "source": "46/04_Supplementary_Tables/Table_S17"
+  },
+  "S8": {
+    "title": "Critical comparison of selected recent Q1 cervical-cytology studies",
+    "rows": [
+      {
+        "Study / journal": "[R01] RIVA descriptor (2025); Scientific Data",
+        "Task and evaluation material": "Conventional-smear resource: 959 patches, 26,158 marks and 15,949 descriptor cells; independent annotator marks.",
+        "Representation / supervision": "Constrained MeanShift aligns marks; slide-based filenames and individual expert annotations are documented.",
+        "Evaluation evidence and access limits": "Descriptor and clustering methods reviewed. Local reconstruction and source identity remain unreconciled with the released definitions.",
+        "Comparison boundary for RIVA": "Defines the reference unit and canonical-cell reconciliation problem; the local evaluation labels are not independently adjudicated."
+      },
+      {
+        "Study / journal": "[R02] APACC (2024); Scientific Data",
+        "Task and evaluation material": "APACC cell/context resource: 103,675 images with healthy, unhealthy, rubbish and mixed-cell labels.",
+        "Representation / supervision": "Linked cells and smear slices support local/context experiments; filenames retain source and position information.",
+        "Evaluation evidence and access limits": "Primary methods/data reviewed. Ontology and annotator assignments differ from RIVA; repeated expert ratings of identical cells are not implied.",
+        "Comparison boundary for RIVA": "Motivates context and debris handling; does not provide a direct eight-class RIVA reference."
+      },
+      {
+        "Study / journal": "[R03] HiCervix (2024); IEEE Transactions on Medical Imaging",
+        "Task and evaluation material": "Hierarchical cell benchmark: 40,229 cells from 4,496 WSIs; 29 classes.",
+        "Representation / supervision": "HierSwin couples a vision-transformer classifier to the diagnostic taxonomy.",
+        "Evaluation evidence and access limits": "Author abstract/code inspected; original split files not independently audited. Taxonomy and metric averaging differ from RIVA.",
+        "Comparison boundary for RIVA": "Provides hierarchy context; eight-class comparisons require an explicit label and source-group mapping."
+      },
+      {
+        "Study / journal": "[M01] DIFF (2024); Computers in Biology and Medicine",
+        "Task and evaluation material": "Cell classification on SIPaKMeD, CRIC and Herlev; additional blood-cell evaluation.",
+        "Representation / supervision": "A DIFF block makes CNN and transformer features interact instead of simply adding representations.",
+        "Evaluation evidence and access limits": "Publisher abstract/highlights inspected; complete grouping, tuning and frozen-transfer protocol not independently verified.",
+        "Comparison boundary for RIVA": "Establishes local/global fusion prior art; does not isolate the RIVA scalar gate or benefit of additional context."
+      },
+      {
+        "Study / journal": "[M02] MWT (2024); Computational and Structural Biotechnology Journal",
+        "Task and evaluation material": "Binary and four-category image recognition; multicentre internal and external collections.",
+        "Representation / supervision": "Attention heads use different spatial window scales; feature integration is compared with CNN and transformer alternatives.",
+        "Evaluation evidence and access limits": "Methods/results passages reviewed; external evaluation reported. Image counts are not patient counts, and endpoints differ.",
+        "Comparison boundary for RIVA": "Establishes multiscale-attention precedent; task and cohort differences preclude a shared numerical ranking."
+      },
+      {
+        "Study / journal": "[M06] UniCAS (2026); Cell Reports Medicine",
+        "Task and evaluation material": "Cytology foundation pretraining on 48,532 WSIs; task-specific external testing with unseen scanners or later collection.",
+        "Representation / supervision": "A cytology-specific representation model and multitask slide aggregator.",
+        "Evaluation evidence and access limits": "Targeted external/results sections reviewed. Internal pretraining exposure and balanced test composition differ from independent external screening.",
+        "Comparison boundary for RIVA": "Relevant domain-specific representation reference; scale, pretraining exposure and compute differ from the compact RIVA classifier."
+      },
+      {
+        "Study / journal": "[M08] H2CL (2026); Medical Image Analysis",
+        "Task and evaluation material": "Hierarchical classification across cervical, skin and gallbladder data; HiCervix-derived cervical task.",
+        "Representation / supervision": "H2CL combines Euclidean and hyperbolic representations with label-text alignment and an entailment objective.",
+        "Evaluation evidence and access limits": "Method/dataset/ablation excerpts reviewed. A hierarchy does not establish a universal biological severity ordering.",
+        "Comparison boundary for RIVA": "Illustrates structured semantic supervision that is absent from the current flat image-only model."
+      },
+      {
+        "Study / journal": "[N01] UFFL (2026); Information Fusion",
+        "Task and evaluation material": "Joint whole-slide classification and cell detection; weak slide labels and limited cell annotations.",
+        "Representation / supervision": "UFFL combines contextual MIL feature refinement with positive-instance guidance across detection and slide-classification tasks.",
+        "Evaluation evidence and access limits": "Abstract/highlights and method/figure excerpts reviewed; complete cohort partitions and experimental protocol not independently audited.",
+        "Comparison boundary for RIVA": "Context fusion operates across different information and supervision scales; not a protocol-matched RIVA baseline."
+      },
+      {
+        "Study / journal": "[N02] CaM-VLA (2026); Pattern Recognition",
+        "Task and evaluation material": "Cell classification on HiCervix-derived and CRIC tasks; class-level morphological descriptions.",
+        "Representation / supervision": "CaM-VLA aligns images with class-level morphological descriptions using cross-modal attention and contrastive learning, followed by similarity-based classification.",
+        "Evaluation evidence and access limits": "Abstract/framework/dataset excerpts reviewed; full result tables and source-group partitions not independently audited. Visualization does not establish attribution faithfulness.",
+        "Comparison boundary for RIVA": "Morphology text adds semantic supervision; not an image-only two-crop architectural control."
+      },
+      {
+        "Study / journal": "[C02] DL-enabled LBC screening (2025); Nature Communications",
+        "Task and evaluation material": "Liquid-based slide screening; multicentre clinical and assisted-reading evaluation.",
+        "Representation / supervision": "Three-stage evaluation includes external data, multi-reader multi-case assessment and screening settings.",
+        "Evaluation evidence and access limits": "Targeted primary external/reader sections reviewed. Preparation and slide-level endpoints differ from conventional-smear supplied-center classification.",
+        "Comparison boundary for RIVA": "Defines clinical-evidence expectations; slide/reader benefits cannot be transferred to the present cell classifier."
+      },
+      {
+        "Study / journal": "[C03] Randomized crossover reader trial (2026); npj Digital Medicine",
+        "Task and evaluation material": "Crossover assisted/manual reading: 1,920 women, four readers and a four-week washout.",
+        "Representation / supervision": "Crossover comparison of assisted reading and manual microscopy with prespecified performance margins.",
+        "Evaluation evidence and access limits": "Primary reader-method/results excerpts reviewed. The intervention combines digital assistance and workflow; consensus cytology differs from histological verification.",
+        "Comparison boundary for RIVA": "Illustrates evaluation required for reader benefit; no equivalent intervention test exists in the present study."
+      },
+      {
+        "Study / journal": "[C04] AICCS (2024); Nature Communications",
+        "Task and evaluation material": "Cell detection, slide grading and reader assistance; retrospective, prospective and observational evaluation.",
+        "Representation / supervision": "AICCS combines patch-level cell detection, whole-slide grading and a reader-assistance workflow.",
+        "Evaluation evidence and access limits": "Primary design/results excerpts reviewed. Patient/slide and reader endpoints differ; private clinical data constrain direct reproduction.",
+        "Comparison boundary for RIVA": "Demonstrates workflow-level evidence beyond supplied-center recognition; not a cell-level accuracy comparator."
+      }
+    ],
+    "notes": "Targeted critical narrative selection, not a systematic or exhaustive review. All 12 selected studies appear in Q1 journals under the SCImago/SJR 2025 categories recorded in the Q1 literature matrix; this is not a JCR label or an article-quality guarantee. Reported tasks differ in preparation, information unit, taxonomy, supervision, pretraining exposure and clinical endpoint. No cross-study accuracy ranking or protocol-matched RIVA superiority claim is made. Evidence-access limits are retained. A protocol detail not verified from accessible material must not be recoded as an experiment the authors did not perform. The full 26-paper Q1 matrix, DOI links, ranking sources and BibTeX/RIS remain in the literature-review folder. Direct same-resource conference/preprint sources are separately labeled in Same_Resource_Prior_Art.html and are not counted as Q1 journal papers.",
+    "source": "New synthesis of the existing Q1 matrix",
+    "reference_keys": [
+      "R01",
+      "R02",
+      "R03",
+      "M01",
+      "M02",
+      "M06",
+      "M08",
+      "N01",
+      "N02",
+      "C02",
+      "C03",
+      "C04"
+    ]
+  },
+  "S11": {
+    "title": "Input, training and inference protocols of the evaluated pipelines",
+    "panels": [
+      {
+        "label": "A",
+        "title": "Representations and requested initialization",
+        "rows": [
+          {
+            "Pipeline": "ResNet50",
+            "Input representation": "Standard crop: 224 x 224",
+            "Requested pretrained initialization": "torchvision ResNet50_Weights.DEFAULT",
+            "Nominal batch size": 16,
+            "Training regimen": "B1",
+            "Source key": "NB01",
+            "Observed epochs (min-max)": "10-23"
+          },
+          {
+            "Pipeline": "EfficientNetV2-S",
+            "Input representation": "Standard crop: 224 x 224",
+            "Requested pretrained initialization": "torchvision EfficientNet_V2_S_Weights.DEFAULT",
+            "Nominal batch size": 8,
+            "Training regimen": "B1",
+            "Source key": "NB02",
+            "Observed epochs (min-max)": "11-21"
+          },
+          {
+            "Pipeline": "MobileNetV3-Large",
+            "Input representation": "Standard crop: 224 x 224",
+            "Requested pretrained initialization": "torchvision MobileNet_V3_Large_Weights.DEFAULT",
+            "Nominal batch size": 32,
+            "Training regimen": "B1",
+            "Source key": "NB03",
+            "Observed epochs (min-max)": "10-21"
+          },
+          {
+            "Pipeline": "ConvNeXt-Tiny",
+            "Input representation": "Standard crop: 224 x 224",
+            "Requested pretrained initialization": "torchvision ConvNeXt_Tiny_Weights.DEFAULT",
+            "Nominal batch size": 16,
+            "Training regimen": "B1",
+            "Source key": "NB04",
+            "Observed epochs (min-max)": "9-22"
+          },
+          {
+            "Pipeline": "Swin-Tiny",
+            "Input representation": "Standard crop: 224 x 224",
+            "Requested pretrained initialization": "torchvision Swin_T_Weights.DEFAULT",
+            "Nominal batch size": 8,
+            "Training regimen": "B1",
+            "Source key": "NB05",
+            "Observed epochs (min-max)": "9-21"
+          },
+          {
+            "Pipeline": "DINOv2",
+            "Input representation": "Standard crop: 224 x 224",
+            "Requested pretrained initialization": "timm vit_small_patch14_dinov2.lvd142m",
+            "Nominal batch size": 8,
+            "Training regimen": "B1",
+            "Source key": "NB06",
+            "Observed epochs (min-max)": "13-32"
+          },
+          {
+            "Pipeline": "CAHC-Net",
+            "Input representation": "Local 128 x 128 and context 320 x 320; shared encoder",
+            "Requested pretrained initialization": "torchvision ConvNeXt_Tiny_Weights.DEFAULT",
+            "Nominal batch size": 8,
+            "Training regimen": "B2",
+            "Source key": "NB07",
+            "Observed epochs (min-max)": "9-23"
+          },
+          {
+            "Pipeline": "ViT-B16",
+            "Input representation": "Standard crop: 224 x 224",
+            "Requested pretrained initialization": "timm vit_base_patch16_224.augreg2_in21k_ft_in1k",
+            "Nominal batch size": 16,
+            "Training regimen": "B1",
+            "Source key": "NB08",
+            "Observed epochs (min-max)": "9-24"
+          },
+          {
+            "Pipeline": "DeiT-S",
+            "Input representation": "Standard crop: 224 x 224",
+            "Requested pretrained initialization": "timm deit_small_patch16_224.fb_in1k",
+            "Nominal batch size": 32,
+            "Training regimen": "B1",
+            "Source key": "NB09",
+            "Observed epochs (min-max)": "9-22"
+          },
+          {
+            "Pipeline": "PVTv2-B2",
+            "Input representation": "Standard crop: 224 x 224",
+            "Requested pretrained initialization": "timm pvt_v2_b2.in1k",
+            "Nominal batch size": 16,
+            "Training regimen": "B1",
+            "Source key": "NB10",
+            "Observed epochs (min-max)": "9-31"
+          },
+          {
+            "Pipeline": "MaxViT-T",
+            "Input representation": "Standard crop: 224 x 224",
+            "Requested pretrained initialization": "timm maxvit_tiny_tf_224.in1k",
+            "Nominal batch size": 8,
+            "Training regimen": "B1",
+            "Source key": "NB11",
+            "Observed epochs (min-max)": "9-20"
+          },
+          {
+            "Pipeline": "RIVA-Net",
+            "Input representation": "Standard 224 x 224 and context 320 x 320 resized to 256 x 256; shared encoder",
+            "Requested pretrained initialization": "timm convnext_tiny.fb_in22k_ft_in1k",
+            "Nominal batch size": 16,
+            "Training regimen": "B3",
+            "Source key": "NB12",
+            "Observed epochs (min-max)": "10-27"
+          },
+          {
+            "Pipeline": "RIVA-Net-plain",
+            "Input representation": "Standard 224 x 224 and context 320 x 320 resized to 256 x 256; shared encoder",
+            "Requested pretrained initialization": "timm convnext_tiny.fb_in22k_ft_in1k",
+            "Nominal batch size": 16,
+            "Training regimen": "B3",
+            "Source key": "NB12",
+            "Observed epochs (min-max)": "10-27"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Training and preprocessing regimens",
+        "rows": [
+          {
+            "Regimen": "B1: ten single-view baselines",
+            "Supervision / loss": "Hard local unique modal labels; multiclass cross-entropy. No class weights or annotator reliability targets in the active single-view branch.",
+            "Optimization / selection (source configured)": "AdamW; learning rate 1e-4; weight decay 1e-4; cosine schedule; cap 50 epochs; patience 8; gradient clipping 1; AMP float16; select best development macro-F1 checkpoint; no EMA in source.",
+            "Augmentation / normalization": "Saved notebook output selects the torchvision fallback: random horizontal/vertical flips, rotation up to 180 degrees and ColorJitter(0.08,0.08,0.04,0.01); ImageNet RGB mean/std. No augmentation at evaluation."
+          },
+          {
+            "Regimen": "B2: historical CAHC-Net",
+            "Supervision / loss": "Training-fold Dawid-Skene reliability targets; effective-number class weights (beta 0.999); focal multiclass term (gamma 2), plus 0.5 binary BCE and 0.25 hierarchy-consistency MSE in source.",
+            "Optimization / selection (source configured)": "AdamW; learning rate 1e-4; weight decay 1e-4; cosine schedule; cap 50 epochs; patience 8; gradient clipping 1; AMP float16; best development macro-F1 checkpoint. This is not the final RIVA-Net gate-control experiment.",
+            "Augmentation / normalization": "Saved output selects the torchvision fallback; the local/context transforms are invoked independently in that path. Same transform family and ImageNet normalization as B1. The synchronized Albumentations branch is present in source but not selected in the saved output."
+          },
+          {
+            "Regimen": "B3: RIVA-Net / RIVA-Net-plain (shared fits)",
+            "Supervision / loss": "Hard local unique modal labels; cross-entropy with label smoothing 0.1. No learned annotator head, segmentation objective or ordinal loss.",
+            "Optimization / selection (source configured)": "AdamW; encoder/head learning rates 1e-4/1e-3; weight decay 0.05; one-epoch warmup then cosine schedule; cap 50 epochs; patience 8; gradient clipping 1; AMP float16; EMA decay 0.999; best plain EMA development macro-F1. Drop path 0.1; head dropout 0.3; final gate bias initialized to -2.",
+            "Augmentation / normalization": "Shared random 90-degree rotation and horizontal flip for the crop pair; independent ColorJitter(0.1,0.1,0.05,0.01) per branch. ImageNet RGB mean/std. Context crop resized with bicubic interpolation."
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Recorded run coverage and inference",
+        "rows": [
+          {
+            "Pipeline group": "Ten single-view baselines and historical CAHC-Net",
+            "Recorded histories / completion markers": "15 per family (165 histories across 11 families); nominal settings and observed epoch ranges in panels A/B.",
+            "Held-out prediction coverage": "Each pipeline: 5 folds x 3 seeds; 14,866 unique cells.",
+            "Inference / seed aggregation": "Single-view/paired-view softmax as applicable; mean probabilities over three seeds. No TTA or prior adjustment in the source prediction path."
+          },
+          {
+            "Pipeline group": "RIVA-Net and RIVA-Net-plain",
+            "Recorded histories / completion markers": "15 shared fitted EMA models and histories, with separate prediction files for the two inference labels.",
+            "Held-out prediction coverage": "Each inference label: 5 folds x 3 seeds; 14,866 unique cells.",
+            "Inference / seed aggregation": "RIVA-Net: eight-view probability mean within seed, development-selected prior adjustment within seed, then three-seed mean. Plain: the same fitted weights, one paired-view pass per seed, no TTA/prior adjustment, then three-seed mean."
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Configured settings are transcribed from notebook source; recorded histories, fold-seed coverage and completion markers are checked separately. They are not a reconstruction of every runtime override.",
+      "The requested pretrained identifiers are preserved exactly. DEFAULT aliases and unpinned library weights do not supply an immutable pretrained checkpoint hash.",
+      "ImageNet RGB normalization mean=(0.485,0.456,0.406), std=(0.229,0.224,0.225). All pipelines use the same stored outer-fold split and seeds 42,123,2026, with held-out predictions pooled over 14,866 retained references in 111 filename groups.",
+      "RIVA-Net-plain and RIVA-Net share 15 fitted models, rather than representing 30 independently trained models. The benchmark has 13 evaluated pipelines and 12 model families with recorded histories.",
+      "Development-selected prior strengths and fold-specific temperatures are distinct operations. Primary benchmark/inference-comparison scores precede temperature scaling; the existing temperature parameters are reused only in the specified probability-quality stage.",
+      "No matched architectural training control is supplied by these historical comparisons. No training, inference, optimizer step or calibrator fit was performed to construct this table.",
+      "Source keys NB01-NB12 identify the notebook text and hashes in protocol_sources and Protocol_Source_Evidence.json; these are distinct from literature citation keys. Observed epoch ranges come from existing training_history_diagnostics.csv."
+    ],
+    "source": "New disclosure from source notebooks and recorded outputs"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "original_annotations": 26158,
+  "candidate_cells": 16211,
+  "retained_unique_modal": 14866,
+  "excluded_ties": 1345,
+  "single_annotation_retained": 11496,
+  "retained_50_percent_plurality": 289,
+  "images": 959,
+  "stored_groups": 111,
+  "published_cells": 15949,
+  "published_source_count": 115,
+  "identity_fields_nonempty": {
+    "patient_id": 0,
+    "slide_id": 0,
+    "specimen_id": 0
+  }
+}

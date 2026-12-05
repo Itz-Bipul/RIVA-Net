@@ -1,0 +1,10 @@
+RIVA source images and annotations: CC BY-NC 4.0, original RIVA creators.
+Source record: https://doi.org/10.5281/zenodo.17288879
+Descriptor: https://doi.org/10.1038/s41597-025-06280-2
+License text: ../LICENSES/RIVA_DATA_CC_BY_NC_4.0.txt
+
+The local metadata, derived references, input crops, prediction/attribution
+records and original data presentations are supplied for non-commercial
+research under CC BY-NC 4.0 to the extent of the contributors' rights.
+They do not replace the canonical RIVA cell inventory. The source license
+and attribution are retained; the code's MIT grant does not cover these data.

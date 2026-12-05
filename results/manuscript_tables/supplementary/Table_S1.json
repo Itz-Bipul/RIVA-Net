@@ -1,0 +1,92 @@
+[
+  {
+    "Outer fold": 0,
+    "Role": "Training",
+    "Filename groups": 54,
+    "Cells": 7828
+  },
+  {
+    "Outer fold": 0,
+    "Role": "Development",
+    "Filename groups": 34,
+    "Cells": 3901
+  },
+  {
+    "Outer fold": 0,
+    "Role": "Held-out test",
+    "Filename groups": 23,
+    "Cells": 3137
+  },
+  {
+    "Outer fold": 1,
+    "Role": "Training",
+    "Filename groups": 61,
+    "Cells": 7973
+  },
+  {
+    "Outer fold": 1,
+    "Role": "Development",
+    "Filename groups": 28,
+    "Cells": 3968
+  },
+  {
+    "Outer fold": 1,
+    "Role": "Held-out test",
+    "Filename groups": 22,
+    "Cells": 2925
+  },
+  {
+    "Outer fold": 2,
+    "Role": "Training",
+    "Filename groups": 59,
+    "Cells": 7902
+  },
+  {
+    "Outer fold": 2,
+    "Role": "Development",
+    "Filename groups": 29,
+    "Cells": 4023
+  },
+  {
+    "Outer fold": 2,
+    "Role": "Held-out test",
+    "Filename groups": 23,
+    "Cells": 2941
+  },
+  {
+    "Outer fold": 3,
+    "Role": "Training",
+    "Filename groups": 58,
+    "Cells": 7957
+  },
+  {
+    "Outer fold": 3,
+    "Role": "Development",
+    "Filename groups": 31,
+    "Cells": 4005
+  },
+  {
+    "Outer fold": 3,
+    "Role": "Held-out test",
+    "Filename groups": 22,
+    "Cells": 2904
+  },
+  {
+    "Outer fold": 4,
+    "Role": "Training",
+    "Filename groups": 59,
+    "Cells": 7998
+  },
+  {
+    "Outer fold": 4,
+    "Role": "Development",
+    "Filename groups": 31,
+    "Cells": 3909
+  },
+  {
+    "Outer fold": 4,
+    "Role": "Held-out test",
+    "Filename groups": 21,
+    "Cells": 2959
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "check": "Confusion counts reconcile retained references",
+      "passed": true
+    },
+    {
+      "check": "Per-class support reconciles confusion rows",
+      "passed": true
+    },
+    {
+      "check": "Accuracy reproduces final benchmark",
+      "passed": true
+    },
+    {
+      "check": "Classwise F1 reproduces macro-F1",
+      "passed": true
+    },
+    {
+      "check": "Five disjoint outer-test partitions total retained cells",
+      "passed": true
+    }
+  ],
+  "no_training": true,
+  "no_model_inference": true,
+  "saved_arrays_only": true
+}

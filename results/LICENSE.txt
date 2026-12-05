@@ -1,0 +1,5 @@
+Data and image-derived figures retain the RIVA source attribution and CC BY-NC
+4.0 terms. Original figure/table presentations are shared under CC BY-NC 4.0
+to the extent of the contributors' rights. See ../data/LICENSE.txt and
+../LICENSES/RIVA_DATA_CC_BY_NC_4.0.txt. Bibliographic facts retain their original
+source attribution; no publisher article PDFs are redistributed here.

@@ -1,0 +1,184 @@
+[
+  {
+    "Pipeline": "CAHC-Net",
+    "Scaling stage": "Before scaling",
+    "ECE": "0.0614",
+    "NLL": "1.3052",
+    "Brier score": "0.6262"
+  },
+  {
+    "Pipeline": "CAHC-Net",
+    "Scaling stage": "Development-fitted temperature scaling",
+    "ECE": "0.0542",
+    "NLL": "1.3024",
+    "Brier score": "0.6235"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Scaling stage": "Before scaling",
+    "ECE": "0.1384",
+    "NLL": "1.3829",
+    "Brier score": "0.6568"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Scaling stage": "Development-fitted temperature scaling",
+    "ECE": "0.0244",
+    "NLL": "1.2536",
+    "Brier score": "0.6194"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Scaling stage": "Before scaling",
+    "ECE": "0.0994",
+    "NLL": "1.5586",
+    "Brier score": "0.7197"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Scaling stage": "Development-fitted temperature scaling",
+    "ECE": "0.0192",
+    "NLL": "1.5004",
+    "Brier score": "0.7032"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Scaling stage": "Before scaling",
+    "ECE": "0.1151",
+    "NLL": "1.3194",
+    "Brier score": "0.6435"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Scaling stage": "Development-fitted temperature scaling",
+    "ECE": "0.0253",
+    "NLL": "1.2490",
+    "Brier score": "0.6210"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Scaling stage": "Before scaling",
+    "ECE": "0.2001",
+    "NLL": "1.5578",
+    "Brier score": "0.6947"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Scaling stage": "Development-fitted temperature scaling",
+    "ECE": "0.0344",
+    "NLL": "1.2928",
+    "Brier score": "0.6321"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Scaling stage": "Before scaling",
+    "ECE": "0.1562",
+    "NLL": "1.3288",
+    "Brier score": "0.6482"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Scaling stage": "Development-fitted temperature scaling",
+    "ECE": "0.0444",
+    "NLL": "1.2277",
+    "Brier score": "0.6132"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Scaling stage": "Before scaling",
+    "ECE": "0.1460",
+    "NLL": "1.4115",
+    "Brier score": "0.6676"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Scaling stage": "Development-fitted temperature scaling",
+    "ECE": "0.0426",
+    "NLL": "1.2969",
+    "Brier score": "0.6357"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Scaling stage": "Before scaling",
+    "ECE": "0.1566",
+    "NLL": "1.4160",
+    "Brier score": "0.6528"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Scaling stage": "Development-fitted temperature scaling",
+    "ECE": "0.0182",
+    "NLL": "1.2573",
+    "Brier score": "0.6157"
+  },
+  {
+    "Pipeline": "RIVA-Net",
+    "Scaling stage": "Before scaling",
+    "ECE": "0.0400",
+    "NLL": "1.3969",
+    "Brier score": "0.6338"
+  },
+  {
+    "Pipeline": "RIVA-Net",
+    "Scaling stage": "Development-fitted temperature scaling",
+    "ECE": "0.0164",
+    "NLL": "1.3884",
+    "Brier score": "0.6311"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Scaling stage": "Before scaling",
+    "ECE": "0.1320",
+    "NLL": "1.2969",
+    "Brier score": "0.6332"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Scaling stage": "Development-fitted temperature scaling",
+    "ECE": "0.0548",
+    "NLL": "1.2641",
+    "Brier score": "0.6105"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Scaling stage": "Before scaling",
+    "ECE": "0.1504",
+    "NLL": "1.4391",
+    "Brier score": "0.6635"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Scaling stage": "Development-fitted temperature scaling",
+    "ECE": "0.0216",
+    "NLL": "1.2826",
+    "Brier score": "0.6249"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Scaling stage": "Before scaling",
+    "ECE": "0.1302",
+    "NLL": "1.3250",
+    "Brier score": "0.6349"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Scaling stage": "Development-fitted temperature scaling",
+    "ECE": "0.0147",
+    "NLL": "1.2214",
+    "Brier score": "0.6059"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Scaling stage": "Before scaling",
+    "ECE": "0.1192",
+    "NLL": "1.4503",
+    "Brier score": "0.6775"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Scaling stage": "Development-fitted temperature scaling",
+    "ECE": "0.0223",
+    "NLL": "1.3609",
+    "Brier score": "0.6549"
+  }
+]

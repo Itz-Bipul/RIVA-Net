@@ -1,0 +1,22 @@
+{
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:16:45) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "scipy": "1.18.1",
+  "seed": 20261204,
+  "bootstrap_draws": 10000,
+  "model_training": false,
+  "calibrator_fitting": false,
+  "created_utc": "2026-12-03T21:49:44.670046+00:00",
+  "torch": "2.11.0+cu128",
+  "timm": "1.0.29",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "cuda": "12.8",
+  "xai_precision": "float32; saved prediction verification uses original AMP float16",
+  "class_source_sha256": "a476b2e8cce758e93434a20122d526c9990d381c797515ce4447386032a11d19",
+  "elapsed_seconds": 330.7958707809448,
+  "no_training": true,
+  "input_gradient_explanation_only": true,
+  "all_core_checks_passed": true
+}

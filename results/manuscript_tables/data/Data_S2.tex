@@ -1,0 +1,55 @@
+% Requires booktabs, longtable, array; pdflscape for tables with more than 8 columns.
+{\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}@{}}
+\caption{Single-seed benchmark scores}\label{tab:supplementary_data_s2}\\
+\toprule
+Pipeline & Seed & Cells & Accuracy & Macro-F1 & Macro-AUROC \\
+\midrule
+\endfirsthead
+\toprule
+Pipeline & Seed & Cells & Accuracy & Macro-F1 & Macro-AUROC \\
+\midrule
+\endhead
+\strut{} CAHC-Net & 42 & 14866 & 0.482 & 0.313 & 0.761 \\
+\strut{} CAHC-Net & 123 & 14866 & 0.496 & 0.320 & 0.770 \\
+\strut{} CAHC-Net & 2026 & 14866 & 0.493 & 0.322 & 0.766 \\
+\strut{} ConvNeXt-Tiny & 42 & 14866 & 0.489 & 0.334 & 0.768 \\
+\strut{} ConvNeXt-Tiny & 123 & 14866 & 0.473 & 0.336 & 0.776 \\
+\strut{} ConvNeXt-Tiny & 2026 & 14866 & 0.483 & 0.334 & 0.773 \\
+\strut{} DINOv2 & 42 & 14866 & 0.403 & 0.250 & 0.691 \\
+\strut{} DINOv2 & 123 & 14866 & 0.393 & 0.248 & 0.700 \\
+\strut{} DINOv2 & 2026 & 14866 & 0.399 & 0.260 & 0.700 \\
+\strut{} DeiT-S & 42 & 14866 & 0.480 & 0.333 & 0.799 \\
+\strut{} DeiT-S & 123 & 14866 & 0.478 & 0.327 & 0.786 \\
+\strut{} DeiT-S & 2026 & 14866 & 0.483 & 0.331 & 0.788 \\
+\strut{} EfficientNetV2-S & 42 & 14866 & 0.475 & 0.331 & 0.758 \\
+\strut{} EfficientNetV2-S & 123 & 14866 & 0.454 & 0.319 & 0.755 \\
+\strut{} EfficientNetV2-S & 2026 & 14866 & 0.487 & 0.348 & 0.770 \\
+\strut{} MaxViT-T & 42 & 14866 & 0.488 & 0.341 & 0.786 \\
+\strut{} MaxViT-T & 123 & 14866 & 0.483 & 0.340 & 0.749 \\
+\strut{} MaxViT-T & 2026 & 14866 & 0.487 & 0.347 & 0.777 \\
+\strut{} MobileNetV3-Large & 42 & 14866 & 0.479 & 0.331 & 0.778 \\
+\strut{} MobileNetV3-Large & 123 & 14866 & 0.475 & 0.320 & 0.781 \\
+\strut{} MobileNetV3-Large & 2026 & 14866 & 0.462 & 0.315 & 0.769 \\
+\strut{} PVTv2-B2 & 42 & 14866 & 0.499 & 0.348 & 0.761 \\
+\strut{} PVTv2-B2 & 123 & 14866 & 0.489 & 0.344 & 0.786 \\
+\strut{} PVTv2-B2 & 2026 & 14866 & 0.484 & 0.337 & 0.749 \\
+\strut{} RIVA-Net & 42 & 14866 & 0.502 & 0.366 & 0.752 \\
+\strut{} RIVA-Net & 123 & 14866 & 0.519 & 0.388 & 0.754 \\
+\strut{} RIVA-Net & 2026 & 14866 & 0.518 & 0.372 & 0.778 \\
+\strut{} RIVA-Net-plain & 42 & 14866 & 0.509 & 0.357 & 0.777 \\
+\strut{} RIVA-Net-plain & 123 & 14866 & 0.530 & 0.375 & 0.785 \\
+\strut{} RIVA-Net-plain & 2026 & 14866 & 0.523 & 0.360 & 0.791 \\
+\strut{} ResNet50 & 42 & 14866 & 0.486 & 0.334 & 0.769 \\
+\strut{} ResNet50 & 123 & 14866 & 0.475 & 0.325 & 0.758 \\
+\strut{} ResNet50 & 2026 & 14866 & 0.475 & 0.330 & 0.770 \\
+\strut{} Swin-Tiny & 42 & 14866 & 0.494 & 0.357 & 0.789 \\
+\strut{} Swin-Tiny & 123 & 14866 & 0.503 & 0.337 & 0.791 \\
+\strut{} Swin-Tiny & 2026 & 14866 & 0.488 & 0.328 & 0.794 \\
+\strut{} ViT-B16 & 42 & 14866 & 0.434 & 0.294 & 0.749 \\
+\strut{} ViT-B16 & 123 & 14866 & 0.431 & 0.304 & 0.758 \\
+\strut{} ViT-B16 & 2026 & 14866 & 0.459 & 0.312 & 0.766 \\
+\bottomrule
+\end{longtable}
+}
+\noindent\begin{minipage}{\linewidth}\footnotesize Descriptive scores of saved models. Single-seed metrics are not interchangeable with metrics of averaged seed probabilities. No new model was trained.\end{minipage}

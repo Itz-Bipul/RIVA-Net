@@ -1,0 +1,314 @@
+[
+  {
+    "Pipeline": "CAHC-Net",
+    "Seed": 42,
+    "Cells": 14866,
+    "Accuracy": "0.482",
+    "Macro-F1": "0.313",
+    "Macro-AUROC": "0.761"
+  },
+  {
+    "Pipeline": "CAHC-Net",
+    "Seed": 123,
+    "Cells": 14866,
+    "Accuracy": "0.496",
+    "Macro-F1": "0.320",
+    "Macro-AUROC": "0.770"
+  },
+  {
+    "Pipeline": "CAHC-Net",
+    "Seed": 2026,
+    "Cells": 14866,
+    "Accuracy": "0.493",
+    "Macro-F1": "0.322",
+    "Macro-AUROC": "0.766"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Seed": 42,
+    "Cells": 14866,
+    "Accuracy": "0.489",
+    "Macro-F1": "0.334",
+    "Macro-AUROC": "0.768"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Seed": 123,
+    "Cells": 14866,
+    "Accuracy": "0.473",
+    "Macro-F1": "0.336",
+    "Macro-AUROC": "0.776"
+  },
+  {
+    "Pipeline": "ConvNeXt-Tiny",
+    "Seed": 2026,
+    "Cells": 14866,
+    "Accuracy": "0.483",
+    "Macro-F1": "0.334",
+    "Macro-AUROC": "0.773"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Seed": 42,
+    "Cells": 14866,
+    "Accuracy": "0.403",
+    "Macro-F1": "0.250",
+    "Macro-AUROC": "0.691"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Seed": 123,
+    "Cells": 14866,
+    "Accuracy": "0.393",
+    "Macro-F1": "0.248",
+    "Macro-AUROC": "0.700"
+  },
+  {
+    "Pipeline": "DINOv2",
+    "Seed": 2026,
+    "Cells": 14866,
+    "Accuracy": "0.399",
+    "Macro-F1": "0.260",
+    "Macro-AUROC": "0.700"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Seed": 42,
+    "Cells": 14866,
+    "Accuracy": "0.480",
+    "Macro-F1": "0.333",
+    "Macro-AUROC": "0.799"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Seed": 123,
+    "Cells": 14866,
+    "Accuracy": "0.478",
+    "Macro-F1": "0.327",
+    "Macro-AUROC": "0.786"
+  },
+  {
+    "Pipeline": "DeiT-S",
+    "Seed": 2026,
+    "Cells": 14866,
+    "Accuracy": "0.483",
+    "Macro-F1": "0.331",
+    "Macro-AUROC": "0.788"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Seed": 42,
+    "Cells": 14866,
+    "Accuracy": "0.475",
+    "Macro-F1": "0.331",
+    "Macro-AUROC": "0.758"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Seed": 123,
+    "Cells": 14866,
+    "Accuracy": "0.454",
+    "Macro-F1": "0.319",
+    "Macro-AUROC": "0.755"
+  },
+  {
+    "Pipeline": "EfficientNetV2-S",
+    "Seed": 2026,
+    "Cells": 14866,
+    "Accuracy": "0.487",
+    "Macro-F1": "0.348",
+    "Macro-AUROC": "0.770"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Seed": 42,
+    "Cells": 14866,
+    "Accuracy": "0.488",
+    "Macro-F1": "0.341",
+    "Macro-AUROC": "0.786"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Seed": 123,
+    "Cells": 14866,
+    "Accuracy": "0.483",
+    "Macro-F1": "0.340",
+    "Macro-AUROC": "0.749"
+  },
+  {
+    "Pipeline": "MaxViT-T",
+    "Seed": 2026,
+    "Cells": 14866,
+    "Accuracy": "0.487",
+    "Macro-F1": "0.347",
+    "Macro-AUROC": "0.777"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Seed": 42,
+    "Cells": 14866,
+    "Accuracy": "0.479",
+    "Macro-F1": "0.331",
+    "Macro-AUROC": "0.778"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Seed": 123,
+    "Cells": 14866,
+    "Accuracy": "0.475",
+    "Macro-F1": "0.320",
+    "Macro-AUROC": "0.781"
+  },
+  {
+    "Pipeline": "MobileNetV3-Large",
+    "Seed": 2026,
+    "Cells": 14866,
+    "Accuracy": "0.462",
+    "Macro-F1": "0.315",
+    "Macro-AUROC": "0.769"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Seed": 42,
+    "Cells": 14866,
+    "Accuracy": "0.499",
+    "Macro-F1": "0.348",
+    "Macro-AUROC": "0.761"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Seed": 123,
+    "Cells": 14866,
+    "Accuracy": "0.489",
+    "Macro-F1": "0.344",
+    "Macro-AUROC": "0.786"
+  },
+  {
+    "Pipeline": "PVTv2-B2",
+    "Seed": 2026,
+    "Cells": 14866,
+    "Accuracy": "0.484",
+    "Macro-F1": "0.337",
+    "Macro-AUROC": "0.749"
+  },
+  {
+    "Pipeline": "RIVA-Net",
+    "Seed": 42,
+    "Cells": 14866,
+    "Accuracy": "0.502",
+    "Macro-F1": "0.366",
+    "Macro-AUROC": "0.752"
+  },
+  {
+    "Pipeline": "RIVA-Net",
+    "Seed": 123,
+    "Cells": 14866,
+    "Accuracy": "0.519",
+    "Macro-F1": "0.388",
+    "Macro-AUROC": "0.754"
+  },
+  {
+    "Pipeline": "RIVA-Net",
+    "Seed": 2026,
+    "Cells": 14866,
+    "Accuracy": "0.518",
+    "Macro-F1": "0.372",
+    "Macro-AUROC": "0.778"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Seed": 42,
+    "Cells": 14866,
+    "Accuracy": "0.509",
+    "Macro-F1": "0.357",
+    "Macro-AUROC": "0.777"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Seed": 123,
+    "Cells": 14866,
+    "Accuracy": "0.530",
+    "Macro-F1": "0.375",
+    "Macro-AUROC": "0.785"
+  },
+  {
+    "Pipeline": "RIVA-Net-plain",
+    "Seed": 2026,
+    "Cells": 14866,
+    "Accuracy": "0.523",
+    "Macro-F1": "0.360",
+    "Macro-AUROC": "0.791"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Seed": 42,
+    "Cells": 14866,
+    "Accuracy": "0.486",
+    "Macro-F1": "0.334",
+    "Macro-AUROC": "0.769"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Seed": 123,
+    "Cells": 14866,
+    "Accuracy": "0.475",
+    "Macro-F1": "0.325",
+    "Macro-AUROC": "0.758"
+  },
+  {
+    "Pipeline": "ResNet50",
+    "Seed": 2026,
+    "Cells": 14866,
+    "Accuracy": "0.475",
+    "Macro-F1": "0.330",
+    "Macro-AUROC": "0.770"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Seed": 42,
+    "Cells": 14866,
+    "Accuracy": "0.494",
+    "Macro-F1": "0.357",
+    "Macro-AUROC": "0.789"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Seed": 123,
+    "Cells": 14866,
+    "Accuracy": "0.503",
+    "Macro-F1": "0.337",
+    "Macro-AUROC": "0.791"
+  },
+  {
+    "Pipeline": "Swin-Tiny",
+    "Seed": 2026,
+    "Cells": 14866,
+    "Accuracy": "0.488",
+    "Macro-F1": "0.328",
+    "Macro-AUROC": "0.794"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Seed": 42,
+    "Cells": 14866,
+    "Accuracy": "0.434",
+    "Macro-F1": "0.294",
+    "Macro-AUROC": "0.749"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Seed": 123,
+    "Cells": 14866,
+    "Accuracy": "0.431",
+    "Macro-F1": "0.304",
+    "Macro-AUROC": "0.758"
+  },
+  {
+    "Pipeline": "ViT-B16",
+    "Seed": 2026,
+    "Cells": 14866,
+    "Accuracy": "0.459",
+    "Macro-F1": "0.312",
+    "Macro-AUROC": "0.766"
+  }
+]

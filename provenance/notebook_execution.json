@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "notebooks": [
+    {
+      "notebook": "01_Reproduce_Manuscript_Results.ipynb",
+      "cells": 12,
+      "code_cells": 5,
+      "errors": 0,
+      "elapsed_seconds": 64.66076683998108,
+      "model_training": false,
+      "model_inference": false,
+      "attribution_recalculation": false
+    },
+    {
+      "notebook": "02_Review_Saved_XAI.ipynb",
+      "cells": 8,
+      "code_cells": 3,
+      "errors": 0,
+      "elapsed_seconds": 14.855461835861206,
+      "model_training": false,
+      "model_inference": false,
+      "attribution_recalculation": false
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+\begin{landscape}
+% Requires booktabs, longtable, array; pdflscape for tables with more than 8 columns.
+{\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.08182\linewidth}>{\raggedright\arraybackslash}p{0.08182\linewidth}>{\raggedright\arraybackslash}p{0.08182\linewidth}>{\raggedright\arraybackslash}p{0.08182\linewidth}>{\raggedright\arraybackslash}p{0.08182\linewidth}>{\raggedright\arraybackslash}p{0.08182\linewidth}>{\raggedright\arraybackslash}p{0.08182\linewidth}>{\raggedright\arraybackslash}p{0.08182\linewidth}>{\raggedright\arraybackslash}p{0.08182\linewidth}>{\raggedright\arraybackslash}p{0.08182\linewidth}>{\raggedright\arraybackslash}p{0.08182\linewidth}@{}}
+\caption{All selected XAI cases and IG convergence}\label{tab:table_s7}\\
+\toprule
+Cell ID & Reference class & Predicted class & Outer fold & Correct prediction & IG nodes & Absolute IG residual & Relative IG residual & Successive relative L1 & Both criteria passed & Gate (plain seed 42) \\
+\midrule
+\endfirsthead
+\toprule
+Cell ID & Reference class & Predicted class & Outer fold & Correct prediction & IG nodes & Absolute IG residual & Relative IG residual & Successive relative L1 & Both criteria passed & Gate (plain seed 42) \\
+\midrule
+\endhead
+\strut{} cell\_\allowbreak{}0000927 & NILM & NILM & 1 & Yes & 256 & 0.00238 & 0.00069 & 0.00215 & Yes & 0.0771 \\
+\strut{} cell\_\allowbreak{}0004835 & NILM & INFL & 2 & No & 128 & 0.01421 & 0.00439 & 0.00442 & Yes & 0.1385 \\
+\strut{} cell\_\allowbreak{}0015244 & ENDO & ENDO & 0 & Yes & 128 & 0.00969 & 0.00359 & 0.00380 & Yes & 0.1660 \\
+\strut{} cell\_\allowbreak{}0008851 & ENDO & SCC & 4 & No & 512 & 0.00704 & 0.00206 & 0.00042 & Yes & 0.1947 \\
+\strut{} cell\_\allowbreak{}0004267 & INFL & INFL & 4 & Yes & 128 & 0.02152 & 0.00616 & 0.00426 & Yes & 0.0099 \\
+\strut{} cell\_\allowbreak{}0014373 & INFL & NILM & 0 & No & 128 & 0.02743 & 0.00859 & 0.00760 & Yes & 0.0318 \\
+\strut{} cell\_\allowbreak{}0004505 & ASC-US & ASC-US & 4 & Yes & 128 & 0.00861 & 0.00197 & 0.00160 & Yes & 0.0768 \\
+\strut{} cell\_\allowbreak{}0010351 & ASC-US & INFL & 3 & No & 128 & 0.00324 & 0.00170 & 0.00105 & Yes & 0.1833 \\
+\strut{} cell\_\allowbreak{}0004906 & LSIL & LSIL & 1 & Yes & 256 & 0.00107 & 0.00220 & 0.00026 & Yes & 0.1284 \\
+\strut{} cell\_\allowbreak{}0007344 & LSIL & INFL & 0 & No & 256 & 0.00023 & 0.00041 & 0.00067 & Yes & 0.1109 \\
+\strut{} cell\_\allowbreak{}0005021 & ASC-H & ASC-H & 4 & Yes & 128 & 0.00676 & 0.00224 & 0.00163 & Yes & 0.2049 \\
+\strut{} cell\_\allowbreak{}0002211 & ASC-H & HSIL & 0 & No & 128 & 0.00445 & 0.00230 & 0.00346 & Yes & 0.1491 \\
+\strut{} cell\_\allowbreak{}0015831 & HSIL & HSIL & 3 & Yes & 128 & 0.00254 & 0.00080 & 0.00224 & Yes & 0.0567 \\
+\strut{} cell\_\allowbreak{}0003422 & HSIL & SCC & 3 & No & 128 & 0.01418 & 0.00575 & 0.00228 & Yes & 0.0945 \\
+\strut{} cell\_\allowbreak{}0003767 & SCC & SCC & 4 & Yes & 128 & 0.00545 & 0.00148 & 0.01073 & Yes & 0.0456 \\
+\strut{} cell\_\allowbreak{}0006588 & SCC & LSIL & 2 & No & 256 & 0.00897 & 0.00418 & 0.00052 & Yes & 0.2290 \\
+\bottomrule
+\end{longtable}
+}
+\noindent\begin{minipage}{\linewidth}\footnotesize Two predeclared cases per reference class, with distinct stored groups. Explanations target matching-fold seed-42 plain FP32 logits. All 16 cases met completeness (absolute residual \(\leq\)0.002 OR relative \(\leq\)1\%) AND successive-resolution relative-L1 \(\leq\)5\% criteria. Numerical convergence is not clinical or population validation. Gate values are existing scalar outputs of the same matched-fold plain seed-42 models for these selected cases; they are not a population distribution or causal test.\end{minipage}
+\end{landscape}

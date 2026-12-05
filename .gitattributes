@@ -1,0 +1,6 @@
+# Preserve exact file bytes across Windows/Linux clones: hashes cover archival CSVs.
+* -text
+*.gz binary
+*.npz binary
+*.png binary
+*.pdf binary

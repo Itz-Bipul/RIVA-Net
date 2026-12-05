@@ -1,0 +1,17 @@
+{
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_0/seed_42/best_model.pt": "a63505d27bfd83206668f8cc63931ee65b28a5ef836fb2f7e692ccca3b4d32b5",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_1/seed_42/best_model.pt": "6dcbac6b4b050ee75410046a3f55c7611a15fe43f142492605536877d16ec8b1",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_1/seed_123/best_model.pt": "9618ea9a5f489d1c4802ef6e697556a3670f3ae35a5316aa4ea74759a7ba8aa3",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_1/seed_2026/best_model.pt": "b0f7eb73d9e2885da3d2f5e26823563fd81d8b926e672189bd91e800c29adf29",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_2/seed_42/best_model.pt": "b2a86f676a9d9bb1364e425274daf5c58b05a64d8754c43c699fe7ad5af9a8e6",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_2/seed_123/best_model.pt": "eb3e53194830e73f97d611d55568ece952741831529a5aa0a0ae410b62706491",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_2/seed_2026/best_model.pt": "3f5f9fc5237e0a39f977c8d157a15800de15a58b14a0b9a4c2c1f4d7fa43ce69",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_0/seed_123/best_model.pt": "428017bcfc87af3196a1a6acfe07e46d6192b6fba74dba7f69931fa55ebb467b",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_0/seed_2026/best_model.pt": "ca76bac26d735640100437cc36d23de3183c207ba4eaac90873c7d41f3e7f4e2",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_4/seed_42/best_model.pt": "cbbc6f51f423491fcc41677f6d6cc1eabd7293b987585a1d922afc35c919aabd",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_4/seed_123/best_model.pt": "28d251b07014b0d219c0cd113f4b202351144844c176c9a2356c2d1bf6c49d9b",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_4/seed_2026/best_model.pt": "0ebee9795144c63b01d30354bf2a1c62194d1e27556ebcb93699567980678855",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_3/seed_42/best_model.pt": "ede5f04c5e73a46a7abe1f846c7a1804b723614d010e8c36cd097182f4144da0",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_3/seed_123/best_model.pt": "90d488334cc6bd1097be5ed1ff2bed1cf1c2f81f940a678bd09d0e5325760ea4",
+  "04_Training_Outputs/checkpoint_recovery_v1/checkpoints/RIVA-Net/fold_3/seed_2026/best_model.pt": "6ae79fa656629f3f02415681acef9ed7a3c207189dee8bf25114a486099b6392"
+}

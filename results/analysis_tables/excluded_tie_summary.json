@@ -1,0 +1,8 @@
+{
+  "n": 1345,
+  "groups": 33,
+  "mean_entropy": 1.0046680462828248,
+  "mean_vote_cross_entropy": 1.973557183206621,
+  "top_vote_compatibility": 0.7598513011152417,
+  "interpretation": "Compatibility with tied votes, not clinical accuracy or independent reference validation."
+}

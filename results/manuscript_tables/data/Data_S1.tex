@@ -1,0 +1,81 @@
+% Requires booktabs, longtable, array; pdflscape for tables with more than 8 columns.
+{\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}>{\raggedright\arraybackslash}p{0.15000\linewidth}@{}}
+\caption{Fold-specific benchmark scores}\label{tab:supplementary_data_s1}\\
+\toprule
+Pipeline & Outer fold & Cells & Accuracy & Macro-F1 & Macro-AUROC \\
+\midrule
+\endfirsthead
+\toprule
+Pipeline & Outer fold & Cells & Accuracy & Macro-F1 & Macro-AUROC \\
+\midrule
+\endhead
+\strut{} CAHC-Net & 0 & 3137 & 0.523 & 0.326 & 0.838 \\
+\strut{} CAHC-Net & 1 & 2925 & 0.516 & 0.324 & 0.821 \\
+\strut{} CAHC-Net & 2 & 2941 & 0.567 & 0.357 & 0.823 \\
+\strut{} CAHC-Net & 3 & 2904 & 0.465 & 0.270 & 0.809 \\
+\strut{} CAHC-Net & 4 & 2959 & 0.485 & 0.338 & 0.768 \\
+\strut{} ConvNeXt-Tiny & 0 & 3137 & 0.550 & 0.407 & 0.854 \\
+\strut{} ConvNeXt-Tiny & 1 & 2925 & 0.509 & 0.349 & 0.810 \\
+\strut{} ConvNeXt-Tiny & 2 & 2941 & 0.522 & 0.311 & 0.807 \\
+\strut{} ConvNeXt-Tiny & 3 & 2904 & 0.519 & 0.343 & 0.828 \\
+\strut{} ConvNeXt-Tiny & 4 & 2959 & 0.439 & 0.314 & 0.774 \\
+\strut{} DINOv2 & 0 & 3137 & 0.415 & 0.309 & 0.773 \\
+\strut{} DINOv2 & 1 & 2925 & 0.417 & 0.262 & 0.735 \\
+\strut{} DINOv2 & 2 & 2941 & 0.451 & 0.236 & 0.735 \\
+\strut{} DINOv2 & 3 & 2904 & 0.405 & 0.252 & 0.672 \\
+\strut{} DINOv2 & 4 & 2959 & 0.384 & 0.227 & 0.691 \\
+\strut{} DeiT-S & 0 & 3137 & 0.552 & 0.424 & 0.836 \\
+\strut{} DeiT-S & 1 & 2925 & 0.514 & 0.350 & 0.844 \\
+\strut{} DeiT-S & 2 & 2941 & 0.524 & 0.318 & 0.822 \\
+\strut{} DeiT-S & 3 & 2904 & 0.489 & 0.325 & 0.809 \\
+\strut{} DeiT-S & 4 & 2959 & 0.446 & 0.287 & 0.805 \\
+\strut{} EfficientNetV2-S & 0 & 3137 & 0.514 & 0.371 & 0.789 \\
+\strut{} EfficientNetV2-S & 1 & 2925 & 0.495 & 0.345 & 0.817 \\
+\strut{} EfficientNetV2-S & 2 & 2941 & 0.514 & 0.315 & 0.806 \\
+\strut{} EfficientNetV2-S & 3 & 2904 & 0.502 & 0.359 & 0.814 \\
+\strut{} EfficientNetV2-S & 4 & 2959 & 0.426 & 0.304 & 0.766 \\
+\strut{} MaxViT-T & 0 & 3137 & 0.507 & 0.386 & 0.818 \\
+\strut{} MaxViT-T & 1 & 2925 & 0.508 & 0.360 & 0.840 \\
+\strut{} MaxViT-T & 2 & 2941 & 0.538 & 0.321 & 0.808 \\
+\strut{} MaxViT-T & 3 & 2904 & 0.520 & 0.361 & 0.825 \\
+\strut{} MaxViT-T & 4 & 2959 & 0.461 & 0.331 & 0.805 \\
+\strut{} MobileNetV3-Large & 0 & 3137 & 0.498 & 0.368 & 0.812 \\
+\strut{} MobileNetV3-Large & 1 & 2925 & 0.492 & 0.309 & 0.814 \\
+\strut{} MobileNetV3-Large & 2 & 2941 & 0.521 & 0.308 & 0.797 \\
+\strut{} MobileNetV3-Large & 3 & 2904 & 0.497 & 0.344 & 0.818 \\
+\strut{} MobileNetV3-Large & 4 & 2959 & 0.436 & 0.313 & 0.779 \\
+\strut{} PVTv2-B2 & 0 & 3137 & 0.545 & 0.437 & 0.807 \\
+\strut{} PVTv2-B2 & 1 & 2925 & 0.518 & 0.341 & 0.843 \\
+\strut{} PVTv2-B2 & 2 & 2941 & 0.555 & 0.349 & 0.830 \\
+\strut{} PVTv2-B2 & 3 & 2904 & 0.500 & 0.336 & 0.797 \\
+\strut{} PVTv2-B2 & 4 & 2959 & 0.446 & 0.314 & 0.799 \\
+\strut{} RIVA-Net & 0 & 3137 & 0.567 & 0.426 & 0.824 \\
+\strut{} RIVA-Net & 1 & 2925 & 0.509 & 0.335 & 0.799 \\
+\strut{} RIVA-Net & 2 & 2941 & 0.559 & 0.343 & 0.779 \\
+\strut{} RIVA-Net & 3 & 2904 & 0.544 & 0.443 & 0.829 \\
+\strut{} RIVA-Net & 4 & 2959 & 0.452 & 0.326 & 0.720 \\
+\strut{} RIVA-Net-plain & 0 & 3137 & 0.567 & 0.418 & 0.846 \\
+\strut{} RIVA-Net-plain & 1 & 2925 & 0.519 & 0.341 & 0.820 \\
+\strut{} RIVA-Net-plain & 2 & 2941 & 0.559 & 0.333 & 0.807 \\
+\strut{} RIVA-Net-plain & 3 & 2904 & 0.550 & 0.399 & 0.845 \\
+\strut{} RIVA-Net-plain & 4 & 2959 & 0.458 & 0.317 & 0.743 \\
+\strut{} ResNet50 & 0 & 3137 & 0.515 & 0.375 & 0.795 \\
+\strut{} ResNet50 & 1 & 2925 & 0.512 & 0.338 & 0.807 \\
+\strut{} ResNet50 & 2 & 2941 & 0.549 & 0.336 & 0.808 \\
+\strut{} ResNet50 & 3 & 2904 & 0.496 & 0.361 & 0.786 \\
+\strut{} ResNet50 & 4 & 2959 & 0.457 & 0.314 & 0.806 \\
+\strut{} Swin-Tiny & 0 & 3137 & 0.560 & 0.415 & 0.847 \\
+\strut{} Swin-Tiny & 1 & 2925 & 0.501 & 0.326 & 0.836 \\
+\strut{} Swin-Tiny & 2 & 2941 & 0.581 & 0.350 & 0.850 \\
+\strut{} Swin-Tiny & 3 & 2904 & 0.510 & 0.348 & 0.820 \\
+\strut{} Swin-Tiny & 4 & 2959 & 0.441 & 0.294 & 0.785 \\
+\strut{} ViT-B16 & 0 & 3137 & 0.478 & 0.385 & 0.814 \\
+\strut{} ViT-B16 & 1 & 2925 & 0.488 & 0.309 & 0.803 \\
+\strut{} ViT-B16 & 2 & 2941 & 0.489 & 0.300 & 0.787 \\
+\strut{} ViT-B16 & 3 & 2904 & 0.456 & 0.297 & 0.757 \\
+\strut{} ViT-B16 & 4 & 2959 & 0.410 & 0.261 & 0.772 \\
+\bottomrule
+\end{longtable}
+}
+\noindent\begin{minipage}{\linewidth}\footnotesize Descriptive scores of saved models. Single-seed metrics are not interchangeable with metrics of averaged seed probabilities. No new model was trained.\end{minipage}
