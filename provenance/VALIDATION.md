@@ -14,6 +14,7 @@ The package was validated without training, calibration fitting, model inference
 | Numerical tests | Seven unit tests passed |
 | Citation metadata | CITATION.cff validates against the official CFF schema; author placeholder retained |
 | Notebooks | Both notebooks executed without errors; tables and all 11 numerical figures are saved in the notebook files |
+| Archived notebook outputs | Original outputs and execution counts restored for all 13 notebooks; source hashes and code matched; no notebooks rerun |
 | Packaging | Python wheel built successfully |
 | Figure generation | Three numerical main figures and all eight supplementary figures regenerated from saved records; manual draw.io diagrams preserved |
 

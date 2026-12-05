@@ -1538,5 +1538,5 @@
       "bytes": 621
     }
   ],
-  "notebook_policy": "The RIVANet source notebook is provided separately with outputs removed and an execution guard. Its model class AST is unchanged."
+  "notebook_policy": "The RIVANet source notebook is provided separately with its original saved outputs and execution counts. A check prevents accidental execution; the model class syntax tree is unchanged."
 }

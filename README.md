@@ -27,7 +27,7 @@ RIVA-Net and RIVA-Net-plain use the same fitted weights. Their comparison measur
 - [Manuscript results](notebooks/01_Reproduce_Manuscript_Results.ipynb): saved tables, statistical checks and nine numerical figures.
 - [Saved explanations](notebooks/02_Review_Saved_XAI.ipynb): results for 16 selected cells and two explanation panels.
 
-Both notebooks include executed outputs. The saved results can be inspected without running the cells.
+Both notebooks include executed outputs. The saved results can be inspected without running the cells. The [13 archived notebooks](archive/notebooks/) also include their original outputs and execution counts.
 
 ## Run the analysis
 
@@ -63,7 +63,7 @@ To use Jupyter notebooks, also install `requirements-notebooks.txt`. The two not
 | `data/inputs/` | Compressed original inputs, including predictions for each seed and training histories |
 | `data/xai/`, `data/crops/` | Saved attribution arrays and 32 paired input crops for 16 cells |
 | `results/` | Original analysis tables, manuscript figures and editable tables |
-| `archive/` | Earlier analysis code and 13 source notebooks |
+| `archive/` | Earlier analysis code and 13 notebooks with their original saved outputs |
 | `literature/` | References and literature comparison tables |
 | `config/` | Study settings, input mappings and the checkpoint catalog |
 | `provenance/` | File hashes, software records and validation reports |

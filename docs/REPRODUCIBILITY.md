@@ -37,7 +37,7 @@ python scripts/run_archived_analysis.py --workspace outputs/legacy_workspace --w
 
 The setup script restores the original input files and checks their hashes. It copies the RIVA-Net source notebook, extracts the model class and does not execute its training cells. Results are written inside the selected workspace.
 
-The executed notebook is available as `RIVA_Executed_Analysis.ipynb.gz` for reference. The notebooks in `archive/notebooks/` record earlier data preparation and model development. They include a check to prevent accidental execution and require adaptation of their original local paths before use.
+The executed notebook is available as `RIVA_Executed_Analysis.ipynb.gz` for reference. The 13 notebooks in `archive/notebooks/` record earlier data preparation and model development. Their original saved outputs and execution counts are included. These outputs were restored from the recorded source copies without running the notebooks. A check prevents accidental execution; the original local paths require adaptation before use.
 
 ## Software records
 

@@ -105,5 +105,12 @@
     "embedded_figures": 11,
     "numerical_checks_passed": 88,
     "table_comparisons_passed": 15
+  },
+  "archived_notebook_outputs": {
+    "restored_notebooks": 13,
+    "restored_output_blocks": 143,
+    "source_hashes_verified": true,
+    "cell_outputs_match_originals": true,
+    "notebooks_rerun": false
   }
 }

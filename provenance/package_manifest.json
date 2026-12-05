@@ -34,68 +34,68 @@
     },
     {
       "path": "archive/notebooks/00_RIVA_Data_Preparation.ipynb",
-      "bytes": 52619,
-      "sha256": "03de1bb29f30fb984d6455fcbf50b7effac7ba5ee3d1bec5098e64eda7aec0d1"
+      "bytes": 3779494,
+      "sha256": "1acf5e89a55fe7b9eb257b4638c7963173ed9e31cef8b538ae480bf56ad7bd28"
     },
     {
       "path": "archive/notebooks/01_Train_ResNet50.ipynb",
-      "bytes": 38776,
-      "sha256": "d96816366088dbd21dc21a147e66148f31c320f597ee5a3cafcd98c5223077d5"
+      "bytes": 43435,
+      "sha256": "1bf6178bfd7f5335544eec39ca66f8c2461cc539e0fe40a2f6d73f3cc51ede80"
     },
     {
       "path": "archive/notebooks/02_Train_EfficientNetV2S.ipynb",
-      "bytes": 38807,
-      "sha256": "bf68e8de181347ed32ea4eb688efbe9928edc068dc554e1b6863d4c07dedb2d8"
+      "bytes": 43609,
+      "sha256": "c12446ac913289f7bfb3f43c3f54fd76600c0b3054cdaed2ddf0edcbcb10a173"
     },
     {
       "path": "archive/notebooks/03_Train_MobileNetV3.ipynb",
-      "bytes": 38813,
-      "sha256": "69c0e99cb21916f2d405d17979c5604628ab007b0516a72af5c091d07e905b3c"
+      "bytes": 43634,
+      "sha256": "21ccea4cd6bdf9baa278f4a292f879528ae5d97d65eecccd280abef1c0c37f48"
     },
     {
       "path": "archive/notebooks/04_Train_ConvNeXtTiny.ipynb",
-      "bytes": 38796,
-      "sha256": "d36c348645cd56dd019a76513c0157201c5783d0abded24c6dba390bf1fabb73"
+      "bytes": 43545,
+      "sha256": "1db9fc0e6ef99328ae9f0d8b98c94ffe9da9bed49e70f9538c77ab9eb4f5323a"
     },
     {
       "path": "archive/notebooks/05_Train_SwinTiny.ipynb",
-      "bytes": 38778,
-      "sha256": "aa7ba3ff342efd995b4fe82bf1aeb9ada2a4b4e197e95986e4a41f027d9210e6"
+      "bytes": 63554,
+      "sha256": "b77328d4094ebbc7949f281968434c3e7e8b80e58a26e5ba7d5a63735c19e0ba"
     },
     {
       "path": "archive/notebooks/06_Train_DINOv2.ipynb",
-      "bytes": 39219,
-      "sha256": "f1cf0a1eec990fce059311ae98e9ba2580edcb6154d6f2165b309224f5885df5"
+      "bytes": 70586,
+      "sha256": "5e2866ac0116ea394c9bdeb0ef12dc25be1bdd30c342968efda700cffcd026b7"
     },
     {
       "path": "archive/notebooks/07_Train_CAHCNet_CBAMPlus.ipynb",
-      "bytes": 39366,
-      "sha256": "e56a5e0de2d1388e003de3157abb228f6aaf1cbe4b330e75c7d8f398bd88604a"
+      "bytes": 50667,
+      "sha256": "50be26afe3de88649c02c31d350dd887ca4f8209c9cfd6150c43c21e24d6f6da"
     },
     {
       "path": "archive/notebooks/10_Train_ViT_B16.ipynb",
-      "bytes": 40005,
-      "sha256": "4738256d9c6a9bbe80469f4921a024208c9d4144d547a907486eff99faedff86"
+      "bytes": 68790,
+      "sha256": "d5713df8ee0e2c64d737576e2e79f815d5a8950c5875f3b00e60486fc81103ac"
     },
     {
       "path": "archive/notebooks/11_Train_DeiT_S.ipynb",
-      "bytes": 39968,
-      "sha256": "ca103ebc3dd24e9b8c4a7faa37bae4a3d55ad757dca285efc18ca1231fb18fc6"
+      "bytes": 63866,
+      "sha256": "c1a18ffd26dc532e76bcd29da07c8fbac83d6ae7042cb5acac494f9f397d69b4"
     },
     {
       "path": "archive/notebooks/12_Train_PVTv2_B2.ipynb",
-      "bytes": 39976,
-      "sha256": "5d648a211ece07dddff0ebcf101663d72d532ec8aa8e3270314d0b62f605e9b7"
+      "bytes": 67716,
+      "sha256": "d9c75f8b3230ef9b1b04f1804d579b27e71bd8c4a242f21773e133186af36dc2"
     },
     {
       "path": "archive/notebooks/13_Train_MaxViT_T.ipynb",
-      "bytes": 41207,
-      "sha256": "82beaed5cf242c8201433c386914024baf6498e0b8b27badbaf884e70605ea41"
+      "bytes": 46176,
+      "sha256": "c17c53eec97881ed3617f83ac73c9ad146019002de71faaeb13852462f61e094"
     },
     {
       "path": "archive/notebooks/14_Train_RIVANet.ipynb",
-      "bytes": 44612,
-      "sha256": "e05d1368e158b4becbf8e2ca594832709086e5bb68583520167978e14b716c4f"
+      "bytes": 84154,
+      "sha256": "bb41b4ce0988b096b1c9fd05fcd336b5c0116dd067337e96a6bd3c5b4b173e7f"
     },
     {
       "path": "AUTHORS.md",
@@ -119,8 +119,8 @@
     },
     {
       "path": "config/legacy_input_manifest.json",
-      "bytes": 90198,
-      "sha256": "a47ff0cfb566287ed4f5aff7ee18c2ce63873e1d3e210a7c3b8c75ec88ba3ef4"
+      "bytes": 90254,
+      "sha256": "53ab6485df08bd4fccc16b613643e172f4de44d6d634abd0fd5689c5836e4e28"
     },
     {
       "path": "config/legacy_research_config.json",
@@ -1929,8 +1929,8 @@
     },
     {
       "path": "docs/REPRODUCIBILITY.md",
-      "bytes": 4198,
-      "sha256": "9710a8278034ff9839006b1a865e0f7d1e301248cc47b0da9da8d43ae1c9119c"
+      "bytes": 4379,
+      "sha256": "370db0b7924ffe64608cdba51bc91e8a3fadef67a72fe0f01517940eaa0544e6"
     },
     {
       "path": "docs/RESEARCH_LIMITATIONS.md",
@@ -2038,6 +2038,11 @@
       "sha256": "90f595c8a23e2de1816ce370d97d8fe1cd9082b5cd2bbbbd9e9729697fb0db35"
     },
     {
+      "path": "provenance/archived_notebook_outputs.json",
+      "bytes": 38034,
+      "sha256": "d286cb31f99cf2d9fec42d0186294e77c015b54a06ea01b1e0b1bfe8c1dffb41"
+    },
+    {
       "path": "provenance/checkpoint_readback.json",
       "bytes": 37656,
       "sha256": "ae028fdf1712f8f81f8fa7e315645eb667bffe573feed3e5c1393a033c43ca86"
@@ -2059,8 +2064,8 @@
     },
     {
       "path": "provenance/final_packaging_checks.json",
-      "bytes": 3051,
-      "sha256": "e8985ba5b2bed1fecabf2aa5f03b97e96744e6ba3a713884d86d680a0a64fb5d"
+      "bytes": 3268,
+      "sha256": "b8d935b93f550fe38a1b4cca1ef94a83775ab11d76cf7249906a64361a24497b"
     },
     {
       "path": "provenance/image_verification.json",
@@ -2079,8 +2084,8 @@
     },
     {
       "path": "provenance/notebook_transformations.json",
-      "bytes": 5345,
-      "sha256": "34b5af8327fc5cefa3bdd8144ad54d04e9035d5784da5e744d634124e8838016"
+      "bytes": 5891,
+      "sha256": "d8f56407360f9958cc01a9c9d47382b81ba2256c79f048ffad047585b0ae1a57"
     },
     {
       "path": "provenance/numeric_table_comparison.json",
@@ -2114,8 +2119,8 @@
     },
     {
       "path": "provenance/VALIDATION.md",
-      "bytes": 1811,
-      "sha256": "719959e4ae11198ee6c3bbd0910a69b61263e21148440bff26752eef923c7749"
+      "bytes": 1964,
+      "sha256": "1f1de132e28a87d17f81ed979aacd0dbf1e3a4189f0fdd7de711e575650f54c2"
     },
     {
       "path": "pyproject.toml",
@@ -2124,8 +2129,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6964,
-      "sha256": "3a9531afac005e836a36768d573e21599b7f9e0672446c51f45b084f9508c326"
+      "bytes": 7097,
+      "sha256": "350d089f1035653d32cb4760e5ac86f046ef478cad1fad018c9540d5bc1c20da"
     },
     {
       "path": "RELEASE_NOTES.md",
